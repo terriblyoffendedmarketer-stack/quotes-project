@@ -580,6 +580,33 @@
     </div>
   </div>
 
+  <!-- Wrong synopsis? picker -->
+  <div id="synPicker" class="fixed inset-0 bg-black/65 backdrop-blur-sm z-50 flex items-end sm:items-center justify-center sm:p-4 hidden" onclick="if(event.target===this)closeSynopsisPicker()">
+    <div class="bg-[var(--card-bg)] border border-[var(--border)] rounded-t-2xl sm:rounded-2xl max-w-2xl w-full p-4 sm:p-6 shadow-2xl max-h-[90vh] flex flex-col">
+      <div class="flex items-start justify-between gap-3 pb-3 border-b border-[var(--border)] mb-3">
+        <div class="min-w-0">
+          <h3 class="font-serif font-bold text-lg text-[var(--text-heading)]">Pick the right synopsis</h3>
+          <p class="text-xs text-[var(--text-muted)]">Search for the right book, then tap its description.</p>
+        </div>
+        <button onclick="closeSynopsisPicker()" class="text-[var(--text-muted)] hover:text-[var(--text-heading)] font-bold text-lg px-2 -mr-2">✕</button>
+      </div>
+      <input type="hidden" id="synPickerBookId" />
+      <form class="flex gap-2 mb-3" onsubmit="event.preventDefault(); runSynopsisSearch()">
+        <input id="synPickerQuery" type="search" placeholder="Title and author" class="flex-1 min-w-0 px-3 py-2.5 text-sm bg-[var(--canvas)] border border-[var(--border)] rounded-lg text-[var(--text-heading)] focus:border-[var(--terracotta)] focus:outline-none" />
+        <button class="px-4 text-sm bg-[var(--terracotta)] text-white font-bold rounded-lg">Search</button>
+      </form>
+      <div id="synPickerList" class="overflow-y-auto min-h-[140px] space-y-2.5 pr-1"></div>
+      <details class="mt-3 pt-3 border-t border-[var(--border)] text-xs">
+        <summary class="cursor-pointer font-semibold text-[var(--text-muted)] hover:text-[var(--text-heading)] py-1">✍️ Write or paste your own</summary>
+        <textarea id="synPickerOwn" rows="5" class="mt-2 w-full px-3 py-2.5 text-sm font-serif bg-[var(--canvas)] border border-[var(--border)] rounded-lg text-[var(--text-heading)] focus:border-[var(--terracotta)] focus:outline-none" placeholder="Paste the back-of-the-book text…"></textarea>
+        <div class="flex flex-wrap items-center justify-between gap-2 mt-2">
+          <button onclick="applySynopsis(document.getElementById('synPickerBookId').value, document.getElementById('synPickerOwn').value)" class="px-4 py-2 bg-[var(--terracotta)] text-white font-bold rounded-lg">Save this text</button>
+          <button onclick="setupSync()" class="sync-link py-2 font-semibold text-[var(--terracotta)]">☁️ Save fixes to all devices</button>
+        </div>
+      </details>
+    </div>
+  </div>
+
   <!-- Toast -->
   <!-- Tidy Drive progress panel -->
   <div id="tidyPanel" class="hidden fixed bottom-6 left-6 z-50 w-[min(560px,calc(100vw-3rem))] bg-[var(--card-bg)] border border-[var(--border)] rounded-2xl shadow-2xl">
@@ -698,7 +725,7 @@
       if (!("archived" in fields)) {
         const edits = loadEdits();
         edits[bookId] = Object.assign(edits[bookId] || {}, fields);
-        delete edits[bookId].cover_source;
+        delete edits[bookId].cover_source; delete edits[bookId].pitch_source;
         storeEdits(edits);
       }
       const q = syncQueue(); q[bookId] = Object.assign(q[bookId] || {}, fields); setSyncQueue(q);
@@ -1482,6 +1509,7 @@
         <div class="mb-6">
           <div class="flex items-center gap-2 mb-2">
             <span class="text-xs font-bold uppercase tracking-wider text-[var(--text-muted)]">Back of the Book • Synopsis</span>
+            <button onclick="openSynopsisPicker('${b.id}')" class="ml-auto text-[11px] font-semibold normal-case tracking-normal text-[var(--text-muted)] hover:text-[var(--terracotta)] underline-offset-2 hover:underline" title="Wrong book's description? Pick the right one">📝 Wrong synopsis?</button>
           </div>
           <div class="p-4 md:p-5 bg-[var(--canvas)] border border-[var(--border)] rounded-2xl">
             <p class="font-serif text-sm md:text-[15px] text-[var(--text-heading)] leading-relaxed whitespace-pre-line">
@@ -1644,7 +1672,8 @@
         </div>
 
         <div class="mb-5">
-          <h4 class="text-xs font-bold uppercase tracking-wider text-[var(--text-muted)] mb-1.5">Back of the Book • Synopsis</h4>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-[var(--text-muted)] mb-1.5 flex items-center gap-2">Back of the Book • Synopsis
+            <button onclick="openSynopsisPicker('${b.id}')" class="ml-auto py-1 text-[11px] font-semibold normal-case tracking-normal text-[var(--text-muted)] hover:text-[var(--terracotta)] underline-offset-2 hover:underline">📝 Wrong synopsis?</button></h4>
           <div class="p-3.5 bg-[var(--canvas)] border border-[var(--border)] rounded-xl">
             <p class="font-serif text-sm text-[var(--text-heading)] leading-relaxed whitespace-pre-line">${esc(b.pitch)}</p>
           </div>
@@ -1858,6 +1887,86 @@
       if (activeView === "split" && selectedBookId === b.id) selectBookForSplit(b.id);
       const drawer = document.getElementById("drawerOverlay");
       if (drawer && !drawer.classList.contains("hidden") && typeof openDrawer === "function") openDrawer(b);
+    }
+
+    // ---- Wrong synopsis? picker: search Apple Books / Open Library / Google Books for the right book and take its
+    // description, or paste your own. Saved like a cover fix (pitch + pitch_source "user"), so the daily synopsis
+    // check never overwrites it.
+    function synText(html) {
+      const withBreaks = String(html || "").replace(/<br\s*\/?>/gi, "\n").replace(/<\/p>\s*/gi, "\n\n");
+      const txt = new DOMParser().parseFromString(withBreaks, "text/html").body.textContent || "";
+      return txt.replace(/[ \t\u00a0]+/g, " ").replace(/ *\n */g, "\n").replace(/\n{3,}/g, "\n\n").trim();
+    }
+    function openSynopsisPicker(bookId) {
+      const b = SHELF_DATA.find(x => x.id === bookId);
+      if (!b) return;
+      document.getElementById("synPickerBookId").value = b.id;
+      const author = /unknown/i.test(b.author || "") ? "" : (b.author || "");
+      document.getElementById("synPickerQuery").value = `${String(b.title).split(/[:(]/)[0].trim()} ${author}`.trim();
+      document.getElementById("synPickerOwn").value = b.pitch || "";
+      document.getElementById("synPicker").classList.remove("hidden");
+      updateSyncLinks();
+      runSynopsisSearch();
+    }
+    function closeSynopsisPicker() { document.getElementById("synPicker").classList.add("hidden"); }
+    let synSearchToken = 0;
+    async function runSynopsisSearch() {
+      const q = document.getElementById("synPickerQuery").value.trim();
+      const list = document.getElementById("synPickerList");
+      if (!q) return;
+      const token = ++synSearchToken;
+      list.innerHTML = `<div class="text-center text-xs text-[var(--text-muted)] py-8">Looking for “${esc(q)}”…</div>`;
+      const opts = [];
+      const seen = new Set();
+      const add = (o) => {
+        o.text = synText(o.text);
+        const k = o.text.slice(0, 120).toLowerCase();
+        if (o.text.length < 60 || seen.has(k)) return;
+        seen.add(k); opts.push(o);
+      };
+      const apple = appleSearch(q).then(rs => rs.forEach(r => add({ title: r.trackName, author: r.artistName,
+        thumb: r.artworkUrl100 || "", text: r.description || "", src: "Apple Books" })));
+      const google = fetch(`https://www.googleapis.com/books/v1/volumes?${new URLSearchParams({ q, maxResults: "10", printType: "books" })}`)
+        .then(r => r.ok ? r.json() : {}).then(d => (d.items || []).forEach(it => { const v = it.volumeInfo || {};
+          add({ title: v.title + (v.subtitle ? `: ${v.subtitle}` : ""), author: (v.authors || []).join(", "),
+            thumb: ((v.imageLinks || {}).smallThumbnail || "").replace(/^http:/, "https:"), text: v.description || "", src: "Google Books" }); }))
+        .catch(() => {});
+      const ol = fetch(`https://openlibrary.org/search.json?${new URLSearchParams({ q, fields: "key,title,author_name,cover_i", limit: "5" })}`)
+        .then(r => r.json()).then(d => Promise.all((d.docs || []).map(doc =>
+          fetch(`https://openlibrary.org${doc.key}.json`).then(r => r.json()).then(w => add({ title: doc.title,
+            author: (doc.author_name || []).join(", "), thumb: doc.cover_i ? `https://covers.openlibrary.org/b/id/${doc.cover_i}-S.jpg` : "",
+            text: typeof w.description === "string" ? w.description : ((w.description || {}).value || ""), src: "Open Library" })).catch(() => {}))))
+        .catch(() => {});
+      await Promise.all([apple, google, ol]);
+      if (token !== synSearchToken) return;
+      window.__synOpts = opts;
+      const b = SHELF_DATA.find(x => x.id === document.getElementById("synPickerBookId").value) || {};
+      const cur = (b.pitch || "").trim();
+      list.innerHTML = opts.map((o, i) => `
+        <div class="syn-opt p-3 rounded-xl border ${cur && o.text.slice(0, 80) === cur.slice(0, 80) ? "border-[var(--terracotta)]" : "border-[var(--border)]"} bg-[var(--canvas)]">
+          <div class="flex gap-3">
+            ${o.thumb ? `<img src="${esc(o.thumb)}" class="w-10 h-14 object-cover rounded shrink-0 bg-[var(--border)]" loading="lazy" onerror="this.remove()">` : ""}
+            <div class="min-w-0 flex-1">
+              <div class="text-sm font-bold text-[var(--text-heading)] leading-snug">${esc(o.title)}</div>
+              <div class="text-[11px] text-[var(--text-muted)] truncate">${esc(o.author)} · ${esc(o.src)}</div>
+            </div>
+          </div>
+          <p class="syn-text font-serif text-[13px] text-[var(--text-heading)]/85 leading-relaxed mt-2 whitespace-pre-line line-clamp-5">${esc(o.text)}</p>
+          <div class="flex items-center justify-between gap-2 mt-2">
+            <button onclick="const p=this.closest('.syn-opt').querySelector('.syn-text'); p.classList.toggle('line-clamp-5'); this.textContent = p.classList.contains('line-clamp-5') ? 'Read all ↓' : 'Show less ↑'" class="text-[11px] font-semibold text-[var(--text-muted)] hover:text-[var(--text-heading)] py-1">Read all ↓</button>
+            <button onclick="applySynopsis(document.getElementById('synPickerBookId').value, window.__synOpts[${i}].text)" class="px-3.5 py-2 text-xs bg-[var(--terracotta)] text-white font-bold rounded-lg">Use this synopsis</button>
+          </div>
+        </div>`).join("") || `<div class="text-center text-xs text-[var(--text-muted)] py-8">Nothing found. Try a different spelling, or paste your own below.</div>`;
+    }
+    function applySynopsis(bookId, text) {
+      const b = SHELF_DATA.find(x => x.id === bookId);
+      text = String(text || "").trim();
+      if (!b) return;
+      if (!text) { showToast("The synopsis is empty."); return; }
+      b.pitch = text;
+      closeSynopsisPicker();
+      refreshAfterEdit(b);
+      saveShelfEdit(bookId, { pitch: text, pitch_source: "user" }, `New synopsis for “${b.title}”`);
     }
 
     // ---- Wrong cover? picker: other covers for the same book, or your own link, or the lettered jacket ----

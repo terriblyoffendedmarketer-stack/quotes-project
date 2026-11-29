@@ -26,6 +26,8 @@
 # - Google Books answers 429 to keyless requests and the Drive key isn't enabled for it, so google() is unused.
 # - Store results are full of foreign / graphic-novel / summary editions: is_clean() drops them (English check
 #   on Apple's description). Most user files are odd editions, so an exact visual match is the exception.
+# - Some EPUBs' "cover" is the plain title page (Dune): plain_page() refuses mostly-white file covers.
+#   Our titles can carry a volume number the store lacks ("Dune 1" vs "Dune"): series_less() allows that match.
 # - A read can hang for days after the Mac sleeps: a watchdog exits (code 3) after 15 min without progress;
 #   rerun (or loop: `until python3 scripts/source_covers.py; do sleep 60; done`) and it resumes from the cache.
 # - Apple throttling once made 38 books look coverless (-> jacket). Now: retries with back-off, and a failed
@@ -282,11 +284,28 @@ def main_t(t):
     return norm(re.split(r"[:(]", t or "")[0])
 
 
+def series_less(t):
+    """'Dune 1' -> 'dune' (a volume number we added; stores just say 'Dune'). Titles that are only a number stay."""
+    m = re.match(r"^(.*\D)\s+\d{1,2}$", main_t(t))
+    return m.group(1).strip() if m else main_t(t)
+
+
+def plain_page(drive_id):
+    """True when the file's 'cover' is really a title page: almost all white (e.g. Dune's 'DUNE / Frank Herbert / Ace')."""
+    try:
+        g = Image.open(REF_DIR / f"{drive_id}.jpg").convert("L").resize((48, 72))
+    except Exception:
+        return False
+    px = list(g.getdata())
+    return sum(v > 230 for v in px) / len(px) >= 0.88
+
+
 def text_ok(title, author, c_title, c_author):
     a, b = main_t(title), main_t(c_title)
     if not a or not b:
         return False
-    t_ok = a == b or (len(a) > 6 and (a in b or b in a)) or SequenceMatcher(None, a, b).ratio() >= 0.85
+    t_ok = a == b or (len(a) > 6 and (a in b or b in a)) or SequenceMatcher(None, a, b).ratio() >= 0.85 \
+        or (series_less(a) != a and series_less(a) == b)
     surnames = [w for w in norm(author).split() if len(w) > 2]
     a_ok = not surnames or author in ("Unknown", "Unknown Author") or any(s in norm(c_author) for s in surnames)
     return t_ok and a_ok
@@ -298,7 +317,7 @@ def apple(title, author):
         _apple_next[0] = max(time.time(), _apple_next[0]) + 3.2
     if wait > 0:
         time.sleep(wait)
-    q = urllib.parse.urlencode({"term": f"{main_t(title)} {author if 'Unknown' not in author else ''}".strip(),
+    q = urllib.parse.urlencode({"term": f"{series_less(title)} {author if 'Unknown' not in author else ''}".strip(),
                                 "media": "ebook", "entity": "ebook", "limit": 10, "country": "us"})
     for attempt in range(3):
         try:
@@ -426,7 +445,7 @@ def is_clean(c, book):
     if c["src"] != "apple" or "Unknown" in (book.get("author") or "Unknown"):
         return False
     a, b = main_t(book["title"]), main_t(c.get("title"))
-    if not (a == b or SequenceMatcher(None, a, b).ratio() >= 0.92):
+    if not (a == b or SequenceMatcher(None, a, b).ratio() >= 0.92 or (series_less(a) != a and series_less(a) == b)):
         return False
     extra = VARIANT.findall(c.get("title") or "")
     if any(x.lower() not in book["title"].lower() for x in extra):
@@ -448,7 +467,7 @@ def decide(r, book, user_set):
     clean = next((c for c in r["candidates"] if is_clean(c, book)), None)
     if clean:
         return "apple right book", clean["url"], clean.get("desc", "")
-    if r["has_ref"]:
+    if r["has_ref"] and not plain_page(r["drive_id"]):
         return "file cover", f"covers/{r['drive_id']}.jpg", ""
     cur = next((c for c in r["candidates"] if c["src"] == "current"), None)
     if cur:

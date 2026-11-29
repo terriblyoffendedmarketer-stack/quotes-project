@@ -107,3 +107,6 @@ Nook slider jump threw "No Section Found" | epub.js locations are range CFIs | c
 Nook EPUB page count jumped (48 -> 71) | locations.length() grows while generate() runs | only show numbers after generate() resolves
 EPUB page turns stalled in tests | hidden browser pane pauses requestAnimationFrame, which epub.js's queue uses | test copy with a setTimeout rAF polyfill (not a real-device bug)
 Comics too big to download whole (up to 743 MB) | — | HTTP Range per page; Drive CORS hides Content-Range so size comes from files.get?fields=size
+Dune 1 cover was its title page | EPUB's cover image is the plain title page, and 'Dune 1' never matched Apple's 'Dune' | source_covers.py: plain_page() rejects mostly-white file covers, series_less() matches titles without our volume number
+26 books showed lettered covers despite verified covers | old no_cover:true carried over in data.json beat the override's cover_url | build sets no_cover False when overrides give a cover_url
+Comic opening looked stuck | big first page + header walk had no feedback | reader streams Range reads with byte callbacks; overlay shows step, MB and time left from measured speed

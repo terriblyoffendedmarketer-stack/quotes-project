@@ -1,6 +1,6 @@
 # Cover sourcing — 2026-11-29
 
-Counts: apple right book: 299, file cover: 127, jacket: 23, lookup failed: 4, matched apple: 161, matched current: 37, matched openlibrary-isbn: 18, no file cover: 13
+Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, matched apple: 161, matched current: 37, matched openlibrary-isbn: 18, no file cover: 15
 
 | Book | Decision | best sim | changed |
 |---|---|---|---|
@@ -121,7 +121,7 @@ Counts: apple right book: 299, file cover: 127, jacket: 23, lookup failed: 4, ma
 | Did Somebody Say Totalitarianism? — Slavoj Žižek | matched apple (sim 0.899) | 0.899 |  |
 | Do Androids Dream of Electric Sheep? — Philip K. Dick | apple right book | 0.122 |  |
 | Dostoevsky: Language, Faith and Fiction — Rowan Williams | file cover | 0.126 |  |
-| Dune 1 — Frank Herbert | file cover | -0.124 | yes |
+| Dune 1 — Frank Herbert | lookup failed: kept current | -0.124 |  |
 | Dungeon Crawler Carl — Matt Dinniman | file cover | 0.73 |  |
 | East of Eden — John Steinbeck | apple right book | 0.247 |  |
 | Eichmann in Jerusalem: A Report on the Banality of Evil — Hannah Arendt | apple right book | 0.47 |  |
@@ -362,7 +362,7 @@ Counts: apple right book: 299, file cover: 127, jacket: 23, lookup failed: 4, ma
 | The Agony of Eros — Byung-Chul Han | apple right book | -1 |  |
 | The Alloy of Law (Mistborn #4) — Brandon Sanderson | apple right book | -0.034 |  |
 | The Amazing Adventures of Kavalier & Clay — Michael Chabon | apple right book | 0.196 |  |
-| The Annotated Critical Laozi (Tao Te Ching) — Laozi | file cover | -0.016 |  |
+| The Annotated Critical Laozi (Tao Te Ching) — Laozi | no file cover: kept current (unverified) | -0.016 | yes |
 | The Anthropocene Reviewed — John Green | matched apple (sim 0.873) | 0.994 |  |
 | The Antidote: Happiness for People Who Can't Stand Positive Thinking — Oliver Burkeman | apple right book | 0.427 |  |
 | The Art of Choosing — Sheena Iyengar | apple right book | -0.012 |  |
@@ -553,7 +553,7 @@ Counts: apple right book: 299, file cover: 127, jacket: 23, lookup failed: 4, ma
 | Why We Sleep: Unlocking the Power of Sleep and Dreams — Matthew Walker | apple right book | 0.258 |  |
 | Woman at Point Zero — Nawal El Saadawi | apple right book | 0.337 |  |
 | World War Z — Max Brooks | matched openlibrary-isbn (sim 1.0) | 1.0 |  |
-| Writing Craft Essays — Chuck Palahniuk | file cover | -1 | yes |
+| Writing Craft Essays — Chuck Palahniuk | jacket | -1 |  |
 | You Are Not So Smart — David McRaney | apple right book | -0.063 |  |
 | You Can Have an Amazing Memory — Dominic O'Brien | apple right book | -0.027 | yes |
 | Your Ad Ignored Here — Tom Fishburne | file cover | -1 |  |
@@ -582,8 +582,8 @@ Counts: apple right book: 299, file cover: 127, jacket: 23, lookup failed: 4, ma
 | unMind — Siddharth Tripathi | file cover | 0.377 |  |
 | HBR on Communication — Harvard Business Review | jacket | -1 |  |
 | HBR on Persuasive Presentations — Harvard Business Review | file cover | 0.638 |  |
-| HBR on Strategic Marketing — Harvard Business Review | file cover | 0.0 |  |
-| Product-Market Fit — Harvard Innovation Labs | file cover | -1 |  |
+| HBR on Strategic Marketing — Harvard Business Review | no file cover: kept current (unverified) | 0.0 | yes |
+| Product-Market Fit — Harvard Innovation Labs | lookup failed: kept current | -1 |  |
 | A Self-Help Guide for Copywriters — Dan Nelken | matched apple (sim 0.984) | 0.984 |  |
 | Atomic Design — Brad Frost | file cover | 0.121 |  |
 | Build: An Unorthodox Guide to Making Things Worth Making — Tony Fadell | apple right book | -1 | yes |
@@ -620,14 +620,14 @@ Counts: apple right book: 299, file cover: 127, jacket: 23, lookup failed: 4, ma
 | User Story Mapping: Discover the Whole Story, Build the Right Product — Jeff Patton & Peter Economy | apple right book | -1 | yes |
 | Zero to One: Notes on Startups, or How to Build the Future — Peter Thiel | apple right book | 0.356 |  |
 | 5 Dead Copywriters to Bring Your Copy Back to Life — Anonymous | file cover | -1 |  |
-| 5 Points in Magic — Juan Tamariz | file cover | -1 | yes |
+| 5 Points in Magic — Juan Tamariz | file cover | -1 |  |
 | A Byte of Python — Swaroop C H | file cover | -1 |  |
 | Adweek Copywriting Handbook — Joseph Sugarman | matched apple (sim 0.981) | 0.985 |  |
 | Ann Handley on Newsletters — Ann Handley | file cover | -1 |  |
 | Aunt Mary's Terrible Secret : A Professional Card Routine — David Williamson | file cover | -1 |  |
 | Bad Pharma: How Drug Companies Mislead Doctors and Harm Patients — Ben Goldacre | apple right book | 0.047 |  |
 | Bad Science: Quacks, Hacks, and Big Pharma Flacks — Ben Goldacre | matched openlibrary-isbn (sim 0.982) | 0.982 |  |
-| Cardmagic — Richard Kaufman | file cover | -1 | yes |
+| Cardmagic — Richard Kaufman | file cover | -1 |  |
 | David Williamson Story — Unknown | file cover | 0.016 |  |
 | DS — Dave Gerhardt | file cover | -1 |  |
 | Expert Card Technique — Jean Hugard | apple right book | 0.683 |  |
@@ -636,13 +636,13 @@ Counts: apple right book: 299, file cover: 127, jacket: 23, lookup failed: 4, ma
 | How to Research Anything: Smart Research Habits for Curious Adults — Polymath Investor | jacket | -1 |  |
 | Intercom on Jobs-to-be-Done — Intercom | file cover | -1 |  |
 | Intimacy: Trusting Oneself and the Other — Osho | apple right book | 0.606 |  |
-| Magic Experiments With The Art : Thoughts On The Artistry — Kostya Kimlat | file cover | -1 | yes |
+| Magic Experiments With The Art : Thoughts On The Artistry — Kostya Kimlat | lookup failed: kept current | -1 |  |
 | Mnemonica — Juan Tamariz | file cover | -0.094 |  |
 | Modern Coin Magic — J. B. Bobo | apple right book | 0.566 |  |
 | On the Genealogy of Morals — Friedrich Nietzsche | apple right book | 0.13 |  |
 | Paul Cummings -Tapalack — Unknown | file cover | -1 |  |
-| Paul Cummings FASDIU 1 — Unknown | file cover | -1 |  |
-| Paul Cummings FASDIU 2 — Unknown | file cover | -1 |  |
+| Paul Cummings FASDIU 1 — Unknown | lookup failed: kept current | -1 |  |
+| Paul Cummings FASDIU 2 — Unknown | lookup failed: kept current | -1 |  |
 | Practical Lock Picking — Deviant Ollam | matched apple (sim 0.996) | 0.996 |  |
 | Product-Led Growth — Wes Bush | apple right book | -0.183 |  |
 | Revelations — Dai Vernon | file cover | 0.056 |  |
@@ -650,7 +650,7 @@ Counts: apple right book: 299, file cover: 127, jacket: 23, lookup failed: 4, ma
 | Sophie's World — Jostein Gaarder | apple right book | -0.007 |  |
 | The Argumentative Indian — Amartya Sen | apple right book | 0.774 |  |
 | The Communist Manifesto — Karl Marx & Friedrich Engels | apple right book | 0.276 |  |
-| The Complete Works of Derek Dingle — Richard Kaufman | file cover | -1 | yes |
+| The Complete Works of Derek Dingle — Richard Kaufman | file cover | -1 |  |
 | The Copywriter's Handbook — Robert W. Bly | apple right book | 0.084 |  |
 | The Copywriting Sourcebook — Andy Maslen | file cover | 0.105 |  |
 | The Death of the Author — Roland Barthes | file cover | 0.006 |  |
@@ -668,7 +668,7 @@ Counts: apple right book: 299, file cover: 127, jacket: 23, lookup failed: 4, ma
 | Aligarh (Screenplay) — Apurva Asrani (dir. Hansal Mehta) | lookup failed: kept current | -1 |  |
 | American Fiction (Screenplay) — Cord Jefferson | no file cover: kept current (unverified) | -1 |  |
 | Arrival (Screenplay) — Eric Heisserer (based on Ted Chiang) | jacket | -1 |  |
-| Dangal (Screenplay) — Nitesh Tiwari, Piyush Gupta, Shreyas Jain & Nikhil Mehrotra | file cover | -1 | yes |
+| Dangal (Screenplay) — Nitesh Tiwari, Piyush Gupta, Shreyas Jain & Nikhil Mehrotra | jacket | -1 |  |
 | Dev.D (Screenplay) — Anurag Kashyap & Vikramaditya Motwane | lookup failed: kept current | -1 |  |
 | Everything Everywhere All at Once (Screenplay) — Daniel Kwan & Daniel Scheinert (Daniels) | jacket | -1 |  |
 | Fight Club (Screenplay) — Jim Uhls (dir. David Fincher) | jacket | -1 |  |

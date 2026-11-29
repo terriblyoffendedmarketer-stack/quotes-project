@@ -49,6 +49,7 @@
 - [x] Phase 38: Covers verified against book files; synopsis check; Wrong-cover picker; phone edits sync via GitHub; last 43 Drive renames.
 - [x] Phase 39: OceanofPDF watermark removal — 54 EPUBs + 1 PDF cleaned, 42 EPUB metadata fixes, Dead Souls repaired.
 - [x] Phase 40: Reader navigation + comics — one tap/swipe model for EPUB/PDF/comics (thirds: back / menu / next, turn flash, double-turn fix, Android Back guard), page number pill + page slider with jump-back, EPUB position remembered; CBZ/CBR stream page-by-page from Drive via Range requests (RAR pages unpacked by node-unrar-js), Watchmen issues chained (`series_ids`).
+- [x] Phase 41: "Wrong synopsis?" picker (search Apple/Open Library/Google Books or paste; pitch_source user, syncs like covers); comic opening progress bar (connect → find pages → download MB with time left → unpack) + slow-page pill; Dune cover fixed (title-page guard, volume-number match); 26 verified covers that a stale no_cover was hiding now show.
 - [x] Phase 37: PDFs — in-Nook PDF.js reader on devices with the Drive key (page remembered, offline cache, swipe/tap turns, 2-page spread on wide screens); Google Drive viewer for everyone else (no download).
 
 ## File map

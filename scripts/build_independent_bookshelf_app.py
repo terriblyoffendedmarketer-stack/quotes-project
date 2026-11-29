@@ -182,6 +182,8 @@ def build():
         for k, v in ov.items():
             if k != "extra_categories":
                 b[k] = v
+        if ov.get("cover_url") and not ov.get("no_cover"):
+            b["no_cover"] = False           # a cover chosen in overrides beats an old no_cover carried in data.json
         if b.get("no_cover"):
             b["cover_url"] = None
         b["categories"] = [b["category"]] + [c for c in ov.get("extra_categories", []) if c != b["category"]]

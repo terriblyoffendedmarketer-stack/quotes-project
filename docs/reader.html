@@ -177,6 +177,15 @@
     #comicStage.spread img { max-width: calc(50% - 3px); }
     #comicStage.fit-width { overflow-y: auto; align-items: flex-start; }
     #comicStage.fit-width img { max-height: none; width: 100%; max-width: 100%; }
+    #comicLoadOverlay { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; background: var(--canvas, #faf7f2); font-family: Inter, system-ui, sans-serif; color: #57534e; padding: 24px; text-align: center; }
+    #comicLoadOverlay .clTitle { font: 600 15px Inter, system-ui; max-width: 90vw; }
+    #comicLoadOverlay .clTrack { width: min(340px, 74vw); height: 7px; border-radius: 9px; background: rgba(0,0,0,.08); overflow: hidden; }
+    #comicLoadOverlay .clBar { height: 100%; width: 2%; background: #C85A32; border-radius: 9px; transition: width .25s ease; }
+    #comicLoadOverlay .clStep { font-size: 12.5px; font-weight: 600; }
+    #comicLoadOverlay .clEta { font-size: 12px; color: #a8a29e; min-height: 16px; }
+    #comicPageLoad { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 45; display: none; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 99px; background: rgba(28,25,23,.78); color: #fff; font: 600 11px Inter, system-ui, sans-serif; pointer-events: none; }
+    #comicPageLoad .plTrack { width: 70px; height: 4px; border-radius: 9px; background: rgba(255,255,255,.25); overflow: hidden; }
+    #comicPageLoad .plBar { height: 100%; width: 0; background: #f0a37f; transition: width .2s; }
   </style>
 </head>
 <body class="theme-cream flex flex-col h-screen">
@@ -985,18 +994,29 @@
           const j = await r.json();
           this.size = Number(j.size); this.name = j.name || '';
         },
-        async read(start, end) {                      // [start, end) clipped to the file
+        async read(start, end, onBytes) {             // [start, end) clipped to the file; onBytes(got) while it streams
           end = Math.min(end, this.size);
           if (end <= start) return new Uint8Array(0);
           const r = await fetch(url, { headers: { Range: `bytes=${start}-${end - 1}` } });
           if (r.status !== 206 && r.status !== 200) throw Object.assign(new Error(`HTTP ${r.status}`), { status: r.status });
-          const buf = new Uint8Array(await r.arrayBuffer());
+          let buf;
+          if (onBytes && r.body && r.status === 206) {
+            const rd = r.body.getReader(), chunks = [];
+            let got = 0;
+            for (;;) {
+              const { done, value } = await rd.read();
+              if (done) break;
+              chunks.push(value); got += value.length; onBytes(got);
+            }
+            buf = new Uint8Array(got);
+            let o = 0; for (const c of chunks) { buf.set(c, o); o += c.length; }
+          } else buf = new Uint8Array(await r.arrayBuffer());
           return r.status === 200 ? buf.subarray(start, end) : buf;
         }
       };
     }
     function rangeSourceFromBlob(blob, name) {
-      return { size: blob.size, name, async init() {}, async read(a, b) { return new Uint8Array(await blob.slice(a, Math.min(b, blob.size)).arrayBuffer()); } };
+      return { size: blob.size, name, async init() {}, async read(a, b, onBytes) { const u = new Uint8Array(await blob.slice(a, Math.min(b, blob.size)).arrayBuffer()); if (onBytes) onBytes(u.length); return u; } };
     }
     const u16 = (b, o) => b[o] | (b[o + 1] << 8);
     const u32 = (b, o) => (b[o] | (b[o + 1] << 8) | (b[o + 2] << 16)) + b[o + 3] * 16777216;
@@ -1042,10 +1062,10 @@
       pages.sort(naturalSort);
       return pages;
     }
-    async function zipPage(src, pg) {
+    async function zipPage(src, pg, prog) {
       const head = await src.read(pg.off, pg.off + 30);
       const start = pg.off + 30 + u16(head, 26) + u16(head, 28);
-      const data = await src.read(start, start + pg.csize);
+      const data = await src.read(start, start + pg.csize, g => { prog.got = g; });
       if (pg.method === 0) return data;
       if (pg.method !== 8) throw new Error(`ZIP method ${pg.method} not supported`);
       return new Uint8Array(await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
@@ -1099,9 +1119,10 @@
       unrarLib = { mod, wasmBinary };
       return unrarLib;
     }
-    async function rarPage(src, pg, mainHeader) {
-      const data = await src.read(pg.dataOff, pg.dataOff + pg.pack);
+    async function rarPage(src, pg, mainHeader, prog) {
+      const data = await src.read(pg.dataOff, pg.dataOff + pg.pack, g => { prog.got = g; });
       if (pg.method === 0x30) return data;              // stored: the bytes ARE the image
+      prog.stage = unrarLib ? 'unpack' : 'decoder';
       // Compressed: rebuild a tiny archive holding just this file, then unpack it.
       const marker = new Uint8Array([0x52, 0x61, 0x72, 0x21, 0x1a, 0x07, 0x00]);
       const end = new Uint8Array([0xc4, 0x3d, 0x7b, 0x00, 0x40, 0x07, 0x00]);
@@ -1109,6 +1130,7 @@
       const buf = new Uint8Array(parts.reduce((n, x) => n + x.length, 0));
       let o = 0; for (const x of parts) { buf.set(x, o); o += x.length; }
       const { mod, wasmBinary } = await loadUnrar();
+      prog.stage = 'unpack';
       const ex = await mod.createExtractorFromData({ data: buf.buffer, wasmBinary: wasmBinary.slice(0) });
       const out = ex.extract();
       for (const f of out.files) if (f.extraction) return f.extraction;
@@ -1117,7 +1139,7 @@
 
     // One "part" per file (a series like Watchmen has 12). Pages of all parts form one long list.
     async function comicOpenPart(part) {
-      await part.src.init();
+      if (!part.src.size) await part.src.init();
       const sig = await part.src.read(0, 4);
       if (sig[0] === 0x50 && sig[1] === 0x4b) {
         part.type = 'zip';
@@ -1194,21 +1216,24 @@
     }
 
     const pageCache = new Map();                      // page index -> Promise<objectURL>, small LRU
+    const pageProg = new Map();                       // page index -> {got, total, stage, done}: drives the progress bars
     function comicPageUrl(n) {
       if (pageCache.has(n)) { const v = pageCache.get(n); pageCache.delete(n); pageCache.set(n, v); return v; }
       const ref = comic.pages[n];
       const part = comic.parts[ref.part], pg = part.pages[ref.i];
+      const prog = { got: 0, total: pg.pack || pg.csize || 0, stage: 'download', done: false };
+      pageProg.set(n, prog);
       const p = (async () => {
         if (!part.src.size) await part.src.init();
-        const bytes = part.type === 'zip' ? await zipPage(part.src, pg) : await rarPage(part.src, pg, part.rar.mainHeader);
+        const bytes = part.type === 'zip' ? await zipPage(part.src, pg, prog) : await rarPage(part.src, pg, part.rar.mainHeader, prog);
         const ext = (pg.name.match(IMG_RE) || [, 'jpeg'])[1].toLowerCase();
         return URL.createObjectURL(new Blob([bytes], { type: `image/${ext === 'jpg' ? 'jpeg' : ext}` }));
       })();
-      p.catch(() => pageCache.delete(n));
+      p.then(() => { prog.done = true; prog.got = prog.total; }, () => { pageCache.delete(n); pageProg.delete(n); });
       pageCache.set(n, p);
       while (pageCache.size > 12) {
         const [k, v] = pageCache.entries().next().value;
-        pageCache.delete(k);
+        pageCache.delete(k); pageProg.delete(k);
         v.then(u => URL.revokeObjectURL(u)).catch(() => {});
       }
       return p;
@@ -1225,10 +1250,15 @@
       // Spread: the cover (page 1) stands alone, then 2-3, 4-5... like a printed book.
       const two = comic.spread && comic.page > 0 && comic.page + 1 < comic.pages.length;
       const idx = two ? [comic.page, comic.page + 1] : [comic.page];
+      comic.waitIdx = idx;
       let urls;
-      try { urls = await Promise.all(idx.map(comicPageUrl)); }
-      catch (e) { console.warn(e); if (token === comicRenderToken) showToast(`Couldn't load this page: ${e.message}`); return; }
+      const pending = idx.map(comicPageUrl);
+      const pillTimer = comicLoading ? null : setTimeout(() => { if (token === comicRenderToken) comicPagePill(true); }, 350);
+      try { urls = await Promise.all(pending); }
+      catch (e) { console.warn(e); clearTimeout(pillTimer); comicPagePill(false); if (token === comicRenderToken) showToast(`Couldn't load this page: ${e.message}`); return; }
+      clearTimeout(pillTimer);
       if (token !== comicRenderToken) return;
+      comicPagePill(false);
       stage.classList.toggle('spread', two);
       stage.replaceChildren(...urls.map(u => { const im = new Image(); im.src = u; im.alt = ''; im.draggable = false; return im; }));
       stage.scrollTop = comic.scrollToEnd ? stage.scrollHeight : 0;
@@ -1277,7 +1307,106 @@
       renderComic();
     }
 
+    // ---- Opening progress: an honest bar for big comics ----
+    // Steps: connect to Drive -> find the pages (one small read per page header, RAR only) -> download the
+    // first page(s) (real bytes, streamed) -> unpack. The time estimate is shown only while downloading,
+    // where it's measured from the actual speed; if nothing arrives for 12 s it says it's waiting on Drive.
+    let comicLoading = null;
+    function comicLoaderShow() {
+      const el = document.createElement('div');
+      el.id = 'comicLoadOverlay';
+      el.innerHTML = `<div class="clTitle">Opening <i>${bookTitle.replace(/[<>&]/g, '')}</i></div>
+        <div class="clTrack"><div class="clBar"></div></div>
+        <div class="clStep">Connecting to your Drive…</div><div class="clEta"></div>`;
+      document.body.appendChild(el);
+      comicLoading = { el, phase: 'connect', need: 1, t0: performance.now(), dlStart: 0, lastGot: 0, lastMove: performance.now(), shown: 0 };
+      comicLoading.timer = setInterval(comicLoaderTick, 200);
+      comicLoaderTick();
+    }
+    function comicVisibleProgress() {
+      const idx = (comic && comic.waitIdx) || [];
+      let got = 0, total = 0, stage = 'download';
+      idx.forEach(n => { const pr = pageProg.get(n); if (!pr) return; got += pr.got; total += pr.total;
+        if (!pr.done && pr.stage !== 'download' && pr.got >= pr.total) stage = pr.stage; });
+      return { got, total, stage };
+    }
+    const mb = n => (n / 1048576).toFixed(n < 10485760 ? 1 : 0);
+    function fmtLeft(sec) {
+      if (sec < 2) return 'almost there';
+      if (sec < 60) return `about ${Math.ceil(sec / (sec < 10 ? 1 : 5)) * (sec < 10 ? 1 : 5)} s left`;
+      return `about ${Math.round(sec / 60)} min left`;
+    }
+    function comicLoaderTick() {
+      const L = comicLoading;
+      if (!L) return;
+      const now = performance.now();
+      let frac = 0.02, step = 'Connecting to your Drive…', eta = '';
+      if (L.phase === 'index') {
+        const found = comic ? comic.pages.length : 0;
+        frac = 0.06 + 0.24 * Math.min(1, found / L.need);
+        step = L.need > 1 ? `Finding the pages… ${Math.min(found, L.need)} of ${L.need}` : 'Finding the pages…';
+        if (found !== L.lastGot) { L.lastGot = found; L.lastMove = now; }
+      } else if (L.phase === 'pages') {
+        const v = comicVisibleProgress();
+        if (!L.dlStart) { L.dlStart = now; L.lastGot = -1; }
+        if (v.got !== L.lastGot) { L.lastGot = v.got; L.lastMove = now; }
+        const f = v.total ? Math.min(1, v.got / v.total) : 0;
+        frac = 0.3 + 0.62 * f;
+        const pages = (comic.waitIdx || []).length > 1 ? 'the first pages' : (comic.page ? `page ${comic.page + 1}` : 'the cover');
+        if (v.stage === 'decoder') { frac = 0.93; step = 'Getting the page unpacker ready…'; L.lastMove = now; }
+        else if (v.stage === 'unpack' || (v.total && f >= 1)) { frac = 0.97; step = 'Unpacking…'; L.lastMove = now; }
+        else {
+          step = v.total ? `Downloading ${pages} · ${mb(v.got)} of ${mb(v.total)} MB` : `Downloading ${pages}…`;
+          const secs = (now - L.dlStart) / 1000;
+          if (secs > 1 && v.got > 0) eta = fmtLeft((v.total - v.got) / (v.got / secs));
+        }
+      }
+      if (now - L.lastMove > 12000) eta = 'Still waiting for Google Drive — the connection may be slow.';
+      L.shown = Math.max(L.shown, frac);                 // never slides backwards
+      L.el.querySelector('.clBar').style.width = `${(L.shown * 100).toFixed(1)}%`;
+      L.el.querySelector('.clStep').textContent = step;
+      L.el.querySelector('.clEta').textContent = eta;
+    }
+    function comicLoaderPhase(phase, need) {
+      if (!comicLoading) return;
+      comicLoading.phase = phase;
+      if (need) comicLoading.need = need;
+      comicLoading.lastMove = performance.now();
+      comicLoaderTick();
+    }
+    function comicLoaderHide() {
+      if (!comicLoading) return;
+      clearInterval(comicLoading.timer);
+      const el = comicLoading.el;
+      comicLoading = null;
+      el.querySelector('.clBar').style.width = '100%';
+      setTimeout(() => el.remove(), 180);
+    }
+    // Small pill for a slow page turn after the book is open.
+    let pagePillTick = null;
+    function comicPagePill(on) {
+      let el = document.getElementById('comicPageLoad');
+      if (!on) { if (el) el.style.display = 'none'; clearInterval(pagePillTick); pagePillTick = null; return; }
+      if (!el) {
+        el = document.createElement('div');
+        el.id = 'comicPageLoad';
+        el.innerHTML = '<span class="plText">Loading page…</span><div class="plTrack"><div class="plBar"></div></div>';
+        document.body.appendChild(el);
+      }
+      el.style.display = 'flex';
+      const tick = () => {
+        const v = comicVisibleProgress();
+        el.querySelector('.plText').textContent = v.stage !== 'download' && v.got >= v.total ? 'Unpacking…'
+          : v.total ? `Loading page · ${mb(v.got)} / ${mb(v.total)} MB` : 'Loading page…';
+        el.querySelector('.plBar').style.width = v.total ? `${Math.min(100, v.got / v.total * 100)}%` : '10%';
+      };
+      tick();
+      clearInterval(pagePillTick);
+      pagePillTick = setInterval(tick, 200);
+    }
+
     function comicFail(msg) {
+      comicLoaderHide();
       setImmersiveMode(false);
       readerViewport.classList.add('hidden');
       dropZone.style.display = 'flex';
@@ -1310,9 +1439,14 @@
       fitBtn.textContent = comic.fitWidth ? '⤢ Whole page' : '↔ Width';
       pageProgressDisplay.textContent = 'Opening…';
       const saved = parseInt(localStorage.getItem(COMIC_POS_KEY) || '0', 10) || 0;
+      comicLoaderShow();
       try {
         const cached = await comicLoadIndex();
-        if (!cached) await comicIndexUntil(saved + 3);
+        if (!cached) {
+          await comic.parts[0].src.init();              // the "connect" step (file size); cheap, needed anyway
+          comicLoaderPhase('index', saved + 4);
+          await comicIndexUntil(saved + 3);
+        }
       } catch (e) {
         console.warn('comic open', e);
         if (e.status === 403 || e.status === 400) window.__driveFail = 'key';
@@ -1326,7 +1460,9 @@
       document.addEventListener('keydown', handleKeyNav);
       let t = null;
       window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(renderComic, 200); });
+      comicLoaderPhase('pages');
       await renderComic();
+      comicLoaderHide();
       maybeShowTapHint();
       if (!comic.indexDone) comicBackgroundIndex();
     }

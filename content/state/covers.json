@@ -30262,28 +30262,6 @@
   "epub_desc": "",
   "candidates": []
  },
- "1Dedw5KOONe-x_MhRPqV9SNCUwej_E3s8": {
-  "id": "dune-1-frank-herbert",
-  "drive_id": "1Dedw5KOONe-x_MhRPqV9SNCUwej_E3s8",
-  "title": "Dune 1",
-  "author": "Frank Herbert",
-  "format": "EPUB",
-  "has_ref": true,
-  "ref_error": null,
-  "isbn": "9781101658055",
-  "epub_desc": "<p>Here is the novel that will be forever considered a triumph of the imagination. Set on the desert planet Arrakis, Dune is the story of the boy Paul Atreides, who would become the mysterious man known as Muad'Dib. He would avenge the traitorous plot against his noble family&#8212;and would bring to fruition humankind's most ancient and unattainable dream.<br><p>A stunning blend of adventure and mysticism, environmentalism and politics, Dune won the first Nebula Award, shared the Hugo Award, and formed the basis of what it undoubtedly the grandest epic in science fiction.",
-  "candidates": [
-   {
-    "src": "openlibrary-isbn",
-    "cmp": "https://covers.openlibrary.org/b/isbn/9781101658055-L.jpg?default=false",
-    "url": "https://covers.openlibrary.org/b/isbn/9781101658055-L.jpg",
-    "desc": "",
-    "w": 283,
-    "h": 500,
-    "sim": -0.124
-   }
-  ]
- },
  "1FVs9S4P2RP_SDEfsGXsMJ5W8D5JZXdCQ": {
   "id": "magic-experiments-with-the-art-thoughts-on-the-artistry-kostya-kimlat",
   "drive_id": "1FVs9S4P2RP_SDEfsGXsMJ5W8D5JZXdCQ",
@@ -30319,5 +30297,104 @@
   "isbn": null,
   "epub_desc": "",
   "candidates": []
+ },
+ "1Dedw5KOONe-x_MhRPqV9SNCUwej_E3s8": {
+  "id": "dune-1-frank-herbert",
+  "drive_id": "1Dedw5KOONe-x_MhRPqV9SNCUwej_E3s8",
+  "title": "Dune 1",
+  "author": "Frank Herbert",
+  "format": "EPUB",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": "9781101658055",
+  "epub_desc": "<p>Here is the novel that will be forever considered a triumph of the imagination. Set on the desert planet Arrakis, Dune is the story of the boy Paul Atreides, who would become the mysterious man known as Muad'Dib. He would avenge the traitorous plot against his noble family&#8212;and would bring to fruition humankind's most ancient and unattainable dream.<br><p>A stunning blend of adventure and mysticism, environmentalism and politics, Dune won the first Nebula Award, shared the Hugo Award, and formed the basis of what it undoubtedly the grandest epic in science fiction.",
+  "candidates": [
+   {
+    "src": "apple",
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/1000x1000bb.jpg",
+    "desc": "Frank Herbert’s classic masterpiece—a triumph of the imagination and one of the bestselling science fiction novels of all time.    Set on the desert planet Arrakis,  Dune  is the story of Paul Atreides—who would become known as Muad'Dib—and of a great family's ambition to bring to fruition mankind's most ancient and unattainable dream.  A stunning blend of adventure and mysticism, environmentalism and politics,  Dune  won the first Nebula Award, shared the Hugo Award, and formed the basis of what is undoubtedly the grandest epic in science fiction.",
+    "w": 335,
+    "h": 600,
+    "sim": -0.125
+   },
+   {
+    "src": "apple",
+    "title": "DUNE: The Graphic Novel,  Book 1: Dune",
+    "author": "Frank Herbert, Brian Herbert, Kevin J. Anderson, Raúl Allén, Patricia Martin & Bill Sienkiewicz",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/e4/7e/98/e47e9839-4868-a85e-4544-12921d33d767/9781647001827.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/e4/7e/98/e47e9839-4868-a85e-4544-12921d33d767/9781647001827.jpg/1000x1000bb.jpg",
+    "desc": "The first book in the definitive graphic novel adaptation of    Dune   , the groundbreaking science-fiction classic by Frank Herbert.   A stunning blend of adventure and mysticism, environmentalism, and politics,  Dune  is a powerful, fantastical tale that takes an unprecedented look into our universe, and is transformed by the graphic novel format.  Frank Herbert’s epic science-fiction masterpiece set in the far future amidst a sprawling feudal interstellar society,  Dune  tells the story of Paul Atreides as he and his family accept control of the desert planet Arrakis.  In the first volume of a three-book trilogy encompassing the original novel,  New York Times  bestselling authors Brian Herbert and Kevin J. Anderson’s adaptation retains the story’s integrity, and Raúl Allén and Patricia Martín’s magnificent illustrations, along with cover art by award winner Bill Sienkiewicz, bring the book to life for a new generation of readers.   “A much-needed addition to the series started by Frank Herbert decades ago.” —   The Nerd Daily   &#xa0;",
+    "w": 404,
+    "h": 600,
+    "sim": -0.121
+   },
+   {
+    "src": "apple",
+    "title": "Dune: House Atreides",
+    "author": "Brian Herbert & Kevin J. Anderson",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/14/1b/9b/141b9ba6-1933-5203-2920-00b186c58c44/9780553897821.d.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/14/1b/9b/141b9ba6-1933-5203-2920-00b186c58c44/9780553897821.d.jpg/1000x1000bb.jpg",
+    "desc": "Book One of the Epic Prequel to the Classic Novel  Dune —Soon to Be a Major Motion Picture   &#xa0;   Step into the universe of Frank Herbert’s  Dune,  one of the greatest science fiction novels of all time.  &#xa0; Before Paul Atreides became Muad’Dib, the dynamic leader who unified the wild Fremen on the desert planet known as Dune . . . &#xa0; Before the evil Baron Harkonnen overthrew House Atreides and sent Paul and his mother Jessica fleeing into the deadly wasteland of sand . . . &#xa0; Before the secrets of the spice and the sandworms were discovered . . . &#xa0; There was another story . . . &#xa0; The tale of young Leto Atreides learning to become a ruler in the shadow of his great father. &#xa0; The tale of Baron Vladimir Harkonnen, ruthless tyrant who becomes a pawn of Bene Gesserit breeding schemes. &#xa0; The tale of Pardot Kynes, ambitious planetologist dispatched to the sands of Arrakis to understand the origins of the spice melange, the most valuable substance in the known universe. &#xa0; And the tale of Crown Prince Shaddam Corrino, whose lust for power leads him to plot the assassination of his own father and to create a plan that will replace the spice and disrupt the Imperium forever . . .  &#xa0;   Dune: House Atreides  begins the epic worldwide bestselling trilogy that tells of the generation before  Dune  and sows the seeds for great heroes, vile enemies, and terrible tyrants. &#xa0;  Look for the entire prequel series   DUNE: HOUSE ATREIDES • DUNE: HOUSE HARKONNEN • DUNE: HOUSE CORRINO",
+    "w": 335,
+    "h": 600,
+    "sim": -0.025
+   },
+   {
+    "src": "apple",
+    "title": "DUNE: The Graphic Novel,  Book 2: Muad’Dib",
+    "author": "Frank Herbert, Brian Herbert, Kevin J. Anderson, Raúl Allén, Patricia Martin & Bill Sienkiewicz",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/f5/69/12/f56912b2-6fdb-37ed-89c9-29ccecded58b/9781647006792.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/f5/69/12/f56912b2-6fdb-37ed-89c9-29ccecded58b/9781647006792.jpg/1000x1000bb.jpg",
+    "desc": "The second book in the definitive graphic novel adaptation of    Dune   , the groundbreaking science-fiction classic by Frank Herbert.   In book 2 of the bestselling graphic novel trilogy, young Paul Atreides and his mother, Lady Jessica, find themselves stranded in the deep desert of Arrakis. Betrayed by one of their own and destroyed by their greatest enemy, Paul and Jessica must find the mysterious Fremen . . . or perish.  This faithful adaptation of the 1965 novel  Dune  by Brian Herbert, son of Frank Herbert, and the  New York Times  bestselling author Kevin J. Anderson, continues to explore Paul’s journey as he evolves from boy to mysterious messiah.  Illustrated by Raúl Allén and Patricia Martín, this spectacular blend of adventure and spirituality, environmentalism, and politics is a groundbreaking look into our universe and transformed by the graphic novel format into a powerful, fantastical tale for a new generation of readers.   “This is a fantastic way to read the    Dune    epic and to become immersed in the greater details of the novel. The clear and precise artwork makes the narrative easy to follow and imbues the story with a cutting edge of the best stylish qualities that graphic novels have to offer.” —Alex Ross     Cover illustration by Eisner Award–winning artist Bill Sienkiewicz",
+    "w": 405,
+    "h": 600,
+    "sim": 0.064
+   },
+   {
+    "src": "apple",
+    "title": "DUNE: The Graphic Novel,  Book 3: The Prophet",
+    "author": "Brian Herbert & Kevin J. Anderson",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/24/9b/12/249b12d9-6661-ba6e-4450-9d1f731a91f4/9798887073712.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/24/9b/12/249b12d9-6661-ba6e-4450-9d1f731a91f4/9798887073712.jpg/1000x1000bb.jpg",
+    "desc": "The highly anticipated graphic novel adaptation of Frank Herbert’s&#xa0;   Dune    comes to an epic conclusion in    DUNE: The Graphic Novel, Book 3: The Prophet   .&#xa0;    Be transported to the    Dune    universe with this visual masterpiece that blends classic science fiction with contemporary comics storytelling.   Brian Herbert, son of Frank Herbert, and  New York Times  bestselling author Kevin J. Anderson conclude their faithful adaptation of the novel  Dune  with Paul’s manifestation of his great and terrible purpose.  The final battle for Arrakis is swiftly approaching. Paul Atriedes has accepted his role as the leader of the Fremen but knows his power over them teeters on the brink—they will either take back their planet or lead a jihad that will consume the entire cosmos.  Lady Jessica has become a Reverend Mother and must balance her support of her son with the expectations of the Bene Gesserit Order. Meanwhile, Baron Harkonnen has continued to groom his cunning nephew, Feyd-Rautha, to rule the desert planet. All their destinies collide in an epic finale that will change Arrakis—and the universe—forever.",
+    "w": 404,
+    "h": 600,
+    "sim": -0.05
+   },
+   {
+    "src": "apple",
+    "title": "Dune: House Corrino",
+    "author": "Brian Herbert & Kevin J. Anderson",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/b0/5f/92/b05f9281-893b-34a5-ea93-64ed674fb6a5/9780553896954.d.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/b0/5f/92/b05f9281-893b-34a5-ea93-64ed674fb6a5/9780553896954.d.jpg/1000x1000bb.jpg",
+    "desc": "Book Three of the Epic Prequel to the Classic Novel  Dune —Soon to Be a Major Motion Picture   &#xa0;   The grand finale of the complex epic trilogy of the generation before Frank Herbert’s masterwork  Dune .  &#xa0; Shaddam Corrino IV, Emperor of the Known Universe, has risked everything to create a substitute for the spice melange . . . &#xa0; The substance that makes space travel possible . . . &#xa0; That prolongs life . . . &#xa0; That allows prescience . . . &#xa0; A substance that is found only on the desert planet Arrakis, a harsh world of storms and monstrous sandworms. &#xa0; Shaddam has used the noble houses as chess pieces for his scheme, causing the overthrow of powerful families, raising other houses to power. &#xa0; The Bene Gesserit Sisterhood works their own plans, manipulating bloodlines, trying to create their long-awaited messiah, the Kwisatz Haderach. &#xa0; Duke Leto Atreides battles his mortal enemy, Baron Vladimir Harkonnen, while his love for the beautiful and wise Jessica grows even in the face of bloodshed and betrayal. &#xa0; But are they all just pawns of an inevitable future centered around the planet Dune? &#xa0;  Look for the entire prequel series   DUNE: HOUSE ATREIDES • DUNE: HOUSE HARKONNEN • DUNE: HOUSE CORRINO",
+    "w": 335,
+    "h": 600,
+    "sim": -0.021
+   },
+   {
+    "src": "apple",
+    "title": "Dune: House Harkonnen",
+    "author": "Brian Herbert & Kevin J. Anderson",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/c3/6d/6d/c36d6dd3-f258-153c-3bba-2fc0350941b6/9780553897838.d.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/c3/6d/6d/c36d6dd3-f258-153c-3bba-2fc0350941b6/9780553897838.d.jpg/1000x1000bb.jpg",
+    "desc": "Book Two of the Epic Prequel to the Classic Novel&#xa0; Dune —A Major Motion Picture  Sequel to the international bestseller&#xa0; Dune: House Atreides    Before&#xa0; Dune&#xa0; . . .&#xa0;  The epic tale of Duke Leto Atreides and his rise to power . . .&#xa0;  The fierce ambitions of his mortal enemy, Baron Vladimir Harkonnen . . .&#xa0;  The struggles of the young girl Jessica, the Baron’s secret daughter, under the harsh training of the Sisterhood school . . .&#xa0;  The schemes of Shaddam Corrino to create a synthetic spice that may bring unlimited wealth, or cause the collapse of the Spacing Guild . . .&#xa0;  And the implausible dream of Planetologist Kynes to turn the desert planet Dune into a paradise, uniting the desperate Fremen into a force unlike anything the Imperium has ever seen . . .&#xa0;   Dune: House Harkonnen&#xa0; continues the epic story that lays the foundation for Frank Herbert’s masterpiece&#xa0; Dune , a complex tale of politics, religion, and the rise and fall of dynasties on a galaxy-spanning canvas.&#xa0;   Look for the entire prequel series   DUNE: HOUSE ATREIDES • DUNE: HOUSE HARKONNEN • DUNE: HOUSE CORRINO",
+    "w": 335,
+    "h": 600,
+    "sim": -0.018
+   },
+   {
+    "src": "openlibrary-isbn",
+    "cmp": "https://covers.openlibrary.org/b/isbn/9781101658055-L.jpg?default=false",
+    "url": "https://covers.openlibrary.org/b/isbn/9781101658055-L.jpg",
+    "desc": "",
+    "w": 283,
+    "h": 500,
+    "sim": -0.125
+   }
+  ]
  }
 }

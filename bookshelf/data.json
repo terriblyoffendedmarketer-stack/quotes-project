@@ -43,7 +43,8 @@
   ],
   "added": "2022-01-04",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "directing-actors-unknown",
@@ -78,7 +79,8 @@
    "Cinema & Film Craft"
   ],
   "added": "2022-01-04",
-  "first_seen": ""
+  "first_seen": "",
+  "no_cover": false
  },
  {
   "id": "in-the-blink-of-an-eye-walter-murch",
@@ -136,7 +138,8 @@
   "added": "2022-01-04",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "into-the-woods-john-yorke",
@@ -174,7 +177,8 @@
   "added": "2023-06-12",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "master-shots-100-advanced-camera-techniques-to-get-an-expensive-look-on-your-low-budget-movie-unknown",
@@ -211,7 +215,8 @@
   "added": "2022-01-04",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "save-the-cat-writes-for-tv-jamie-nash",
@@ -258,7 +263,8 @@
   "added": "2023-06-12",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "save-the-cat-the-last-book-on-screenwriting-you-ll-ever-need-by-blake-snyder-unknown",
@@ -294,7 +300,8 @@
   ],
   "added": "2023-06-11",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "save-the-cat-writes-a-novel-by-jessica-brody-unknown",
@@ -340,7 +347,8 @@
   ],
   "added": "2023-06-11",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "screenplay-the-foundations-of-screenwriting-syd-field",
@@ -376,7 +384,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "sculpting-in-time-andrei-tarkovsky",
@@ -424,7 +433,8 @@
   "added": "2026-05-10",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "story-robert-mckee",
@@ -470,7 +480,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-6-rules-of-fiction-tiago-amaral",
@@ -479,7 +490,7 @@
   "category": "Cinema & Film Craft",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1gg5KcJRjNgEYsHoIuv2wLwRrilzcYMg8/view",
-  "cover_url": null,
+  "cover_url": "covers/1gg5KcJRjNgEYsHoIuv2wLwRrilzcYMg8.jpg",
   "pitch": "",
   "why_love": "Some craft books read like a checklist; this one reads like an argument with a friend who won't let you off the hook. Tiago Amaral approaches fiction as a set of working rules rather than sacred commandments, and that tension between rule and rebellion gives the book its pulse. For anyone who has ever stalled on page forty wondering whether the plot is sagging or the prose is simply tired, the book offers something more useful than encouragement: a vocabulary for diagnosing what is actually broken. It belongs in a reading corner because it treats the craft of storytelling as a living conversation between writer, reader, and the stubborn material of a story itself.",
   "tags": [
@@ -495,7 +506,7 @@
   ],
   "added": "2021-11-15",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "blanked (no verified synopsis found)"
  },
@@ -524,7 +535,8 @@
   "is_fun_pick": false,
   "cover_source": "verified",
   "enriched": "2026-11-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "john-truby-the-anatomy-of-story",
@@ -559,7 +571,8 @@
   ],
   "added": "2021-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "art-of-dramatic-writing-the-lajos-egri",
@@ -595,7 +608,8 @@
   ],
   "added": "2021-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "akira-unknown",
@@ -630,7 +644,8 @@
    "Comics & Graphic Novels"
   ],
   "added": "2026-08-22",
-  "first_seen": ""
+  "first_seen": "",
+  "no_cover": false
  },
  {
   "id": "goodnight-punpun-complete",
@@ -639,7 +654,7 @@
   "category": "Comics & Graphic Novels",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1aFTh8fMb30LIh6AEle3-WrL52k-C5Qf7/view",
-  "cover_url": null,
+  "cover_url": "covers/1aFTh8fMb30LIh6AEle3-WrL52k-C5Qf7.jpg",
   "pitch": "A Japanese manga written and illustrated by Inio Asano about Onodera Punpun, a normal child depicted in the form of a bird. The story follows him as he copes with his dysfunctional family and friends, his love interest, his oncoming adolescence and his hyperactive mind.",
   "why_love": "Inio Asano's *Goodnight Punpun* is one of the most emotionally devastating manga series ever conceived. Drawing the protagonist as a simple, childlike bird doodle while placing him in hyper-detailed, photorealistic Japanese landscapes, Asano pulls you into a harrowing journey through domestic trauma, crippling depression, and toxic adolescent obsession. It is a brutal, beautiful masterpiece that refuses to offer easy redemption, capturing the raw, messy ache of growing up with unsparing empathy.",
   "tags": [
@@ -670,7 +685,7 @@
   ],
   "added": "2024-02-19",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "series_ids": [
    "1Mgx3D54wSYyf6-QJlpYWg_XKSFqHBRfE",
@@ -726,7 +741,8 @@
   ],
   "added": "2026-08-07",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-sandman-complete-unknown",
@@ -765,7 +781,8 @@
   ],
   "added": "2026-08-07",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "understanding-comics-scott-mccloud-unknown",
@@ -811,7 +828,8 @@
   ],
   "added": "2026-09-15",
   "first_seen": "",
-  "pitch_source": "verified (Open Library)"
+  "pitch_source": "verified (Open Library)",
+  "no_cover": false
  },
  {
   "id": "watchmen-complete",
@@ -875,7 +893,8 @@
    "1d9vcDOwtsRj8VugAwatAbxCQQ-YC22t-",
    "14a02W7LJNYMJcfts2_GzYugvfrlcMjT_",
    "1WEdrQWZ0dlpy-3fJNgoCOSeAfz00QqdQ"
-  ]
+  ],
+  "no_cover": false
  },
  {
   "id": "the-book-of-ramen-unknown",
@@ -951,7 +970,8 @@
   ],
   "added": "2024-11-12",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "1984-george-orwell",
@@ -1038,7 +1058,8 @@
   ],
   "added": "2026-05-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "joe-hill-20th-century-ghosts",
@@ -1094,7 +1115,8 @@
   "added": "2026-07-08",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "99-ways-to-tell-a-story-exercises-in-style",
@@ -1166,7 +1188,8 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-11-24",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "a-canticle-for-leibowitz-walter-m-miller-jr",
@@ -1242,7 +1265,8 @@
   ],
   "added": "2025-02-10",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "a-cup-of-zen-kai-tsukimi-115919174-libgen-li-unknown",
@@ -1251,7 +1275,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1nHr_zNrvaC3BJMLeDaf2v7G3yq3d10qW/view",
-  "cover_url": null,
+  "cover_url": "covers/1nHr_zNrvaC3BJMLeDaf2v7G3yq3d10qW.jpg",
   "pitch": "Escape the Noise. Embrace the Stillness. Find Your Zen. Do you ever wish your mind had an “off” switch? Tired of overthinking everything and feeling overwhelmed? Longing for a moment of true peace in your day? \n\nA Cup of Zen is your invitation to step away from the chaos and into clarity. \n\nThis collection of 21 short, soul-soothing Zen stories is designed to help you quiet your mind, let go of unnecessary worries, and reconnect with the simplicity of the present moment. Each story is quick and easy to read, yet filled with timeless wisdom that gently shifts your perspective—offering clarity where there was confusion, peace where there was tension. \n\nWhat makes this book special? \n\n✔ Bite-sized and effortless—Read a story in just a few minutes and feel the shift instantly. \n\n✔ Reflection prompts included—Simple yet powerful takeaways to help you apply Zen wisdom to your daily life. \n\n✔ Beginner-friendly—No prior knowledge of Zen or meditation required—just an open heart and a desire for peace. \n\nLike a warm cup of tea for the soul, A Cup of Zen is here to nourish you—one gentle, thoughtful story at a time.",
   "why_love": "This entry needs a verified edition before it can earn a place in the corner. The working title, 'A Cup of Zen,' carries a Zen-inflected promise of stillness and attention, and that alone is worth a reader's time. But a curator's note has to rest on the actual pages: the rhythm of the sentences, the choices the author made, the cultural moment the book speaks to. Until the text and its provenance are confirmed, the honest recommendation is to hold this title in the queue, check the ISBN, publisher, and author against a reliable catalogue, and return once the book itself is in hand. A good note is earned by reading, and this one has not yet been.",
   "tags": [
@@ -1267,7 +1291,7 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "verified (Open Library)"
  },
@@ -1296,7 +1320,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-23",
   "pitch_source": "blanked (no verified synopsis found)",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "A Man of Means",
@@ -1323,7 +1348,8 @@
   "is_fun_pick": true,
   "cover_source": "verified",
   "enriched": "2026-11-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "barabara-oakley-a-mind-for-numbers",
@@ -1374,7 +1400,8 @@
   "added": "2021-08-14",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "a-monster-calls-patrick-ness",
@@ -1458,7 +1485,8 @@
   ],
   "added": "2026-10-14",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "A New Hamlet",
@@ -1485,7 +1513,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-21",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "a-reader-s-companion-to-infinite-jest-william-dowling-robert-bell",
@@ -1538,7 +1567,8 @@
   "added": "2026-09-19",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "a-short-stay-in-hell-steven-l-peck",
@@ -1622,7 +1652,8 @@
   ],
   "added": "2026-10-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "A Simple Plan",
@@ -1648,7 +1679,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-11",
   "first_seen": "2026-11-11",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "a-wrinkle-in-time-unknown",
@@ -1684,7 +1716,8 @@
   ],
   "added": "2026-08-04",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "byung-chul-han-absence-on-the-culture-and-philosophy-of-the-far-east",
@@ -1732,7 +1765,8 @@
   "added": "2024-11-29",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "worringer-wilhelm-abstraction-and-empathy-psychology-of-style",
@@ -1780,7 +1814,8 @@
   "added": "2023-12-16",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "john-curran-agatha-christies-murder-in-the-making",
@@ -1817,7 +1852,8 @@
   ],
   "added": "2026-06-30",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "michael-crichton-airframe",
@@ -1853,7 +1889,8 @@
   ],
   "added": "2024-12-09",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Ajaya: Roll of the Dice",
@@ -1879,7 +1916,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-11",
   "first_seen": "2026-11-11",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "alchemy-rory-sutherland",
@@ -1955,7 +1993,8 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-11-23",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "alice-christina-henry",
@@ -2007,7 +2046,8 @@
   ],
   "added": "2025-05-26",
   "first_seen": "",
-  "pitch_source": "verified (book file)"
+  "pitch_source": "verified (book file)",
+  "no_cover": false
  },
  {
   "id": "all-art-is-propaganda-george-orwell",
@@ -2044,7 +2084,8 @@
   ],
   "added": "2026-11-01",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "all-marketers-are-liars-seth-godin",
@@ -2096,7 +2137,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "all-tomorrows-cm-kosemen-unknown",
@@ -2133,7 +2175,8 @@
   "added": "2024-11-27",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "won-pyung-sohn-almond-won-pyung-sohn",
@@ -2217,7 +2260,8 @@
   ],
   "added": "2025-05-26",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "neil-gaiman-american-gods",
@@ -2275,7 +2319,8 @@
   ],
   "added": "2024-12-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "amusing-ourselves-to-death-neil-postman",
@@ -2361,7 +2406,8 @@
   ],
   "added": "2025-03-25",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "an-outline-of-philosophy-unknown",
@@ -2407,7 +2453,8 @@
   ],
   "added": "2026-06-12",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "anathem-neil-stephenson",
@@ -2459,7 +2506,8 @@
   ],
   "added": "2025-02-10",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "animal-farm-by-george-orwell-george-orwell",
@@ -2513,7 +2561,8 @@
   ],
   "added": "2026-05-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "apropos-of-nothing-woody-allen",
@@ -2568,7 +2617,8 @@
   ],
   "added": "2026-10-09",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "art-as-therapy-alain-de-botton",
@@ -2604,7 +2654,8 @@
   ],
   "added": "2026-10-22",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "isaac-asimov-asimov-s-mysteries",
@@ -2683,7 +2734,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-11",
   "first_seen": "2026-11-11",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "atomic-habits-james-clear",
@@ -2733,7 +2785,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "attached-amir-levine",
@@ -2785,7 +2838,8 @@
   ],
   "added": "2025-04-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "audition-ryu-murakami",
@@ -2836,7 +2890,8 @@
   ],
   "added": "2026-09-07",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "awara-bheed-ke-khatare-harishankar-parsai",
@@ -2939,7 +2994,8 @@
   ],
   "added": "2026-09-01",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "axiom-s-end-lindsay-ellis",
@@ -2991,7 +3047,8 @@
   ],
   "added": "2022-04-07",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "bahut-door-kitni-door-hota-hai-manav-kaul",
@@ -3029,7 +3086,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-01-bakemonogatari",
@@ -3061,7 +3119,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-01-5-bakemonogatari",
@@ -3098,7 +3157,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-02-bakemonogatari",
@@ -3124,7 +3184,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "joe-abercrombie-before-they-are-hanged",
@@ -3177,7 +3238,8 @@
   ],
   "added": "2022-02-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "beloved-tonimorrison",
@@ -3223,7 +3285,8 @@
   ],
   "added": "2026-11-01",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "best-of-satyajit-ray-satyajit-ray",
@@ -3328,7 +3391,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "geoff-mulgan-big-mind-how-collective-intelligence-can-change-our-world-libgen-li",
@@ -3365,7 +3429,8 @@
   "added": "2025-03-06",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "stephen-king-billy-summers",
@@ -3417,7 +3482,8 @@
   ],
   "added": "2025-01-01",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "bird-by-bird-some-instructions-on-writing-and-life-anne-lamott",
@@ -3585,7 +3651,8 @@
   ],
   "added": "2026-10-22",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "malcom-gladwell-blink",
@@ -3632,7 +3699,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "timothy-snyder-bloodlands-europe-btwn-hitler-stalin",
@@ -3688,7 +3756,8 @@
   "added": "2025-01-15",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "boogiepop-series-volume-01-boogiepop-and-others",
@@ -3735,7 +3804,8 @@
   "added": "2025-10-22",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "boogiepop-series-volume-06-boogiepop-at-dawn",
@@ -3772,7 +3842,8 @@
   "added": "2025-10-22",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "boogiepop-series-volume-02-boogiepop-returns-vs-imaginator-part-1",
@@ -3809,7 +3880,8 @@
   "added": "2025-10-22",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "boogiepop-series-volume-03-boogiepop-returns-vs-imaginator-part-2",
@@ -3846,7 +3918,8 @@
   "added": "2025-10-22",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "book-of-rhymes-adam-bradley",
@@ -3899,7 +3972,8 @@
   ],
   "added": "2026-07-12",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "boom-bubbles-and-the-end-of-stagnation-byrne-hobar",
@@ -3952,7 +4026,8 @@
   ],
   "added": "2026-08-25",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "breakfast-of-champions-kurt-vonnegut-jr",
@@ -4039,7 +4114,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "breakthrough-advertising-eugene-m-schwartz",
@@ -4086,7 +4162,8 @@
   "added": "2025-03-06",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "building-a-second-brain-tiago-forte",
@@ -4234,7 +4311,8 @@
   ],
   "added": "2026-09-28",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "can-t-hurt-me-david-goggins",
@@ -4285,7 +4363,8 @@
   ],
   "added": "2023-09-25",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "cats-cradle-kurt-vonnegut-jr",
@@ -4363,7 +4442,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "james-gleick-chaos-making-a-new-science",
@@ -4443,7 +4523,8 @@
   ],
   "added": "2024-12-03",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "chess-for-zebras-jonathan-rowson",
@@ -4480,7 +4561,8 @@
   "added": "2026-03-26",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "choke-chuck-palahniuk",
@@ -4516,7 +4598,8 @@
   ],
   "added": "2024-12-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "chronicles-of-a-liquid-society-umberto-eco",
@@ -4574,7 +4657,8 @@
   ],
   "added": "2026-10-13",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "cloud-atlas-david-mitchell",
@@ -4632,7 +4716,8 @@
   ],
   "added": "2026-07-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "coin-locker-babies-ryu-murakami",
@@ -4685,7 +4770,8 @@
   ],
   "added": "2026-09-07",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "commodify-your-dissent-thomas-frank",
@@ -4736,7 +4822,8 @@
   ],
   "added": "2026-06-12",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "complete-works-of-ernest-hemingway-ernest-hemingway",
@@ -4786,7 +4873,8 @@
   ],
   "added": "2025-07-27",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "derren-brown-confessions-of-a-conjuror",
@@ -4890,7 +4978,8 @@
   ],
   "added": "2024-12-09",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "consider-this-chuck-palahniuk",
@@ -4940,7 +5029,8 @@
   ],
   "added": "2026-09-02",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "contagious-why-things-catch-on-jonah-berger",
@@ -4989,7 +5079,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "sayaka-murata-convenience-store-woman",
@@ -5036,7 +5127,8 @@
   ],
   "added": "2026-09-25",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "creative-confidence-tom-kelley-david-kelley",
@@ -5086,7 +5178,8 @@
   ],
   "added": "2023-07-24",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "crime-and-punishment-fyodor-dostoevsky",
@@ -5152,7 +5245,8 @@
   ],
   "added": "2026-10-16",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "geoffrey-moore-crossing-the-chasm",
@@ -5196,7 +5290,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "neal-stephenson-cryptonomicon",
@@ -5254,7 +5349,8 @@
   ],
   "added": "2025-10-09",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "danse-macabre-stephen-king",
@@ -5300,7 +5396,8 @@
   ],
   "added": "2021-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "blake-crouch-dark-matter",
@@ -5356,7 +5453,8 @@
   ],
   "added": "2025-02-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "malcolm-gladwell-david-and-goliath",
@@ -5409,7 +5507,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "dead-souls-nikolai-gogol",
@@ -5485,7 +5584,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "deep-work-cal-newport",
@@ -5536,7 +5636,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "demian-herman-hesse",
@@ -5624,7 +5725,8 @@
   ],
   "added": "2025-06-16",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "demons-fyodor-dostoyevsky",
@@ -5677,7 +5779,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "did-somebody-say-totalitarianism-slavoj-zizek",
@@ -5730,7 +5833,8 @@
   ],
   "added": "2026-06-12",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Do Androids Dream of Electric Sheep?",
@@ -5756,7 +5860,8 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-11-21",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "rowan-williams-dostoevsky-language-faith-and-fiction",
@@ -5804,14 +5909,15 @@
   "added": "2023-07-22",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "title": "Dune 1",
   "author": "Frank Herbert",
   "id": "dune-1-frank-herbert",
   "category": "Fiction & Non-Fiction",
-  "cover_url": "covers/1Dedw5KOONe-x_MhRPqV9SNCUwej_E3s8.jpg",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/1000x1000bb.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -5830,7 +5936,8 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-11-29",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "dungeon-crawler-carl-matt-dinniman",
@@ -5879,7 +5986,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "east-of-eden-john-steinbeck",
@@ -5959,7 +6067,8 @@
   ],
   "added": "2025-06-28",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "hannah-arendt-eichmann-in-jerusalem-a-report-on-the-banality-of-evil",
@@ -6035,7 +6144,8 @@
   ],
   "added": "2026-08-22",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "elena-knows-claudia-pineiro",
@@ -6120,7 +6230,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "orson-scott-card-ender-s-game",
@@ -6201,7 +6312,8 @@
   ],
   "added": "2024-12-29",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "everybody-lies-seth-stephens-davidowitz",
@@ -6251,7 +6363,8 @@
   ],
   "added": "2025-02-04",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "ann-handley-everybody-writes",
@@ -6288,7 +6401,8 @@
   "added": "2021-11-15",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "fahrenheit-451-ray-bradbury",
@@ -6346,7 +6460,8 @@
   ],
   "added": "2026-07-20",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "alex-verus-1-fated-benedict-jacka",
@@ -6378,7 +6493,8 @@
   "added": "2026-11-04",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "fear-and-loathing-in-las-vegas-hunter-s-thompson",
@@ -6424,7 +6540,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "fear-and-loathing-on-the-campaign-trail-7-hunter-s-thompson",
@@ -6471,7 +6588,8 @@
   "added": "2026-11-03",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "feline-philosophy-john-gray-john-gray",
@@ -6559,7 +6677,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "fight-club-chuck-palahniuk",
@@ -6611,7 +6730,8 @@
   ],
   "added": "2024-12-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "plato-five-dialogues",
@@ -6657,7 +6777,8 @@
   ],
   "added": "2025-12-22",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "flow-mihaly-csikszentmihalyi",
@@ -6706,7 +6827,8 @@
   ],
   "added": "2021-07-27",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "issac-asimov-foundation",
@@ -6742,7 +6864,8 @@
   ],
   "added": "2025-02-10",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "oliver-burkeman-four-thousand-weeks-time-management-for-mortals-libgen-li",
@@ -6826,7 +6949,8 @@
   ],
   "added": "2026-07-10",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Fourteen Days",
@@ -6853,7 +6977,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-23",
   "pitch_source": "verified (book file)",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "frankenstein-mary-shelley",
@@ -6939,7 +7064,8 @@
   ],
   "added": "2025-02-10",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "freakonomics-unknown",
@@ -6985,7 +7111,8 @@
   ],
   "added": "2023-06-12",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "richard-bandler-frogs-into-princes",
@@ -7011,7 +7138,8 @@
   "added": "2020-08-18",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "reading-order-unknown",
@@ -7020,7 +7148,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1HMmU3mY-klKxO7IZi7MklM97Sj3QxDud/view",
-  "cover_url": null,
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/cf/56/79/cf567940-1a2f-e6df-594c-f6fd4a2292c6/c5691309-032b-4069-a504-cad8d2f67805_cover_image.jpg/1000x1000bb.jpg",
   "pitch": "",
   "why_love": "Reading Order is the unauthorized, unnamed sibling of a publishing phenomenon, and it belongs here precisely because the synopsis reads like a plot summary written by someone who only half-remembers the book. What it preserves is the bones of Harry's fifth year: the Dementor attack on Dudley, the cold machinery of the Ministry's denial, the gathering at Grimmauld Place, and Snape's grim, reluctant tutelage in the arts of mind-defense. Reading it, you feel the dread of a boy who knows the storm is coming and is being told, by everyone with authority, to sit quietly. That tension between knowing and being disbelieved is the emotional engine of the whole series, and this summary captures it cleanly. Keep it for the moment you want to remember why the story hooked you at all.",
   "tags": [
@@ -7042,7 +7170,7 @@
   "is_fun_pick": true,
   "drive_id": "1HMmU3mY-klKxO7IZi7MklM97Sj3QxDud",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1HMmU3mY-klKxO7IZi7MklM97Sj3QxDud&export=download",
-  "no_cover": true,
+  "no_cover": false,
   "categories": [
    "Fiction & Non-Fiction"
   ],
@@ -7101,7 +7229,8 @@
   ],
   "added": "2025-10-29",
   "first_seen": "",
-  "pitch_source": "verified (Open Library)"
+  "pitch_source": "verified (Open Library)",
+  "no_cover": false
  },
  {
   "title": "Giovanni's Room",
@@ -7127,7 +7256,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-11",
   "first_seen": "2026-11-11",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "jennifer-burns-goddess-of-the-market",
@@ -7233,7 +7363,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "gonzo-jann-s-wenner",
@@ -7269,7 +7400,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "good-stories-on-ai-and-future-ke-unknown",
@@ -7305,7 +7437,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "matthew-mcconaughey-greenlights",
@@ -7356,7 +7489,8 @@
   ],
   "added": "2026-07-12",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "gunahon-ka-devta-dharmaveer-bharti",
@@ -7442,7 +7576,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "jared-diamond-guns-germs-and-steel",
@@ -7496,7 +7631,8 @@
   ],
   "added": "2025-01-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Hamlet",
@@ -7523,7 +7659,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-21",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-09-hanamonogatari",
@@ -7560,7 +7697,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "salman-rushdie-haroun-and-the-sea-of-stories",
@@ -7596,7 +7734,8 @@
   ],
   "added": "2020-10-07",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "harry-potter-and-the-chamber-of-secrets-j-k-rowling",
@@ -7645,7 +7784,8 @@
   ],
   "added": "2023-07-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "harry-potter-and-the-cursed-child-parts-one-and-two-j-k-rowling",
@@ -7690,7 +7830,8 @@
   ],
   "added": "2023-07-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "harry-potter-and-the-deathly-hallows-j-k-rowling",
@@ -7748,7 +7889,8 @@
   ],
   "added": "2023-07-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "harry-potter-and-the-goblet-of-fire-j-k-rowling",
@@ -7804,7 +7946,8 @@
   ],
   "added": "2023-07-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "harry-potter-and-the-half-blood-prince-j-k-rowling",
@@ -7855,7 +7998,8 @@
   ],
   "added": "2023-07-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "harry-potter-and-the-order-of-the-phoenix-j-k-rowling",
@@ -7904,7 +8048,8 @@
   ],
   "added": "2023-07-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "harry-potter-and-the-prisoner-of-azkaban-j-k-rowling",
@@ -7954,7 +8099,8 @@
   ],
   "added": "2023-07-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "harry-potter-and-the-sorcerer-s-stone-j-k-rowling",
@@ -7997,7 +8143,8 @@
   ],
   "added": "2023-07-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Haunted: Tales of the Grotesque",
@@ -8024,7 +8171,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-11",
   "first_seen": "2026-11-11",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "joe-hill-heart-shaped-box",
@@ -8061,7 +8209,8 @@
   "added": "2026-07-08",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (book file)"
+  "pitch_source": "verified (book file)",
+  "no_cover": false
  },
  {
   "id": "heartburn-nora-ephron",
@@ -8204,7 +8353,8 @@
   ],
   "added": "2026-11-03",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "oliver-burkeman-help-libgen-li",
@@ -8257,7 +8407,8 @@
   "added": "2026-07-10",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (book file)"
+  "pitch_source": "verified (book file)",
+  "no_cover": false
  },
  {
   "title": "Henry V",
@@ -8283,7 +8434,8 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-11-21",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "here-richard-mcguire",
@@ -8329,7 +8481,8 @@
   ],
   "added": "2026-09-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "hey-whipple-squeeze-this-the-classic-guide-to-creating-great-ads-luke-sullivan",
@@ -8471,7 +8624,8 @@
   ],
   "added": "2026-11-03",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "how-brands-grow-byron-sharp",
@@ -8523,7 +8677,8 @@
   ],
   "added": "2026-07-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "how-to-adhd-jessica-mccabe",
@@ -8573,7 +8728,8 @@
   ],
   "added": "2025-07-13",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "how-to-be-miserable-randy-j-paterson",
@@ -8624,7 +8780,8 @@
   ],
   "added": "2025-12-20",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "how-to-not-die-alone-logan-ury",
@@ -8674,7 +8831,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "kristen-perrin-how-to-solve-your-own-murder",
@@ -8725,7 +8883,8 @@
   ],
   "added": "2026-09-25",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "how-to-travel-with-a-salmon-other-essays-umberto-eco",
@@ -8781,7 +8940,8 @@
   "added": "2026-07-12",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "how-to-win-at-chess-2-next-level-levy-rozman",
@@ -8820,7 +8980,8 @@
    "Fiction & Non-Fiction"
   ],
   "added": "2026-11-21",
-  "first_seen": ""
+  "first_seen": "",
+  "no_cover": false
  },
  {
   "id": "how-to-win-at-chess-1-levy-rozman",
@@ -8859,7 +9020,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "how-to-win-friends-and-influence-people-dale-carnegie",
@@ -8908,7 +9070,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "hunger-choi-jin-young",
@@ -8967,7 +9130,8 @@
   "added": "2026-08-12",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "i-am-malala-malala-yousafzai",
@@ -9022,7 +9186,8 @@
   ],
   "added": "2026-10-13",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "kara-kennedy-i-will-never-leave-you",
@@ -9072,7 +9237,8 @@
   "added": "2026-06-22",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "ikigai-the-japanese-secret-to-a-long-and-happy-life-h-ctor-garc-a",
@@ -9124,7 +9290,8 @@
   ],
   "added": "2021-03-14",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "roland-barthes-image-music-text",
@@ -9162,7 +9329,8 @@
   "added": "2024-12-03",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Open Library)"
+  "pitch_source": "verified (Open Library)",
+  "no_cover": false
  },
  {
   "id": "pranay-lal-indica-a-deep-natural-history-of-the-indian-subcontinent",
@@ -9216,7 +9384,8 @@
   "added": "2026-09-14",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "david-foster-wallace-infinite-jest",
@@ -9272,7 +9441,8 @@
   ],
   "added": "2026-09-19",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "influence-the-psychology-of-persuasion-robert-b-cialdini",
@@ -9322,7 +9492,8 @@
   "added": "2026-10-19",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "inspired-marty-cagan",
@@ -9406,7 +9577,8 @@
   ],
   "added": "2025-01-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "invisible-monsters-chuck-palahniuk",
@@ -9458,7 +9630,8 @@
   "added": "2024-12-08",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "stephen-king-it",
@@ -9504,7 +9677,8 @@
   ],
   "added": "2024-11-12",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "it-was-the-best-of-sentences-it-was-the-worst-of-sentences-june-casagrande",
@@ -9559,7 +9733,8 @@
   ],
   "added": "2021-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "japans-historical-arc-from-feuda-unknown",
@@ -9585,7 +9760,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "john-dies-at-the-end-david-wong",
@@ -9639,7 +9815,8 @@
   ],
   "added": "2025-02-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "jung-s-map-of-the-soul-an-introduction-murray-stein",
@@ -9692,7 +9869,8 @@
   ],
   "added": "2025-12-23",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "junkie-william-s-burroughs",
@@ -9747,7 +9925,8 @@
   ],
   "added": "2024-11-29",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-08-kabukimonogatari",
@@ -9798,7 +9977,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "kane-and-abel-jeffery-archer",
@@ -9830,7 +10010,8 @@
   ],
   "added": "2026-10-09",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "jonathan-sperber-a-nineteenth-century-life",
@@ -9886,7 +10067,8 @@
   "added": "2025-01-28",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "kim-jiyoung-born-1982-cho-nam-joo",
@@ -9922,7 +10104,8 @@
   ],
   "added": "2026-11-04",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Kindred",
@@ -9998,7 +10181,8 @@
   ],
   "added": "2026-07-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "banana-yoshimoto-kitchen",
@@ -10035,7 +10219,8 @@
   "added": "2020-11-06",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-03-kizumonogatari",
@@ -10080,7 +10265,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "know-my-name-a-memoir-chanel-miller",
@@ -10139,7 +10325,8 @@
   ],
   "added": "2025-02-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-12-koimonogatari",
@@ -10191,7 +10378,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-14-koyomimonogatari",
@@ -10228,7 +10416,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-14-5-koyomimonogatari",
@@ -10265,7 +10454,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "zaregoto-volume-03-kubitsuri-high-school",
@@ -10291,7 +10481,8 @@
   "added": "2025-10-22",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "kurukshetra-dinkar",
@@ -10300,7 +10491,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1sWEUQlf1Xei_hnW9CqBB-4S8zdUfxIM_/view",
-  "cover_url": null,
+  "cover_url": "covers/1sWEUQlf1Xei_hnW9CqBB-4S8zdUfxIM_.jpg",
   "pitch": "Standing amid the catastrophic wreckage of the Mahabharata war, Yudhishthira is crushed not by the physical dangers of the battlefield, but by an unbearable psychological and moral reckoning. Having finally won the crown through unprecedented bloodshed, he finds himself entirely hollowed out, forced to confront the hor...",
   "why_love": "Holds 4 featured entries in the master Quote Bank, noted for unforgettable rhythm and scene clarity.\n\nWidely cited for its singular narrative perspective, exploring the sharp edges of human vulnerability and craft.\n\nIt grips you through sheer precision of voice—unsparing, sharp, and impossible to forget once read.",
   "tags": [
@@ -10346,7 +10537,7 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified"
  },
  {
@@ -10374,7 +10565,8 @@
   "added": "2024-11-29",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "lessons-in-stoicism-john-sellers-john-sellars",
@@ -10423,7 +10615,8 @@
   ],
   "added": "2025-12-24",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "seneca-letters-on-ethics",
@@ -10481,7 +10674,8 @@
   ],
   "added": "2025-12-24",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "rilke-letters-to-a-young-poet",
@@ -10490,7 +10684,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1LOHo-ITMfppByUGe_PxgDNJHy0zs3xLL/view",
-  "cover_url": null,
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/17/78/f9/1778f970-7b9e-187e-4681-c9ccc1831dc5/9780241252062.jpg/1000x1000bb.jpg",
   "pitch": "Letters written to F.X. Kappus during the years 1903-1908. Chronicle of Rilkes's life for the years 1903-1908 (p. 81-123).",
   "why_love": "Rilke's letters to F.X. Kappus, a young cadet who had sent the poet his verses and asked for judgment, are a masterclass in how to live a creative life without flinching. Rilke does not hand down a verdict on the poems. He asks the boy to go inward, to find out whether he would die if writing were forbidden to him, and then to build his solitude into something worth inhabiting. The prose has the slow, deliberate rhythm of a man talking softly across a table at midnight, each sentence weighted as if it might be the last thing he says.\n\nWhat makes this book essential is its unembarrassed seriousness about inner life at a moment when Europe was sliding toward catastrophe. Read the 1903-1908 chronicle alongside the letters and you see the poet himself wrestling with the same solitude he prescribes: restless travel, the pull of Paris, the struggle to protect his work. It is a book that teaches patience as a discipline, and it keeps teaching long after the last page.",
   "tags": [
@@ -10522,7 +10716,7 @@
   "is_fun_pick": true,
   "drive_id": "1LOHo-ITMfppByUGe_PxgDNJHy0zs3xLL",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1LOHo-ITMfppByUGe_PxgDNJHy0zs3xLL&export=download",
-  "no_cover": true,
+  "no_cover": false,
   "categories": [
    "Fiction & Non-Fiction",
    "Essays"
@@ -10613,7 +10807,8 @@
   ],
   "added": "2026-10-11",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Life After Life",
@@ -10639,7 +10834,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-11",
   "first_seen": "2026-11-11",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "linchpin-seth-godin",
@@ -10690,7 +10886,8 @@
   "added": "2022-08-30",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "mary-kubica-local-woman-missing-libgen-li",
@@ -10740,7 +10937,8 @@
   ],
   "added": "2025-01-11",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Logic Beach, Part 1",
@@ -10766,7 +10964,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-11",
   "first_seen": "2026-11-11",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "logicomix-a-search-for-truth",
@@ -10802,7 +11001,8 @@
   ],
   "added": "2026-09-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "rand-fishkin-lost-and-founder",
@@ -10855,7 +11055,8 @@
   ],
   "added": "2025-02-13",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "love-is-a-dog-from-hell-charles-bukowski",
@@ -10931,7 +11132,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "love-letters-virginia-woolf-and-vita-sackville-west",
@@ -10990,7 +11192,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "maangchi-s-real-korean-cooking-unknown",
@@ -11036,7 +11239,8 @@
   ],
   "added": "2021-01-16",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Macbeth (Norton Critical Edition)",
@@ -11063,7 +11267,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-21",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "made-to-stick-chip-and-dan-heath",
@@ -11113,7 +11318,8 @@
   ],
   "added": "2023-07-22",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Magic Is Dead",
@@ -11188,7 +11394,8 @@
   ],
   "added": "2025-02-09",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "carl-jung-man-and-his-symbols",
@@ -11235,7 +11442,8 @@
   ],
   "added": "2024-12-03",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "man-s-search-for-meaning-victor-frankl",
@@ -11321,7 +11529,8 @@
   ],
   "added": "2025-02-09",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "maus-a-survivor-s-tale",
@@ -11367,7 +11576,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "maybe-you-should-talk-to-someone-lori-gottlieb",
@@ -11417,7 +11627,8 @@
   ],
   "added": "2025-06-17",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "media-control-noam-chomsky",
@@ -11469,7 +11680,8 @@
   ],
   "added": "2025-03-25",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "meditations-marcus-aurelius-gregory-hays-translation",
@@ -11526,7 +11738,8 @@
   ],
   "added": "2025-12-24",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "meditations-for-mortals-four-weeks-to-embrace-your-limitations-and-make-time-for-what-counts-oliver-burkeman-107217730-libgen-li-oliver-burkeman",
@@ -11609,7 +11822,8 @@
   "added": "2026-07-10",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "adolf-hitler-mein-kampf-ralph-manheim-translation",
@@ -11645,7 +11859,8 @@
   ],
   "added": "2026-10-31",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "robert-houdin-memoirs-of-robert-houdin",
@@ -11672,7 +11887,8 @@
   "added": "2017-10-08",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "carl-jung-memories-dreams-reflections",
@@ -11719,7 +11935,8 @@
   ],
   "added": "2025-03-27",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "men-without-women-haruki-murakami",
@@ -11802,7 +12019,8 @@
   ],
   "added": "2026-10-11",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "mindset-carol-s-dweck",
@@ -11848,7 +12066,8 @@
   ],
   "added": "2023-08-19",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "mirror-maker-simplified-stephen-fox",
@@ -11902,7 +12121,8 @@
   ],
   "added": "2026-01-14",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "misbehaving-richard-thaler",
@@ -11953,7 +12173,8 @@
   ],
   "added": "2023-07-24",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "brandon-sanderson-secret-history",
@@ -11989,7 +12210,8 @@
   ],
   "added": "2023-03-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "walter-tevis-mockingbird",
@@ -12045,7 +12267,8 @@
   ],
   "added": "2026-06-22",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "monetizing-innovation-ramanujam-madhavan-tacke-georg",
@@ -12071,7 +12294,8 @@
   "added": "2023-07-24",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "title": "Money",
@@ -12146,7 +12370,8 @@
   ],
   "added": "2025-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "moonwalking-with-einstein-the-art-and-science-of-remembering-everything-joshua-foer",
@@ -12197,7 +12422,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Nehru: An Invention of India",
@@ -12224,7 +12450,8 @@
   "is_fun_pick": true,
   "cover_source": "verified",
   "enriched": "2026-11-21",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-06-nekomonogatari",
@@ -12261,7 +12488,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-07-nekomonogatari",
@@ -12313,7 +12541,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "chris-voss-never-split-the-difference",
@@ -12359,7 +12588,8 @@
   ],
   "added": "2020-05-13",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "aristotle-nicomachean-ethics",
@@ -12395,7 +12625,8 @@
   ],
   "added": "2025-12-22",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-04-nisemonogatari",
@@ -12575,7 +12806,8 @@
   ],
   "added": "2026-09-01",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "No Longer Human",
@@ -12602,7 +12834,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-21",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "no-more-mr-nice-guy-robert-glove-dr-robert-a-glover",
@@ -12652,7 +12885,8 @@
   ],
   "added": "2025-04-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "no-nation-for-women-priyanka-dubey",
@@ -12661,7 +12895,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1YcqCAeBWf6BSI67s8m_ZTZ29t3KxByib/view",
-  "cover_url": null,
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/6c/e6/a6/6ce6a6ee-44c3-97e0-f4c9-660b6d2da5c4/9789386797117.jpg/1000x1000bb.jpg",
   "pitch": "No Nation for Women takes a hard, close look at what makes India unsafe for its women — from custodial rapes and honour killings to rapes of minors and trafficking — the author uncovers many unpalatable truths behind what we are familiar with as newspaper headlines only... Numbers convey, in part, why India is referred to as one of the world’s rape capitals — one woman is raped every 15 minutes; and, in 50 years, there has been a staggering rise of 873 per cent in sexual crimes against girls.   And beyond the numbers and statistics, there are stories, often unreported — of women in Damoh, Madhya Pradesh, who are routinely raped if they spurn the advances of men; of girls from de-notified tribes in central India who have no recourse to justice if sexually violated; of victimized lower-caste girls in small-town Baduan, Uttar Pradesh; of frequent dislocation faced by survivor families in West Bengal; of political wrath turning into rape in Tripura.   Priyanka Dubey travels through large swathes of India, over a period of six years, to uncover the accounts of disenfranchised women who are caught in the grip of patriarchy and violence. She asks if, after the globally reported December 2012 gang-rape of ‘Nirbhaya’ in New Delhi, India’s gender narrative has shifted — and, if it hasn’t, what needs to be done to make this a nation worthy of its women.",
   "why_love": "A celebrated work in Priyanka Dubey's repertoire that stands out for its sharp observational eye and uncompromising voice. Added to this collection because it cuts through standard genre clichés, rewarding curious readers with rich narrative rhythm and ideas that linger long after the final page.",
   "tags": [
@@ -12678,7 +12912,7 @@
   ],
   "added": "2026-10-11",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "verified (Apple Books)"
  },
@@ -12707,7 +12941,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-21",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "notes-from-underground-the-double-fyodor-dostoevsky",
@@ -12766,7 +13001,8 @@
   ],
   "added": "2026-10-16",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "nothing-lasts-forever-jerry-roderick-thorp",
@@ -12816,7 +13052,8 @@
   ],
   "added": "2026-09-07",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "nudge-richard-h-thaler-prof-cass-r-sunstein",
@@ -12825,7 +13062,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1G0rB4jRrgY0WhIY-nGS8v4WfEVRdit1q/view",
-  "cover_url": null,
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/56/9c/28/569c280d-f115-9adf-8050-e84b501c0500/9780525508526.d.jpg/1000x1000bb.jpg",
   "pitch": "Thaler and Sunstein develop libertarian paternalism as a middle path between command-and-control and strict-neutrality choice architectures.  Libertarian paternalism protects humans against their damaging psychological traits (inertia, bounded rationality, undue influence) by exploiting those habits to nudge people into making better choices.",
   "why_love": "Nudge is the rare policy book that reads like a detective story about our own stupidity, and I keep it on my shelf precisely because it refuses to flatter the reader. Thaler and Sunstein write with the brisk, almost conspiratorial confidence of two men who have found a lever in the machinery of everyday life and cannot resist showing you where it is. The prose never gets lost in jargon; each chapter opens with a concrete scene, a cafeteria tray, a retirement form, a fly etched into a urinal, and only then unfolds the theory. That rhythm, anecdote to insight to implication, is what makes the book feel less like a treatise and more like a magic trick you are allowed to watch from behind the curtain. Its real obsession is the gap between what we choose and what we would choose if we were paying attention, and it is hard to finish without suspecting your own defaults are being quietly authored by someone.",
   "tags": [
@@ -12857,7 +13094,7 @@
   "is_fun_pick": true,
   "drive_id": "1G0rB4jRrgY0WhIY-nGS8v4WfEVRdit1q",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1G0rB4jRrgY0WhIY-nGS8v4WfEVRdit1q&export=download",
-  "no_cover": true,
+  "no_cover": false,
   "categories": [
    "Fiction & Non-Fiction"
   ],
@@ -12940,7 +13177,8 @@
   "added": "2026-07-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "dean-koontz-odd-thomas",
@@ -12976,7 +13214,8 @@
   ],
   "added": "2025-01-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "david-ogilvy-ogilvy-on-advertising",
@@ -13026,7 +13265,8 @@
   ],
   "added": "2025-02-09",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "susan-orlean-on-animals",
@@ -13079,7 +13319,8 @@
   ],
   "added": "2026-07-24",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "on-cats-charles-bukowski",
@@ -13132,7 +13373,8 @@
   ],
   "added": "2026-10-23",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "on-literature-umberto-eco",
@@ -13185,7 +13427,8 @@
   "added": "2026-07-12",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "on-writing-well-the-classic-guide-to-writing-nonfiction-william-zinsser",
@@ -13239,7 +13482,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "stephen-king-on-writing",
@@ -13286,7 +13530,8 @@
   ],
   "added": "2021-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "One Hundred Years of Solitude",
@@ -13312,7 +13557,8 @@
   ],
   "is_fun_pick": true,
   "cover_source": "verified",
-  "enriched": "2026-11-21"
+  "enriched": "2026-11-21",
+  "no_cover": false
  },
  {
   "id": "one-part-woman-perumal-murugan",
@@ -13406,7 +13652,8 @@
   ],
   "added": "2026-10-16",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "one-plus-one-equals-three-dave-trott",
@@ -13457,7 +13704,8 @@
   ],
   "added": "2021-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-11-onimonogatari",
@@ -13511,7 +13759,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "oscar-wilde-only-dull-people-are-brilliant-at-breakfast",
@@ -13567,7 +13816,8 @@
   ],
   "added": "2024-12-09",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Oryx and Crake",
@@ -13593,7 +13843,8 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-11-23",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Othello",
@@ -13620,7 +13871,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-21",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-10-otorimonogatari",
@@ -13673,7 +13925,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "outliers-malcolm-gladwell",
@@ -13712,7 +13965,8 @@
   ],
   "added": "2025-03-25",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-15-owarimonogatari",
@@ -13759,7 +14013,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-16-owarimonogatari",
@@ -13796,7 +14051,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-17-owarimonogatari",
@@ -13833,7 +14089,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "owning-your-own-shadow-robert-a-johnson-robert-a-johnson",
@@ -13886,7 +14143,8 @@
   ],
   "added": "2025-04-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Parable of the Sower",
@@ -13912,7 +14170,8 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-11-23",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "paradise-and-other-stories-khushwant-singh",
@@ -13921,7 +14180,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1RP98oafjMdvL9BKSLvEP9iau0BPon06z/view",
-  "cover_url": null,
+  "cover_url": "covers/1RP98oafjMdvL9BKSLvEP9iau0BPon06z.jpg",
   "pitch": "'Balzac could not have done better' —The Financial Express In this sparkling collection of stories, India's best-known writer addresses some pertinent questions: Why do we believe in miracles? Can a horoscope guarantee the perfect wife? Is the Kamasutra a useful manual for newlyweds? Margaret Bloom arrives in Haridwar from New York to save her soul. But she soon discovers that there are temptations even on the banks of the holy Ganga. Madan Mohan Pandey, amateur astrologer and scholar of ancient Hindu texts, finds to his horror that his doe-like bride is not quite what he had expected. Pious Zora Singh, Pride of the Nation, rumoured to be a chaar sau bees and a womanizer, silences his detractors by earning the Bharat Ratna. Devi Lal makes his peace with a fickle God when his daughter-in-law delivers a son, following secret visits to the Peer Sahib's tomb. And Vijay Lall, emboldened by his miraculous escape from death, decides to act upon his silent obsession with Karuna...",
   "why_love": "Holds 4 featured entries in the master Quote Bank, noted for unforgettable rhythm and scene clarity.\n\nWidely cited for its singular narrative perspective, exploring the sharp edges of human vulnerability and craft.\n\nIt grips you through sheer precision of voice—unsparing, sharp, and impossible to forget once read.",
   "tags": [
@@ -13966,7 +14225,7 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "verified (book file)"
  },
@@ -14020,7 +14279,8 @@
   ],
   "added": "2026-09-14",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "stephen-king-pet-sematary",
@@ -14075,7 +14335,8 @@
   "added": "2024-11-12",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "piranesi-susanna-clarke",
@@ -14129,7 +14390,8 @@
   ],
   "added": "2026-07-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "pity-the-reader-kurt-vonnegut",
@@ -14207,7 +14469,8 @@
   ],
   "added": "2026-10-23",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "play-bigger-al-ramadan-dave-peterson-christopher-lochhead",
@@ -14257,7 +14520,8 @@
   ],
   "added": "2023-07-24",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "tara-mohr-playing-big",
@@ -14307,7 +14571,8 @@
   ],
   "added": "2024-12-22",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Poems for the Lost (Because I'm Lost Too)",
@@ -14368,7 +14633,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "poonachi-perumal-murugan",
@@ -14454,7 +14720,8 @@
   ],
   "added": "2026-10-16",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "positioning-al-ries-philip-kotler",
@@ -14502,7 +14769,8 @@
   "added": "2025-03-06",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "robert-cialdini-pre-suasion",
@@ -14555,7 +14823,8 @@
   "added": "2025-03-06",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Open Library)"
+  "pitch_source": "verified (Open Library)",
+  "no_cover": false
  },
  {
   "id": "predatory-thinking-dave-trott",
@@ -14581,7 +14850,8 @@
   "added": "2022-01-05",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "predictably-irrational-dan-ariely",
@@ -14627,7 +14897,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "andy-weir-project-hail-mary",
@@ -14680,7 +14951,8 @@
   ],
   "added": "2024-12-12",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "propaganda-jacques-ellul",
@@ -14726,7 +14998,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "quiet-susan-cain",
@@ -14783,7 +15056,8 @@
   ],
   "added": "2025-02-13",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "chuck-palahniuk-rant-the-oral-biography-of-buster-casey-palahniuk-chuck",
@@ -14835,7 +15109,8 @@
   ],
   "added": "2024-12-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Ready To Fire",
@@ -14862,7 +15137,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-23",
   "pitch_source": "verified (book file)",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "red-rising-pierce-brown",
@@ -14915,7 +15191,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "replay-ken-grimwood",
@@ -14967,7 +15244,8 @@
   ],
   "added": "2025-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "rest-alex-pang",
@@ -15018,7 +15296,8 @@
   ],
   "added": "2025-03-27",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "review-of-mein-kampf-by-adolf-hitler-george-orwell",
@@ -15056,7 +15335,8 @@
   "added": "2026-10-31",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "michael-crichton-rising-sun",
@@ -15109,7 +15389,8 @@
   ],
   "added": "2024-12-09",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "risk-savvy-how-to-make-good-decisions-gerd-gigerenzer",
@@ -15197,7 +15478,8 @@
   "added": "2026-11-04",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "roadside-picnic-arkady-and-boris",
@@ -15244,7 +15526,8 @@
   ],
   "added": "2026-08-31",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Romeo and Juliet",
@@ -15270,7 +15553,8 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-11-21",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "russian-short-stories-from-pushkin-to-buida-chandler-robert",
@@ -15322,7 +15606,8 @@
   ],
   "added": "2023-07-22",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "salt-fat-acid-heat-samin-nosrat",
@@ -15376,7 +15661,8 @@
   ],
   "added": "2025-02-04",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "say-nothing-patrick-radden-keefe",
@@ -15422,7 +15708,8 @@
   ],
   "added": "2026-11-03",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "scene-75-rahi-masoom-raza",
@@ -15472,7 +15759,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "scum-manifesto-valerie-solanas",
@@ -15525,7 +15813,8 @@
   ],
   "added": "2026-09-28",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "second-look-issue-one",
@@ -15577,7 +15866,8 @@
   "added": "2026-07-23",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "selected-essays-george-orwell",
@@ -15637,7 +15927,8 @@
   "added": "2026-07-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "neal-stephenson-seveneves",
@@ -15691,7 +15982,8 @@
   ],
   "added": "2025-11-04",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "brandon-sanderson-shadows-of-self",
@@ -15742,7 +16034,8 @@
   ],
   "added": "2023-03-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "sharp-objects-gillian-flynn",
@@ -15778,7 +16071,8 @@
   ],
   "added": "2026-10-29",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "short-storybaazi-divya-prakash-dubey",
@@ -15816,7 +16110,8 @@
   "added": "2021-11-15",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "herman-hesse-siddhartha",
@@ -15862,7 +16157,8 @@
   ],
   "added": "2025-01-07",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "constance-hale-sin-and-syntax",
@@ -15918,7 +16214,8 @@
   ],
   "added": "2021-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "six-walks-in-the-fictional-woods-umberto-eco",
@@ -16023,7 +16320,8 @@
   ],
   "added": "2026-07-12",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "skeleton-creek-1-carman-patrick",
@@ -16076,7 +16374,8 @@
   ],
   "added": "2026-09-25",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "slaughterhouse-five-kurt-vonnegut-jr",
@@ -16132,7 +16431,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "neal-stephenson-snow-crash",
@@ -16190,7 +16490,8 @@
   ],
   "added": "2025-10-09",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "david-guterson-snow-falling-on-cedars",
@@ -16248,7 +16549,8 @@
   ],
   "added": "2025-01-01",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "socialism-utopian-and-scientific-frederick-engels",
@@ -16302,7 +16604,8 @@
   ],
   "added": "2026-06-12",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "solaris-stanislaw-lem",
@@ -16379,7 +16682,8 @@
   ],
   "added": "2025-02-10",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "song-of-solomon-toni-morrison",
@@ -16425,7 +16729,8 @@
   ],
   "added": "2026-11-01",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "michael-crichton-sphere",
@@ -16479,7 +16784,8 @@
   ],
   "added": "2024-12-09",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "steal-like-an-artist-austin-kleon",
@@ -16523,7 +16829,8 @@
   ],
   "added": "2021-09-02",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "steering-the-craft-ursula-k-le-guin",
@@ -16578,7 +16885,8 @@
   ],
   "added": "2025-12-26",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "stories-of-your-life-and-others-ted-chiang",
@@ -16633,7 +16941,8 @@
   ],
   "added": "2026-10-16",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "storyworthy-matthew-dicks",
@@ -16683,7 +16992,8 @@
   ],
   "added": "2025-02-09",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "strange-houses-uketsu",
@@ -16732,7 +17042,8 @@
   ],
   "added": "2026-08-12",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "strange-pictures-uketsu-uketsu",
@@ -16785,7 +17096,8 @@
   ],
   "added": "2026-08-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "stranger-than-fiction-chuck-palahniuk",
@@ -16839,7 +17151,8 @@
   ],
   "added": "2024-12-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "style-an-anti-textbook-richard-lanham-richard-a-lanham",
@@ -16892,7 +17205,8 @@
   "added": "2026-10-03",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "title": "Sun and Steel",
@@ -16919,7 +17233,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-26",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "harry-lorayne-super-power-memory",
@@ -16945,7 +17260,8 @@
   "added": "2017-11-07",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "survivor-chuck-palahniuk",
@@ -16997,7 +17313,8 @@
   ],
   "added": "2024-12-09",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "john-gall-systemantics-how-systems-work",
@@ -17096,7 +17413,8 @@
   ],
   "added": "2025-02-13",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-tao-te-ching-translated-by-g-unknown",
@@ -17143,7 +17461,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "title": "Tezuka's Crime and Punishment",
@@ -17170,7 +17489,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-21",
   "cover_source": "verified",
-  "pitch_source": "verified (book file)"
+  "pitch_source": "verified (book file)",
+  "no_cover": false
  },
  {
   "id": "jay-heinrichs-thank-you-for-arguing",
@@ -17219,7 +17539,8 @@
   ],
   "added": "2025-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "tim-feriss-the-4-hour-chef",
@@ -17247,7 +17568,8 @@
   ],
   "added": "2020-08-29",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-acid-house-irvine-welsh",
@@ -17293,7 +17615,8 @@
   ],
   "added": "2026-11-04",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-agony-of-eros-byung-chul-han",
@@ -17330,7 +17653,8 @@
   "added": "2024-11-11",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "brandon-sanderson-the-alloy-of-law",
@@ -17376,7 +17700,8 @@
   ],
   "added": "2023-03-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "kavalier-and-clay-michael-chabon",
@@ -17441,7 +17766,8 @@
   ],
   "added": "2025-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-annotated-critical-laozi-unknown",
@@ -17488,7 +17814,8 @@
   "added": "2025-12-23",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "the-anthropocene-reviewed-john-green",
@@ -17536,7 +17863,8 @@
   ],
   "added": "2022-03-27",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "oliver-burkeman-the-antidote-happiness-for-people-who-can-t-stand-positive-thinking-libgen-li",
@@ -17593,7 +17921,8 @@
   "added": "2026-07-10",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-art-of-choosing-sheena-iyenga",
@@ -17626,7 +17955,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-art-of-communicating-thich-nhat-hanh",
@@ -17682,7 +18012,8 @@
   ],
   "added": "2025-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-artists-way-julia-cameron",
@@ -17734,7 +18065,8 @@
   ],
   "added": "2026-07-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-attention-merchants-tim-wu",
@@ -17784,7 +18116,8 @@
   ],
   "added": "2025-03-06",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "brandon-sanderson-the-bands-of-mourning",
@@ -17822,7 +18155,8 @@
   ],
   "added": "2023-03-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-bell-jar-sylvia-plath",
@@ -17904,7 +18238,8 @@
   ],
   "added": "2024-11-11",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-big-fat-joke-book-khushwant-singh",
@@ -17956,7 +18291,8 @@
   "added": "2026-10-15",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (book file)"
+  "pitch_source": "verified (book file)",
+  "no_cover": false
  },
  {
   "id": "joe-abercrombie-the-blade-itself",
@@ -18057,7 +18393,8 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-11-23",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-body-keeps-the-score-van-der-kolk-bessel-a",
@@ -18109,7 +18446,8 @@
   ],
   "added": "2025-04-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "The Book of Laughter and Forgetting",
@@ -18136,7 +18474,8 @@
   "is_fun_pick": true,
   "cover_source": "verified",
   "enriched": "2026-11-21",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-book-thief-markus-zusak",
@@ -18222,7 +18561,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "daryl-fielding-the-brand-book",
@@ -18248,7 +18588,8 @@
   "added": "2024-11-30",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "marty-neumeier-the-brand-flip",
@@ -18257,7 +18598,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1M_wMopuLizAiSPxw-o1DSR9cOUvWxEIs/view",
-  "cover_url": null,
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/33/51/87/33518726-77f8-3eca-d1a2-cf390bee997a/9780134172972.jpg/1000x1000bb.jpg",
   "pitch": "Best-selling brand expert Marty Neumeier shows you how to make the leap from a company-driven past to the consumer-driven future. You’ll learn how to flip your brand from offering products to offering meaning, from value protection to value creation, from cost-based pricing to relationship pricing, from market segments to brand tribes, and from customer satisfaction to customer empowerment. In the 13 years since Neumeier wrote The Brand Gap , the influence of social media has proven his core theory: “A brand isn’t what you say it isit’s what they say it is.” People are no longer consumers or market segments or tiny blips in big data. They don’t buy brands. They join brands. They want a vote in what gets produced and how it gets delivered. They’re willing to roll up their sleeves and help outnot only by promoting the brand to their friends, but by contributing content, volunteering ideas, and even selling products or services. At the center of the book is the Brand Commitment Matrix, a simple tool for organizing the six primary components of a brand. Your brand community is your tribe. How will you lead it?",
   "why_love": "A celebrated work in The Brand Flip's repertoire that stands out for its sharp observational eye and uncompromising voice. Added to this collection because it cuts through standard genre clichés, rewarding curious readers with rich narrative rhythm and ideas that linger long after the final page.",
   "tags": [
@@ -18273,7 +18614,7 @@
   ],
   "added": "2024-11-29",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "verified (Apple Books)"
  },
@@ -18358,7 +18699,8 @@
   ],
   "added": "2026-10-16",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-burnout-society-byung-chul-han",
@@ -18439,7 +18781,8 @@
   ],
   "added": "2024-11-11",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "etgar-keret-the-bus-driver-who-wanted-to-be-god",
@@ -18499,7 +18842,8 @@
   "added": "2025-12-24",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-call-of-cthulhu-and-other-weird-stories-hp-lovecraft",
@@ -18547,7 +18891,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-cold-start-problem-andrew-chen",
@@ -18584,7 +18929,8 @@
   "added": "2023-09-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-coming-wave-mustafa-suleyman",
@@ -18635,7 +18981,8 @@
   ],
   "added": "2025-03-03",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "feluda-the-complete-adventures-of-feluda-satyajit-ray",
@@ -18690,7 +19037,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "the-complete-sherlock-holmes-arthur-conan-doyle-l",
@@ -18742,7 +19090,8 @@
   "added": "2026-07-12",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "the-consolations-of-philosophy-alain-de-botton",
@@ -18806,7 +19155,8 @@
   ],
   "added": "2026-10-22",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-count-of-monte-cristo-alexander-dumas",
@@ -18860,7 +19210,8 @@
   ],
   "added": "2026-07-12",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-courage-to-be-disliked-ichiro-kishimi",
@@ -18968,7 +19319,8 @@
   ],
   "added": "2025-04-09",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-gunslinger-stephen-king",
@@ -19021,7 +19373,8 @@
   ],
   "added": "2026-07-20",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-darkest-hours-jim-butcher",
@@ -19047,7 +19400,8 @@
   "added": "2026-11-04",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (book file)"
+  "pitch_source": "verified (book file)",
+  "no_cover": false
  },
  {
   "id": "leo-tolstoy-death-of-ivan-ilych",
@@ -19094,7 +19448,8 @@
   ],
   "added": "2025-01-11",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "carl-jung-the-development-of-personality",
@@ -19121,7 +19476,8 @@
   "added": "2025-04-04",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "the-diary-of-a-young-girl-anne-frank-anne-frank",
@@ -19179,7 +19535,8 @@
   "added": "2026-05-19",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-dip-seth-godin",
@@ -19230,7 +19587,8 @@
   ],
   "added": "2021-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "The Disappears",
@@ -19257,7 +19615,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-24",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "title": "The Discovery of India",
@@ -19283,7 +19642,8 @@
   ],
   "is_fun_pick": true,
   "cover_source": "verified",
-  "enriched": "2026-11-21"
+  "enriched": "2026-11-21",
+  "no_cover": false
  },
  {
   "id": "the-dispossessed-ursula-k-le-guin",
@@ -19368,7 +19728,8 @@
   ],
   "added": "2025-02-10",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-dream-of-a-ridiculous-man-fi-fyodor-dostoevsky",
@@ -19377,7 +19738,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1FHKn41ZxjilwUGBCBmWjdV8-UcHiFb1K/view",
-  "cover_url": null,
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/5f/4f/6e/5f4f6eb9-395e-6c9e-d12d-dc8c118b566e/3f788786-8c6f-47b5-a952-e5cf10b6db2c_cover_image.png/1000x1000bb.jpg",
   "pitch": "A short story by Fyodor Dostoyevsky written in 1877. It begins with a man walking St. Petersburg's streets while musing upon how ridiculous his life is, as well as its distinct lack of meaning or purpose. This train of thought leads him to the idea of suicide, which he resolves to commit using a previously-acquired gun. However, a chance encounter with a distressed little girl in the street derails his drastic plans.",
   "why_love": "Written under severe financial strain and deadline terror, Dostoevsky dictated entire novels in weeks to stave off creditors.\n\nTransformed psychology before psychoanalysis existed, plumbing the darkest chasms of guilt, redemption, and moral vertigo.\n\nIntense psychological claustrophobia where characters tear off their masks in feverish living-room interrogations.",
   "tags": [
@@ -19420,7 +19781,7 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "verified (Apple Books)"
  },
@@ -19468,7 +19829,8 @@
   ],
   "added": "2026-11-03",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "elements-of-style-strunk-and-white",
@@ -19514,7 +19876,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-experience-machine-andy-clark",
@@ -19523,7 +19886,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/12s_88MiUZu5alpSNlHNZAGBdy2lGZIoi/view",
-  "cover_url": null,
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/50/61/84/506184a9-b34b-bd38-43a3-b8fc6ac31e91/9781524748463.d.jpg/1000x1000bb.jpg",
   "pitch": "A brilliant new theory of the mind that upends our understanding of how the brain interacts with the world “This thoroughly readable book will convince you that the brain and the world are partners in constructing our understanding.” —Sean Carroll, New York Times bestselling author of The Biggest Ideas in the Universe: Space, Time, and Motion For as long as we’ve studied human cognition, we’ve believed that our senses give us direct access to the world. What we see is what’s really there—or so the thinking goes. But new discoveries in neuroscience and psychology have turned this assumption on its head. What if rather than perceiving reality passively, your mind actively predicts it? Widely acclaimed philosopher and cognitive scientist Andy Clark unpacks this provocative new theory that the brain is a powerful, dynamic prediction engine, mediating our experience of both body and world. From the most mundane experiences to the most sublime, reality as we know it is the complex synthesis of sensory information and expectation. Exploring its fascinating mechanics and remarkable implications for our lives, mental health, and society, Clark nimbly illustrates how the predictive brain sculpts all human experience. Chronic pain and mental illness are shown to involve subtle malfunctions of our unconscious predictions, pointing the way towards more effective, targeted treatments.",
   "why_love": "Holds 4 featured entries in the master Quote Bank, noted for unforgettable rhythm and scene clarity.\n\nWidely cited for its singular narrative perspective, exploring the sharp edges of human vulnerability and craft.\n\nIt grips you through sheer precision of voice—unsparing, sharp, and impossible to forget once read.",
   "tags": [
@@ -19566,7 +19929,7 @@
   ],
   "added": "2023-09-27",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "verified (Apple Books)"
  },
@@ -19737,7 +20100,8 @@
   "added": "2025-06-16",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "brandon-sanderson-the-final-empire",
@@ -19841,7 +20205,8 @@
   ],
   "added": "2026-10-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "josh-kaufman-the-first-20-hours",
@@ -19887,7 +20252,8 @@
   ],
   "added": "2020-08-28",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-flavour-of-spice-marryam-h-reshii",
@@ -19940,7 +20306,8 @@
   "added": "2026-09-14",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-food-lab-better-home-cooking-through-science-unknown",
@@ -19977,7 +20344,8 @@
   "added": "2021-02-07",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "40-rules-of-love-elif-shafak",
@@ -20035,7 +20403,8 @@
   "added": "2026-10-11",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-freud-jung-letters-unknown",
@@ -20179,7 +20548,8 @@
   ],
   "added": "2024-12-03",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "arundhati-roy-the-god-of-small-things",
@@ -20225,7 +20595,8 @@
   ],
   "added": "2024-11-28",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-goldfinch-donna-tartt",
@@ -20303,7 +20674,8 @@
   ],
   "added": "2025-01-01",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-great-business-reformation-h-unknown",
@@ -20312,7 +20684,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1qITw96IUyUp0lBi_Tt1SwPQe9v56Z2jt/view",
-  "cover_url": null,
+  "cover_url": "covers/1qITw96IUyUp0lBi_Tt1SwPQe9v56Z2jt.jpg",
   "pitch": "",
   "why_love": "Few books on a shelf reward the reader who simply wants to wander, and this guide is one of them. Elbert Hubbard's Little Journeys were a fin-de-siècle publishing phenomenon: fourteen slim volumes that carried a devoted, almost evangelical enthusiasm for the lives of the great into American parlors. This guide, which maps those 170 miniature biographies onto seven branches of human knowledge, is a catalogue of a mind trying to make the whole of civilization fit inside a single afternoon. Its prose is brisk, its categories are wonderfully earnest, and its ambition to rank the human story is equal parts charming and absurd. Hold it the way you would an old railway timetable: not for where it will take you, but for the sheer nerve of the map.",
   "tags": [
@@ -20339,7 +20711,7 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "blanked (no verified synopsis found)"
  },
@@ -20389,7 +20761,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "the-grownup-gillian-flynn",
@@ -20435,7 +20808,8 @@
   ],
   "added": "2026-10-29",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-hard-thing-about-hard-things-horowitz-ben",
@@ -20487,7 +20861,8 @@
   ],
   "added": "2025-02-13",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "brandon-sanderson-the-hero-of-ages",
@@ -20538,7 +20913,8 @@
   ],
   "added": "2023-03-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-hero-with-a-thousand-faces-joseph-campbell",
@@ -20584,7 +20960,8 @@
   ],
   "added": "2021-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-hogwarts-library-collection-j-k-rowling",
@@ -20636,7 +21013,8 @@
   "added": "2024-01-22",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-idiot-fyodor-dostoevsky",
@@ -20682,7 +21060,8 @@
   ],
   "added": "2026-10-16",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-immortal-life-of-henrietta-lacks-rebecca-skloot",
@@ -20728,7 +21107,8 @@
   ],
   "added": "2026-11-03",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "tali-sharot-the-influential-mind",
@@ -20778,7 +21158,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-informers-bret-easton-ellis",
@@ -20824,7 +21205,8 @@
   ],
   "added": "2026-11-04",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-invention-of-solitude-paul-auster",
@@ -20934,7 +21316,8 @@
   ],
   "added": "2026-10-28",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "sasha-grey-the-juliette-society",
@@ -20988,7 +21371,8 @@
   "added": "2018-02-14",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "zaregoto-volume-01-the-kubikiri-cycle",
@@ -21025,7 +21409,8 @@
   "added": "2025-10-22",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "zaregoto-volume-02-the-kubishime-romanticist",
@@ -21062,7 +21447,8 @@
   "added": "2025-10-22",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Open Library)"
+  "pitch_source": "verified (Open Library)",
+  "no_cover": false
  },
  {
   "id": "the-labyrinth-ben-argon",
@@ -21112,7 +21498,8 @@
   ],
   "added": "2026-09-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "joe-abercrombie-the-last-argument-of-kings",
@@ -21166,7 +21553,8 @@
   ],
   "added": "2022-02-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "lg-ursula-k-the-left-hand-of-darkness",
@@ -21213,7 +21601,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "title": "The Legends of Khasak",
@@ -21240,7 +21629,8 @@
   "is_fun_pick": true,
   "cover_source": "verified",
   "enriched": "2026-11-21",
-  "pitch_source": "verified (book file)"
+  "pitch_source": "verified (book file)",
+  "no_cover": false
  },
  {
   "id": "susan-orlean-the-library-book",
@@ -21345,7 +21735,8 @@
   ],
   "added": "2026-03-26",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-life-of-chuck-stephen-king",
@@ -21392,7 +21783,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "unknown",
@@ -21429,7 +21821,8 @@
   "added": "2022-06-08",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-love-letters-of-abelard-and-heloise-virginia-woolf-vita-sackville-west",
@@ -21488,7 +21881,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-machine-stops-e-m-forster",
@@ -21555,7 +21949,8 @@
   ],
   "added": "2026-10-16",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-making-of-a-manager-julie-zhuo",
@@ -21605,7 +22000,8 @@
   ],
   "added": "2022-05-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-master-and-margarita-mikhail-bulgakov",
@@ -21686,7 +22082,8 @@
   ],
   "added": "2026-07-20",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-meaning-of-hitler-sebastian-haffner",
@@ -21733,7 +22130,8 @@
   ],
   "added": "2026-10-31",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "james-hollis-the-middle-passage-from-misery-to-meaning-in-midlife-libgen-li",
@@ -21789,7 +22187,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-mindfulness-prescription-for-adult-adhd-lidia-zylowska-daniel-siegel",
@@ -21840,7 +22239,8 @@
   ],
   "added": "2026-02-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "stephen-king-the-mist",
@@ -21893,7 +22293,8 @@
   ],
   "added": "2024-11-12",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-mother-natalia-ginzburg",
@@ -22010,7 +22411,8 @@
   ],
   "added": "2026-06-30",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "myth-of-sisyphus-and-other-essays-the-albert-camus",
@@ -22092,7 +22494,8 @@
   ],
   "added": "2024-11-29",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-mythical-man-month-frederick-brooks",
@@ -22149,7 +22552,8 @@
   "added": "2026-10-13",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Open Library)"
+  "pitch_source": "verified (Open Library)",
+  "no_cover": false
  },
  {
   "id": "the-name-of-the-wind-patrick-rothfuss",
@@ -22202,7 +22606,8 @@
   ],
   "added": "2025-06-29",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-network-state-balaji-srinivasan",
@@ -22248,7 +22653,8 @@
   ],
   "added": "2023-06-12",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "the-new-control-society-by-jon-a-unknown",
@@ -22257,7 +22663,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1p7dgABRflGO6miMoMRRGxUBI8iOC_jkI/view",
-  "cover_url": null,
+  "cover_url": "covers/1p7dgABRflGO6miMoMRRGxUBI8iOC_jkI.jpg",
   "pitch": "",
   "why_love": "I came to this one expecting a dry industry artifact and found instead a living record of an argument we are still having. The title says 'The New Control Society,' but the spine of the book is the stubborn, slightly obsessive question of what happens to cinema when the screen leaves the theater and follows you home. The prose has the clipped, unhurried rhythm of someone who has watched the same reel forty times and still notices something new in the grain. Whoever the author is, they are plainly in love with the medium, and that love keeps curdling into suspicion, which is what makes the writing alive. Reading it feels like sitting across from a critic who has stopped being polite and started being honest. It belongs on a shelf where I can reach for it whenever I need a reminder that the way stories are delivered has always reshaped the stories themselves.",
   "tags": [
@@ -22284,7 +22690,7 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "blanked (no verified synopsis found)"
  },
@@ -22337,7 +22743,8 @@
   ],
   "added": "2025-01-11",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "ryan-holiday-the-obstacle-is-the-way",
@@ -22464,7 +22871,8 @@
   ],
   "added": "2025-11-23",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-ones-who-walk-away-from-omelas-unknown",
@@ -22510,7 +22918,8 @@
   ],
   "added": "2024-11-11",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-origin-of-others-toni-morrison",
@@ -22556,7 +22965,8 @@
   ],
   "added": "2026-11-01",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-paper-menagerie-and-other-stories-ken-liu",
@@ -22651,7 +23061,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1YeUMWNH-jHNHu5p9fCDAZvDUlODADR2l/view",
-  "cover_url": null,
+  "cover_url": "covers/1YeUMWNH-jHNHu5p9fCDAZvDUlODADR2l.jpg",
   "pitch": "",
   "why_love": "Some books arrive on your shelf wearing their own contradiction, and this one is a delicious trap. The title promises a metaphysical puzzle about consciousness forgetting itself in order to find itself, yet the synopsis attached to it belongs to Rolf Dobelli's The Art of Thinking Clearly, a brisk catalogue of cognitive biases. Whether the mix-up is a cataloguing accident or a deliberate joke, the mismatch is itself worth a collector's attention, because it exposes how quickly we accept a neat summary in place of the thing itself. Keep this one in your corner as a small cautionary artifact: a reminder to read the object, not the label.\n\nAnd there is real pleasure in the Dobelli side of the collision. His ninety-nine short chapters move with the snap of a card-sharp, each error named, pinned down, and dismantled before you can settle into comfort. Set beside a title about self-knowledge, the book reads like a hall of mirrors, since every bias it describes is a way the self fails to see itself. Shelve it near your more ambitious philosophy and let the two argue.",
   "tags": [
@@ -22678,7 +23088,7 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "blanked (no verified synopsis found)"
  },
@@ -22726,7 +23136,8 @@
   ],
   "added": "2024-11-11",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-plague-albert-camus",
@@ -22772,7 +23183,8 @@
   ],
   "added": "2026-11-03",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-political-symphony-why-natio-unknown",
@@ -22808,7 +23220,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "the-power-of-habit-charles-duhigg",
@@ -22861,7 +23274,8 @@
   ],
   "added": "2025-02-13",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-power-of-myth-joseph-campbell",
@@ -22917,7 +23331,8 @@
   ],
   "added": "2025-04-04",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-power-of-writing-it-down-allison-fallon",
@@ -22970,7 +23385,8 @@
   "added": "2025-06-24",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-power-of-your-subconscious-mind-joseph-murphy",
@@ -23019,7 +23435,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-practicing-stoic-practising-stoic-a-philosophical-users-manual",
@@ -23055,7 +23472,8 @@
   ],
   "added": "2025-12-26",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "The Prince of Milk",
@@ -23135,7 +23553,8 @@
   ],
   "added": "2026-08-05",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-reading-room-a-short-fiction-mag",
@@ -23183,7 +23602,8 @@
   "added": "2026-07-23",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "title": "The Real Osamu Dazai: A Life in Twenty Stories",
@@ -23263,7 +23683,8 @@
   ],
   "added": "2025-03-25",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-richest-man-in-babylon-george-s-clason",
@@ -23315,7 +23736,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "The Ruins",
@@ -23341,7 +23763,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-11",
   "first_seen": "2026-11-11",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "The Sailor Who Fell from Grace with the Se",
@@ -23368,7 +23791,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-26",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "salman-rushdie-the-satanic-verses",
@@ -23414,7 +23838,8 @@
   ],
   "added": "2022-08-27",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-school-of-life-alain-de-botton",
@@ -23501,7 +23926,8 @@
   "added": "2026-06-12",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-seven-deaths-of-evelyn-hardcastle-unknown",
@@ -23547,7 +23973,8 @@
   ],
   "added": "2025-02-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "etgar-keret-the-seven-good-years",
@@ -23629,7 +24056,8 @@
   "added": "2025-12-24",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-seven-principles-for-making-marriage-work-john-gottman",
@@ -23679,7 +24107,8 @@
   ],
   "added": "2025-04-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "ernest-hemingway-short-stories",
@@ -23726,7 +24155,8 @@
   ],
   "added": "2024-11-28",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-silent-patient-by-alex-michaelides-pdfread-unknown",
@@ -23772,7 +24202,8 @@
   ],
   "added": "2025-02-23",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "peter-frankopan-the-silk-roads",
@@ -23880,7 +24311,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "william-faulkner-unknown",
@@ -23912,7 +24344,8 @@
   "added": "2026-11-04",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "stephen-king-the-stand",
@@ -23963,7 +24396,8 @@
   ],
   "added": "2026-07-20",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-state-of-affairs-esther-perel",
@@ -24013,7 +24447,8 @@
   ],
   "added": "2025-04-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "will-storr-the-status-game",
@@ -24066,7 +24501,8 @@
   ],
   "added": "2025-03-06",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-stream-of-homer-on-story-heroism-and-the-river-that-runs-underneath-everything",
@@ -24075,7 +24511,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1nXjzLBL44UWB-5D1QfM6KMGj3ccO-Si9/view",
-  "cover_url": null,
+  "cover_url": "covers/1nXjzLBL44UWB-5D1QfM6KMGj3ccO-Si9.jpg",
   "pitch": "",
   "why_love": "A celebrated work in On story, heroism, and the river that runs underneath everything's repertoire that stands out for its sharp observational eye and uncompromising voice. Added to this collection because it cuts through standard genre clichés, rewarding curious readers with rich narrative rhythm and ideas that linger long after the final page.",
   "tags": [
@@ -24092,7 +24528,7 @@
   ],
   "added": "2026-07-23",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "blanked (no verified synopsis found)"
  },
@@ -24141,7 +24577,8 @@
   "added": "2026-11-03",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "title": "The Temple of the Golden Pavilion",
@@ -24168,7 +24605,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-26",
   "cover_source": "verified",
-  "pitch_source": "verified (book file)"
+  "pitch_source": "verified (book file)",
+  "no_cover": false
  },
  {
   "id": "the-ten-loves-of-nishino-hiromi-kawakami",
@@ -24223,7 +24661,8 @@
   ],
   "added": "2020-11-06",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-thought-war-barak-kushner",
@@ -24310,7 +24749,8 @@
   ],
   "added": "2025-03-25",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "percival-everett-the-trees",
@@ -24390,7 +24830,8 @@
   "added": "2025-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-village-of-eight-graves-seishi-yokomizo",
@@ -24427,7 +24868,8 @@
   "added": "2026-11-04",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "cixin-liu-the-wandering-earth",
@@ -24475,7 +24917,8 @@
   "added": "2025-11-09",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "brandon-sanderson-the-well-of-ascension",
@@ -24526,7 +24969,8 @@
   ],
   "added": "2023-03-08",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "susan-piver-the-wisdom-of-a-broken-heart",
@@ -24574,7 +25018,8 @@
   "added": "2025-06-23",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "walter-benjamin-the-work-of-art-in-the-age-of-mechanical-reproduction",
@@ -24631,7 +25076,8 @@
   ],
   "added": "2026-08-22",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "qntm-there-is-no-antimemetics-di-unknown",
@@ -24668,7 +25114,8 @@
   "added": "2026-05-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "thinking-in-systems-a-primer-by-donella-h-meadows-donella-h-meadows",
@@ -24722,7 +25169,8 @@
   ],
   "added": "2025-01-11",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "thinking-fast-and-slow-daniel-kahneman",
@@ -24795,7 +25243,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "this-is-marketing-seth-godin",
@@ -24845,7 +25294,8 @@
   ],
   "added": "2021-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "this-is-water-david-foster-wallace",
@@ -24932,7 +25382,8 @@
   ],
   "added": "2025-05-26",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "thus-spake-zarathustra-friedrich-wilhelm-nietzsche",
@@ -24983,7 +25434,8 @@
   ],
   "added": "2024-12-03",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "paul-loomans-time-surfing",
@@ -25035,7 +25487,8 @@
   ],
   "added": "2025-02-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Time's Arrow",
@@ -25061,7 +25514,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-11",
   "first_seen": "2026-11-11",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "timequake-kurt-vonnegut-jr",
@@ -25113,7 +25567,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "tiny-beautiful-things-cheryl-strayed",
@@ -25167,7 +25622,8 @@
   ],
   "added": "2025-02-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "tiny-experiments-anne-laure-le-cunff",
@@ -25219,7 +25675,8 @@
   ],
   "added": "2026-04-03",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "to-sell-is-human-daniel-h-pink",
@@ -25266,7 +25723,8 @@
   "added": "2023-08-20",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "topi-shukla-rahi-masoom-raza",
@@ -25346,7 +25804,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "train-to-pakistan-khushwant-singh",
@@ -25446,7 +25905,8 @@
   ],
   "added": "2026-10-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "tribes-seth-godin",
@@ -25495,7 +25955,8 @@
   ],
   "added": "2022-09-20",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "trick-mirror-jia-tolentino",
@@ -25609,7 +26070,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "mitch-albom-tuesdays-with-morrie",
@@ -25657,7 +26119,8 @@
   "added": "2025-01-07",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "understanding-media-the-extensions-of-man-marshall-mcluhan",
@@ -25713,7 +26176,8 @@
   ],
   "added": "2025-03-25",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "unreasonable-hospitality-will-guidara",
@@ -25764,7 +26228,8 @@
   ],
   "added": "2025-02-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "vaishnav-ki-phislan-harishankar-parsai",
@@ -25866,7 +26331,8 @@
   ],
   "added": "2026-09-01",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Valmiki's Women",
@@ -25893,7 +26359,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-11",
   "first_seen": "2026-11-11",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "qntm-valuable-humans-in-transit-and-other-stories",
@@ -25948,7 +26415,8 @@
   ],
   "added": "2026-05-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "verissimus-the-stoic-philosophy-of-marcus-aurelius-unknown",
@@ -25995,7 +26463,8 @@
   "added": "2026-09-15",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "victorian-psycho-virginia-feito",
@@ -26048,7 +26517,8 @@
   ],
   "added": "2026-05-22",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "vikalang-shraddha-ka-daur-harishankar-parsai",
@@ -26127,7 +26597,8 @@
   ],
   "added": "2026-09-01",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "war-and-peace-leo-tolstoy",
@@ -26182,7 +26653,8 @@
   "added": "2026-06-03",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "dean-r-koontz-watchers",
@@ -26229,7 +26701,8 @@
   "added": "2025-01-15",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "richard-adams-watership-down",
@@ -26312,7 +26785,8 @@
   ],
   "added": "2025-06-16",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "we-are-bob-we-are-legion",
@@ -26348,7 +26822,8 @@
   ],
   "added": "2025-02-18",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "marcus-kliewer-we-used-to-live-here-a-novel-libgen-li",
@@ -26398,7 +26873,8 @@
   ],
   "added": "2025-01-11",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "We Were the Mulvaneys",
@@ -26424,7 +26900,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-11",
   "first_seen": "2026-11-11",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "welcome-to-the-monkey-house-kurt-vonnegut-jr",
@@ -26477,7 +26954,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "what-i-talk-about-when-i-talk-about-running-haruki-murakami",
@@ -26558,7 +27036,8 @@
   ],
   "added": "2026-10-27",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "randall-munroe-what-if",
@@ -26683,7 +27162,8 @@
   ],
   "added": "2025-01-11",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "t-m-scanlon-what-we-owe-to-each-other",
@@ -26720,7 +27200,8 @@
   "added": "2019-07-22",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "when-languages-die-k-david-harrison",
@@ -26756,7 +27237,8 @@
   ],
   "added": "2023-10-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Where Are You Going, Where Have You Been?",
@@ -26783,7 +27265,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-11",
   "first_seen": "2026-11-11",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "white-nights-fyodor-dostoyevsky",
@@ -26792,7 +27275,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1O-J4a-BwPf7pNJdpUAChvKUln3zgm-Ps/view",
-  "cover_url": null,
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/21/83/d8/2183d800-3a6d-33aa-ba77-c2daceef94b0/9780241252109.jpg/1000x1000bb.jpg",
   "pitch": "The unnamed narrator of *White Nights* is a chronically isolated St. Petersburg dreamer who navigates his existence through an invisible, protective wall of fantasy. On the verge of a desperate plea for connection, he seizes upon a sudden, harrowing moment on a dark, desolate bridge where a weeping young woman is being...",
   "why_love": "Holds 5 featured entries in the master Quote Bank, noted for unforgettable rhythm and scene clarity.\n\nWidely cited for its singular narrative perspective, exploring the sharp edges of human vulnerability and craft.\n\nIt grips you through sheer precision of voice—unsparing, sharp, and impossible to forget once read.",
   "tags": [
@@ -26848,7 +27331,7 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified"
  },
  {
@@ -26876,7 +27359,8 @@
   "added": "2024-11-29",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "bhagat-singh-why-i-am-an-atheist-bhagat-singh",
@@ -26958,7 +27442,8 @@
   ],
   "added": "2025-01-07",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "why-nations-fail-daron-acemoglu-james-robinson",
@@ -27004,7 +27489,8 @@
   ],
   "added": "2026-10-28",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "matthew-walker-why-we-sleep",
@@ -27056,7 +27542,8 @@
   ],
   "added": "2025-03-27",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "woman-at-point-zero-nawal-el-saadawi",
@@ -27102,7 +27589,8 @@
   ],
   "added": "2026-11-04",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "world-war-z-brooks-max",
@@ -27156,7 +27644,8 @@
   ],
   "added": "2025-04-01",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "writing-craft-essays-chuck-palahniuk",
@@ -27165,7 +27654,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1Cd8RmzkcrjEZ9cwNgRq_oilt9Plhvbzi/view",
-  "cover_url": null,
+  "cover_url": "covers/1Cd8RmzkcrjEZ9cwNgRq_oilt9Plhvbzi.jpg",
   "pitch": "",
   "why_love": "Holds 7 featured entries in the master Quote Bank, noted for unforgettable rhythm and scene clarity.\n\nWidely cited for its singular narrative perspective, exploring the sharp edges of human vulnerability and craft.\n\nIt grips you through sheer precision of voice—unsparing, sharp, and impossible to forget once read.",
   "tags": [
@@ -27235,7 +27724,7 @@
   ],
   "added": "2026-09-02",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "blanked (no verified synopsis found)"
  },
@@ -27288,7 +27777,8 @@
   ],
   "added": "2023-09-10",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "dominic-o-brien-you-can-have-an-amazing-memory",
@@ -27297,7 +27787,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1iuTomaTivas_9nq_tm1dQtr5NgEeTQkp/view",
-  "cover_url": null,
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/07/41/2e/07412ee0-f991-043b-89b5-fcacfd582768/9781780282060.jpg/1000x1000bb.jpg",
   "pitch": "The 8-time winner of the World Memory Championship shares his life-changing techniques for boosting your own memory power! A Grandmaster of Memory reveals the methods that have brought him success in 8 World Memory Championships. Follow him on his memory journey—and improve your own memory by plugging into his life-changing systems. Inside you’ll learn how to: • Enhance your life by expanding and sharpening your memory • Memorize numbers, lists, speeches, birthdays, cards, facts, names, and faces • Perform targeted memory exercises and measure your progress • Learn how to build your memory to championship level—all at your own pace • Use improved memory to achieve new success in all areas of your life How much easier would your life be if you had a fantastic memory? Make forgetting birthdays, anniversaries, jokes and facts a thing of the past—and have any information you want at your fingertips! About the Author: Dominic O’Brien is renowned for his phenomenal feats of memory and for outwitting the casinos of Las Vegas at blackjack. He has won the World Memory Championship eight times, holds a host of world records and was named Brain of the Year in 1994 and Grandmaster of Memory by the Brain Trust of Great Britain. He is President of the World Memory Sports Council. His books include Learn to Remember and How to Develop a Brilliant Memory Week by Week.",
   "why_love": "I can't responsibly write an editorial note for this entry as presented. 'You Can Have an Amazing Memory' is, to my knowledge, a non-fiction memory-training book by Dominic O'Brien, the eight-time World Memory Champion, rather than a work of fiction with a literary style I could describe. The listed category ('Fiction & Non-Fiction') and the generic synopsis don't match that, and I'd rather not invent prose rhythms, plot dilemmas, or an authorial obsession that may not exist. If you can confirm the exact title, edition, and author, or paste the actual opening pages or a passage, I'll gladly write a well-grounded curator note and companion quotes from the real text.",
   "tags": [
@@ -27313,7 +27803,7 @@
   ],
   "added": "2020-08-05",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "verified (Apple Books)"
  },
@@ -27354,7 +27844,8 @@
   ],
   "added": "2023-10-17",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "zen-in-the-art-of-writing-ray-bradbury",
@@ -27391,7 +27882,8 @@
   ],
   "added": "2024-11-29",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-18-zoku-owarimonogatari",
@@ -27438,7 +27930,8 @@
   "added": "2025-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "title": "Zombie",
@@ -27464,7 +27957,8 @@
   "is_fun_pick": true,
   "enriched": "2026-11-11",
   "first_seen": "2026-11-11",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "zizek-s-jokes-slavoj-zizek",
@@ -27514,7 +28008,8 @@
   ],
   "added": "2026-06-12",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "aristotle-a-graphic-biography",
@@ -27561,7 +28056,8 @@
   "added": "2026-09-15",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "class-a-graphic-guide-laura-harvey-sarah-leaney",
@@ -27597,7 +28093,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "introducing-aristotle-rupert-woodfin",
@@ -27623,7 +28120,8 @@
   "added": "2026-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "introducing-critical-theory-stuart-sim",
@@ -27655,7 +28153,8 @@
   "added": "2026-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "introducing-economics-david-orrell",
@@ -27692,7 +28191,8 @@
   "added": "2026-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "introducing-fascism-stuart-hood",
@@ -27739,7 +28239,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "introducing-feminism-cathia-jenainati",
@@ -27776,7 +28277,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "introducing-jesus-anthony-o-hear",
@@ -27785,7 +28287,7 @@
   "category": "Graphic Guides",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/12f0u4zyqfm-TTATu54JviMbhRYeSWypA/view",
-  "cover_url": null,
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/a1/6f/9c/a16f9c8e-2082-f246-e15e-814c2cefd0de/1039792856.jpg/1000x1000bb.jpg",
   "pitch": "Christianity depends on the belief that the Jesus of history is identical with the Christ of faith, and that God in the person of Jesus intervened finally and decisively in human history. But is the historical Jesus the same as the Christian Saviour? And how did an obscure provincial religion based on the paradox of a crucified saviour conquer the Roman Empire and outlive it? \n INTRODUCING JESUS - A GRAPHIC GUIDE confronts the enigmas. It sets Jesus in the perspective of his time - within Judaism and its expectations of a Messiah, in the atmosphere of Greek philosophy and the Roman deification of emperors. It traces the development of Christianity from St. Paul and the Romanization of the Church, to modern liberation theology. This book is a lucid and exciting investigation that will appeal to all readers, whether Christian or not.",
   "why_love": "Anthony O'Hear's Introducing Jesus is the sort of slim, stubbornly clear book that refuses to be as small as it looks. Here is a philosopher, long at home with Kant, Popper and the hard questions of mind and meaning, turning his lucid attention to a figure most readers think they already know. The prose has the unhurried confidence of a man who has argued with himself for years and come out the other side with his sentences intact. Reading it feels like sitting across from a patient, slightly wry teacher who will not let you coast on received ideas. It belongs in a reading corner precisely because it unsettles the familiar, making the old story strange again and asking what it might mean to take Jesus seriously as a human presence rather than a pale icon.",
   "tags": [
@@ -27812,7 +28314,7 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "verified (Apple Books)"
  },
@@ -27860,7 +28362,8 @@
   "added": "2026-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "introducing-jung-maggie-hyde",
@@ -27907,7 +28410,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "introducing-logic-dan-cryan",
@@ -27944,7 +28448,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "introducing-marx-rius",
@@ -27976,7 +28481,8 @@
   "added": "2026-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (book file)"
+  "pitch_source": "verified (book file)",
+  "no_cover": false
  },
  {
   "id": "introducing-nietzsche-laurence-gane",
@@ -28023,7 +28529,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "introducing-philosophy-of-science-ziauddin-sardar",
@@ -28060,7 +28567,8 @@
   "added": "2026-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "introducing-psychoanalysis-ivan-ward",
@@ -28097,7 +28605,8 @@
   "added": "2026-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "introducing-psychotherapy-nigel-benson",
@@ -28134,7 +28643,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "introducing-semiotics-a-graphic-guide-paul-cobley-litza-jansz",
@@ -28171,7 +28681,8 @@
   "added": "2026-10-20",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "introducing-sociology-john-nagle",
@@ -28197,7 +28708,8 @@
   "added": "2026-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "unmind-siddharth-tripathi",
@@ -28223,7 +28735,8 @@
   "added": "2026-10-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "hbr-on-communication-unknown",
@@ -28296,7 +28809,8 @@
   ],
   "added": "2023-01-19",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "hbr-on-strategic-marketing-unknown",
@@ -28342,7 +28856,8 @@
   ],
   "added": "2023-08-20",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "harvard-innovation-labs-product-market-fit-unknown",
@@ -28379,7 +28894,8 @@
   "added": "2024-09-23",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "a-self-help-guide-for-copywriters-dan-nelken",
@@ -28432,7 +28948,8 @@
   ],
   "added": "2022-05-06",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "brad-frost-atomic-design",
@@ -28468,7 +28985,8 @@
   "added": "2021-11-15",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "build-an-unorthodox-guide-to-making-things-worth-making-tony-fadell",
@@ -28477,7 +28995,7 @@
   "category": "Marketing & Strategy",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1GBYLwZC95u3RRYiB6FGTYHb469qG4uJm/view",
-  "cover_url": null,
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/58/0e/6e/580e6e18-8e50-cfb3-e4a7-b03a64d4e496/9780063046078.jpg/1000x1000bb.jpg",
   "pitch": "iPod creator and Nest founder Tony Fadell reveals unsanitized operational wisdom on building iconic hardware and leading world-class design teams.",
   "why_love": "Tony Fadell led the teams that created the iPod, the iPhone, and the Nest Learning Thermostat. Unlike most Silicon Valley memoirs that peddle frictionless success mythology, Fadell provides the gritty, unsanitized operational wisdom of real hardware manufacturing: firing friends, surviving executive battles with Steve Jobs, and obsessing over cardboard packaging boxes. The ultimate product builder's bible.",
   "tags": [
@@ -28499,7 +29017,7 @@
   "is_fun_pick": false,
   "drive_id": "1GBYLwZC95u3RRYiB6FGTYHb469qG4uJm",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1GBYLwZC95u3RRYiB6FGTYHb469qG4uJm&export=download",
-  "no_cover": true,
+  "no_cover": false,
   "categories": [
    "Marketing & Strategy"
   ],
@@ -28542,7 +29060,8 @@
   "added": "2021-11-15",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "buyer-personas-adele-revella",
@@ -28578,7 +29097,8 @@
   ],
   "added": "2025-02-25",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "content-strategy-for-the-web-kristina-halvorson",
@@ -28615,7 +29135,8 @@
   "added": "2022-09-20",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "continuous-discovery-habits-teresa-torres",
@@ -28652,7 +29173,8 @@
   "added": "2023-07-24",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "ed-catmull-amy-wallace-creativity-inc-overcoming-the-unseen-forces-that-stand-in-the-way-of-true-inspiration-libgen-li",
@@ -28689,7 +29211,8 @@
   "added": "2023-07-18",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "david-kadavy-design-for-hackers",
@@ -28715,7 +29238,8 @@
   "added": "2022-03-22",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "steve-krug-don-t-make-me-think",
@@ -28751,7 +29275,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "joe-pulizzi-epic-content-marketing",
@@ -28777,7 +29302,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Open Library)"
+  "pitch_source": "verified (Open Library)",
+  "no_cover": false
  },
  {
   "id": "escaping-the-build-trap-melissa-perri",
@@ -28814,7 +29340,8 @@
   "added": "2023-07-24",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "david-allen-getting-things-done-unknown",
@@ -28840,7 +29367,8 @@
   "added": "2025-05-26",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "growth-hacker-marketing-ryan-holiday",
@@ -28886,7 +29414,8 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "hooked-nir-eyal",
@@ -28922,7 +29451,8 @@
   ],
   "added": "2021-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "measure-what-matters-john-doerr",
@@ -29008,7 +29538,8 @@
   ],
   "added": "2024-11-05",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "ray-dalio-principles-unknown",
@@ -29034,7 +29565,8 @@
   "added": "2025-02-09",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "product-led-seo-eli-schwartz",
@@ -29060,7 +29592,8 @@
   "added": "2024-11-29",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "phil-knight-shoe-dog-a-memoir-by-the-creator-of-nike",
@@ -29114,7 +29647,8 @@
   ],
   "added": "2022-06-17",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "sprint-jake-knapp",
@@ -29150,7 +29684,8 @@
   ],
   "added": "2021-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "switch-chip-heath-dan-heath",
@@ -29194,7 +29729,8 @@
   ],
   "added": "2023-07-24",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-1-page-marketing-plan-unknown",
@@ -29220,7 +29756,8 @@
   "added": "2022-06-10",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Open Library)"
+  "pitch_source": "verified (Open Library)",
+  "no_cover": false
  },
  {
   "id": "the-22-immutable-laws-of-branding-al-ries-laura-ries",
@@ -29302,7 +29839,8 @@
   "added": "2023-07-18",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-art-of-seo-unknown",
@@ -29348,7 +29886,8 @@
   ],
   "added": "2022-05-05",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-choice-factory-25-behavioural-biases-that-influence-what-we-buy",
@@ -29383,7 +29922,8 @@
   ],
   "added": "2024-02-05",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-content-code-mark-shaefer",
@@ -29465,7 +30005,8 @@
   ],
   "added": "2021-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-lean-startup-erick-ries",
@@ -29536,7 +30077,8 @@
   ],
   "added": "2025-12-27",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "traction-gabriel-weinberg-justin-mares",
@@ -29572,7 +30114,8 @@
   ],
   "added": "2023-07-24",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "unleashing-the-idea-virus-seth-godin",
@@ -29609,7 +30152,8 @@
   "added": "2022-12-10",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "user-story-mapping-jeff-patton-peter-economy",
@@ -29618,7 +30162,7 @@
   "category": "Marketing & Strategy",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1Q81pR2aUJvLMEKyufC2Fn1I49V9vhWe4/view",
-  "cover_url": null,
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/13/cf/75/13cf7542-da53-7737-b95a-00bf820a084e/9781491904862.jpg/1000x1000bb.jpg",
   "pitch": "User story mapping is a valuable tool for software development, once you understand why and how to use it. This insightful book examines how this often misunderstood technique can help your team stay focused on users and their needs without getting lost in the enthusiasm for individual product features. Author Jeff Patton shows you how changeable story maps enable your team to hold better conversations about the project throughout the development process. Your team will learn to come away with a shared understanding of what you’re attempting to build and why. Get a high-level view of story mapping, with an exercise to learn key concepts quicklyUnderstand how stories really work, and how they come to life in Agile and Lean projectsDive into a story’s lifecycle, starting with opportunities and moving deeper into discoveryPrepare your stories, pay attention while they’re built, and learn from those you convert to working software",
   "why_love": "Jeff Patton's User Story Mapping is the rare product-development book that reads like it was written by someone who has sat through a thousand dismal backlog meetings and refused to accept that the flat list of tickets was ever the whole story. Patton, working with Peter Economy, has a restless, almost evangelical love for the simple index card and the wall it lives on. Their prose moves with the brisk confidence of a practitioner who would rather show you the sticky-note jungle than explain it in the abstract, and that rhythm makes the book feel less like a manual than a field diary. Its real argument is that a story is a journey through a product, and that breaking the journey into a backbone of activities gives teams a way to see what they are actually building. Keep it on your shelf beside the books that taught you how to think about work, not just how to finish it.",
   "tags": [
@@ -29640,7 +30184,7 @@
   "is_fun_pick": false,
   "drive_id": "1Q81pR2aUJvLMEKyufC2Fn1I49V9vhWe4",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1Q81pR2aUJvLMEKyufC2Fn1I49V9vhWe4&export=download",
-  "no_cover": true,
+  "no_cover": false,
   "categories": [
    "Marketing & Strategy"
   ],
@@ -29693,7 +30237,8 @@
   ],
   "added": "2022-04-20",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "5-dead-copywriters-to-bring-your-copy-back-to-life-unknown",
@@ -29740,7 +30285,8 @@
   "added": "2023-01-19",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "title": "5 Points in Magic",
@@ -29767,7 +30313,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-28",
   "pitch_source": "blanked (no verified synopsis found)",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "byte-of-python-swaroop-ch",
@@ -29804,7 +30351,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "adweek-copywriting-handbook-joseph-sugarman",
@@ -29850,7 +30398,8 @@
   ],
   "added": "2021-11-15",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "ann-handley-on-newsletter-unknown",
@@ -29876,7 +30425,8 @@
   "added": "2021-11-24",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "title": "Aunt Mary's Terrible Secret : A Professional Card Routine",
@@ -29903,7 +30453,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "ben-goldacre-bad-pharma",
@@ -29943,7 +30494,8 @@
   ],
   "added": "2025-02-04",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "ben-goldacre-bad-science",
@@ -29988,7 +30540,8 @@
   ],
   "added": "2025-02-04",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Cardmagic",
@@ -30015,7 +30568,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-28",
   "pitch_source": "blanked (no verified synopsis found)",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "David Williamson Story",
@@ -30042,7 +30596,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "dave-gerhardt-ds-unknown",
@@ -30068,7 +30623,8 @@
   "added": "2022-05-06",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "title": "Expert Card Technique",
@@ -30095,7 +30651,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "osho-freedom-the-courage-to-be-yourself-libgen-li",
@@ -30132,7 +30689,8 @@
   "added": "2026-09-09",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "title": "How Magic Works",
@@ -30159,7 +30717,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "how-to-research-anything-unknown",
@@ -30223,7 +30782,8 @@
   "added": "2021-11-15",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "intimacy-trusting-oneself-and-the-other-by-osho",
@@ -30272,7 +30832,8 @@
   ],
   "added": "2024-11-29",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Magic Experiments With The Art : Thoughts On The Artistry",
@@ -30299,7 +30860,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-28",
   "pitch_source": "blanked (no verified synopsis found)",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Mnemonica",
@@ -30326,7 +30888,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "title": "Modern Coin Magic",
@@ -30353,7 +30916,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-genealogy-of-morals-by-friedrich-nietzsche-unknown",
@@ -30399,7 +30963,8 @@
   ],
   "added": "2024-12-03",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Paul Cummings -Tapalack",
@@ -30426,7 +30991,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "title": "Paul Cummings FASDIU 1",
@@ -30453,7 +31019,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "title": "Paul Cummings FASDIU 2",
@@ -30480,7 +31047,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "daviant-ollam-practical-lock-picking",
@@ -30506,7 +31074,8 @@
   "added": "2022-02-18",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "wes-bush-product-led-growth",
@@ -30532,7 +31101,8 @@
   "added": "2021-11-15",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "title": "Revelations",
@@ -30559,7 +31129,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "title": "Scarne On Cards",
@@ -30631,7 +31202,8 @@
   ],
   "added": "2025-12-24",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-argumentative-indian-amartya-unknown",
@@ -30668,7 +31240,8 @@
   "added": "2026-11-04",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-communist-manifesto-unknown",
@@ -30715,7 +31288,8 @@
   ],
   "added": "2025-01-28",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "The Complete Works of Derek Dingle",
@@ -30742,7 +31316,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-28",
   "pitch_source": "blanked (no verified synopsis found)",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-copywriter-s-handbook-robert-w-bly",
@@ -30789,7 +31364,8 @@
   "added": "2021-11-15",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "the-copywriting-sourcebook-andy-maslen",
@@ -30826,7 +31402,8 @@
   "added": "2026-11-21",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "barthes-the-death-of-the-author-unknown",
@@ -30864,7 +31441,8 @@
   "added": "2025-01-09",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "neil-french-collection-unknown",
@@ -30873,7 +31451,7 @@
   "category": "Philosophy, Essays & Misc",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/11IMoZ5FKJ9yH0bK45dnZICnpFxwe2a6L/view",
-  "cover_url": null,
+  "cover_url": "covers/11IMoZ5FKJ9yH0bK45dnZICnpFxwe2a6L.jpg",
   "pitch": "",
   "why_love": "Somewhere in the Neil French Collection, a reader will find Somerset Maugham doing what he did best: holding a cold lamp up to the polite surfaces of colonial life and watching what crawls out. This edition is frustratingly partial, a sampler of the 91 stories Maugham wrote over a long, restless career, and the catalog entry itself admits as much. Read it anyway, and read it slowly. Maugham's prose has the clean, unfussy rhythm of a man who learned from the French and never let a single ornament survive the editing. Nothing wasted, nothing winked at. His obsession was with the gap between what people say and what they mean, and he mined it with the patience of a jeweler and the cruelty of a prosecutor.",
   "tags": [
@@ -30900,7 +31478,7 @@
   ],
   "added": "2025-12-22",
   "first_seen": "",
-  "no_cover": true,
+  "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "blanked (no verified synopsis found)"
  },
@@ -30929,7 +31507,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "title": "The Royal Road to Card Magic",
@@ -30956,7 +31535,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "title": "The Secrets of Brother John Hamman: Scan",
@@ -30983,7 +31563,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "six-pillars-of-self-esteem-nathaniel-branden-unknown",
@@ -31019,7 +31600,8 @@
   "added": "2025-12-28",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "verified (Apple Books)"
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "ultimate-guide-to-street-photography-unknown",
@@ -31045,7 +31627,8 @@
   "added": "2017-08-22",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "title": "Ultimate Secrets of Card Magic",
@@ -31072,7 +31655,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "title": "Vintage Newspaper Substack Cover",
@@ -31099,7 +31683,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "what-every-body-is-saying-unknown",
@@ -31145,7 +31730,8 @@
   ],
   "added": "2021-07-27",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "Williamsons Wonders",
@@ -31172,7 +31758,8 @@
   "is_fun_pick": false,
   "enriched": "2026-11-27",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
  },
  {
   "id": "500-days-of-summer-2009-unknown",
@@ -31325,7 +31912,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1KRt_-zIxAFKFqlgIY4tdCJAAvBshCZlR/view",
-  "cover_url": null,
+  "cover_url": "covers/1KRt_-zIxAFKFqlgIY4tdCJAAvBshCZlR.jpg",
   "pitch": "The film traces the inspirational journey of Mahavir Singh Phogat, an amateur wrestler, who trains his daughters, Geeta Phogat and Babita Kumari, to become world class wrestlers.",
   "why_love": "Dangal's screenplay is the rare script that reads like a wrestling match: every scene is a hold, a feint, and a reversal. Reading the Film Companion, you feel the writing wrestle with a stubborn question—can a father's ambition be love, or is it just another kind of hunger? The dialogue is spare and muscular, full of short declaratives that land like takedowns, and the stage directions carry an almost ethnographic attention to village dust, mustard fields, and the sweat-slicked choreography of the akhara. It sits on my shelf because it proves that a sports story can be a family tragedy in disguise, and that the most cinematic thing in any room is a person refusing to give up on someone else's dream.",
   "tags": [
@@ -31355,7 +31942,7 @@
    }
   ],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "1KRt_-zIxAFKFqlgIY4tdCJAAvBshCZlR",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1KRt_-zIxAFKFqlgIY4tdCJAAvBshCZlR&export=download",
   "categories": [
@@ -31534,7 +32121,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1vHdhEsxySHbvVWdVE3SA9zHhlX9amozF/view",
-  "cover_url": null,
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/98/a0/94/98a0946f-7779-fc1d-2778-047fe5a06223/9781941753736.jpg/1000x1000bb.jpg",
   "pitch": "A young black man meets his white girlfriend's parents at their estate, only to find out that the situation is much more sinister than it appears.",
   "why_love": "Jordan Peele's Oscar-winning debut script permanently revitalized the social thriller genre. By translating the subtle, polite microaggressions of affluent liberal racism into literal, horrifying bodily theft, Peele crafted a cultural milestone. The 'Sunken Place' immediately entered the global cultural lexicon as the definitive metaphor for modern systemic gaslighting and disenfranchisement.",
   "tags": [
@@ -31554,7 +32141,7 @@
    }
   ],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "1vHdhEsxySHbvVWdVE3SA9zHhlX9amozF",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1vHdhEsxySHbvVWdVE3SA9zHhlX9amozF&export=download",
   "categories": [
@@ -31836,7 +32423,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1KOIZ7aABCsAT1df98K1t4-HGSbHVjnuo/view",
-  "cover_url": null,
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/ba/91/a0/ba91a030-01cd-b020-3afa-062d834aff4e/9781538753279.jpg/1000x1000bb.jpg",
   "pitch": "",
   "why_love": "The first foreign-language film to win Best Picture and Best Original Screenplay at the Academy Awards. Bong Joon-ho and Han Jin-won's screenplay is a marvel of spatial architecture: the multi-level verticality of Seoul—from sun-drenched hilltop architectural marvels down to rain-drowned semi-basements—mirrors the inescapable class trap of modern capitalism. Hilarious, shocking, and tragically profound.",
   "tags": [
@@ -31856,7 +32443,7 @@
    }
   ],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "1KOIZ7aABCsAT1df98K1t4-HGSbHVjnuo",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1KOIZ7aABCsAT1df98K1t4-HGSbHVjnuo&export=download",
   "categories": [
