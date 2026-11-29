@@ -1567,6 +1567,14 @@
         return;
       }
 
+      // Comics (CBZ/CBR) open in the Nook's comic mode: pages stream from Drive one at a time (needs the Drive key;
+      // the Nook explains how to turn it on). A multi-issue series passes all its file ids in order.
+      if (['CBR', 'CBZ'].includes(getCleanFormat(b))) {
+        const parts = (b.series_ids || []).length > 1 ? `&parts=${b.series_ids.join(',')}` : '';
+        window.open(`${readerUrl}&format=comic${parts}`, "_blank");
+        return;
+      }
+
       window.open(readerUrl, "_blank");
     }
 

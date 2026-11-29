@@ -101,3 +101,9 @@ Daily run risks found on review | (1) two runs could overlap (09:15 + Tidy butto
 Single-book test runs (--only) overwrote full reports | report writers ran unconditionally | write reports only on full runs
 Shelf search ate spaces / laggy | handleSearch trimmed the value and wrote it back on every keystroke, and re-rendered all ~680 cards per key | keep raw value, debounce 200ms, cached lowercase text per book, match each word separately
 Shelf search box never cleared on desktop | handleSearch() with no arg fell back to the hidden mobile box's old value when the desktop box was empty | oninput passes this.value
+Nook taps sometimes turned twice / "wrong way" | touch state lived per epub.js iframe, so the browser's echo click on a freshly swapped iframe turned again | one global gesture state; ignore clicks <800ms after a touch; drop turns <280ms apart
+Nook page number lagged one turn behind | rendition.location is stale inside "relocated" | use the location passed to the event (currentCfi)
+Nook slider jump threw "No Section Found" | epub.js locations are range CFIs | collapse epubcfi(base,start,end) to epubcfi(base+start)
+Nook EPUB page count jumped (48 -> 71) | locations.length() grows while generate() runs | only show numbers after generate() resolves
+EPUB page turns stalled in tests | hidden browser pane pauses requestAnimationFrame, which epub.js's queue uses | test copy with a setTimeout rAF polyfill (not a real-device bug)
+Comics too big to download whole (up to 743 MB) | — | HTTP Range per page; Drive CORS hides Content-Range so size comes from files.get?fields=size

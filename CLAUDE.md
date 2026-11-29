@@ -48,6 +48,7 @@
 - [x] Phase 36: Verified Drive renames (455) with history/undo; OCR cover audit; phone book-sheet redesign; tap-to-read via Drive API key; Archive/Restore; local Tidy button.
 - [x] Phase 38: Covers verified against book files; synopsis check; Wrong-cover picker; phone edits sync via GitHub; last 43 Drive renames.
 - [x] Phase 39: OceanofPDF watermark removal — 54 EPUBs + 1 PDF cleaned, 42 EPUB metadata fixes, Dead Souls repaired.
+- [x] Phase 40: Reader navigation + comics — one tap/swipe model for EPUB/PDF/comics (thirds: back / menu / next, turn flash, double-turn fix, Android Back guard), page number pill + page slider with jump-back, EPUB position remembered; CBZ/CBR stream page-by-page from Drive via Range requests (RAR pages unpacked by node-unrar-js), Watchmen issues chained (`series_ids`).
 - [x] Phase 37: PDFs — in-Nook PDF.js reader on devices with the Drive key (page remembered, offline cache, swipe/tap turns, 2-page spread on wide screens); Google Drive viewer for everyone else (no download).
 
 ## File map
@@ -71,6 +72,7 @@
   - `scripts/fix_epub_metadata.py`: fixes junk hidden titles/authors inside EPUBs (PDFDrive/libgen/Z-Library) + missing mimetype. Log `content/epub_metadata_log.json`.
   - `scripts/pdf_watermarks_daily.py`: daily step — checks only new/changed PDFs (record `content/state/pdf_watermarks.json`, seeded 2026-11-22) and cleans affected ones.
   - `scripts/scan_pdf_watermarks.py` / `scripts/clean_pdf_watermarks.py`: find / remove OceanofPDF in PDFs (clean needs pypdf: `uv venv .cache/pdfenv && uv pip install --python .cache/pdfenv/bin/python pypdf`).
+  - `scripts/inspect_comic_archives.py`: reports how each .cbr/.cbz on Drive is packed (ZIP / RAR4 / solid / compression) — the Nook streams only ZIP and non-solid RAR4.
   - `scripts/test_parse_filename.py`: test cases for messy download filenames.
   - `content/state/`: what the daily run already checked (EPUB/PDF watermarks, covers, synopsis verdicts), keyed by Drive id; committed every run so a new Mac skips done work. See its README.
   - `content/name_confirmed.json`: hand-checked Drive names (trusted only while title+author unchanged).

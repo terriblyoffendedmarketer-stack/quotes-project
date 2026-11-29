@@ -671,7 +671,22 @@
   "added": "2024-02-19",
   "first_seen": "",
   "no_cover": true,
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "series_ids": [
+   "1Mgx3D54wSYyf6-QJlpYWg_XKSFqHBRfE",
+   "11bzehgbqawVTn4-GTvcBzKJ3MZRGkPb9",
+   "16048SOGUhdzqmSLmwuyWws6MnXSXRoDq",
+   "1DFeLwwlOA_PUqL0WKxSfs3oS7zqYqhZn",
+   "10K1cV86uJBnmBJllf1OlC0TD2yDyMGRW",
+   "1pHJEQV2oCnwIlWcCUqZtlJnoYfKzsw9_",
+   "1LPwHlLY_qzb9MSc_kQl5I11qnzy7wj2T",
+   "1zbAzTzZxxUwl151eiwT5M2ZgTZWgYMed",
+   "1ZFqdvnr5LnIQQa2dziOTtFinYqh4r6Ol",
+   "1NPaa45fhlo1w7wPjrM6g9tl95a5aFGki",
+   "1rekZex1OQWdtdqyxGvKUXz9bXn-d5vHg",
+   "1tc58VtaPWT_ruo7tnZ1sF-4bJm7eXXuC",
+   "1aFTh8fMb30LIh6AEle3-WrL52k-C5Qf7"
+  ]
  },
  {
   "id": "the-riddler-year-one",
@@ -846,7 +861,21 @@
   ],
   "added": "2017-10-27",
   "first_seen": "",
-  "cover_source": "verified"
+  "cover_source": "verified",
+  "series_ids": [
+   "1TthtR4wg6RFe55x1rK8QBe_86Ys0jTko",
+   "1ALvO5EIHiC7yhNxImRtCEa0L3df-Xwe4",
+   "1iBl5bp7jRAM2VOGySMDn2O9BUVKa3rsh",
+   "1-g_5mrZpFESGOPpf4jgwVI-DiOA3xs9k",
+   "1iYOh7_BlzPA5jbRssBIaX9twrGJRhzHH",
+   "1YelN9Swezfgie6EcP1Llz7LsN-8hqJEj",
+   "1F9YFTPo9vjD4wLa4fC5DEtB_0_xT1iSP",
+   "1qRTwDTNBMTOu9GOgRxR3d-OzE-MDZlHs",
+   "1FZclBaSeASKVe6PIwUsoQ7MdYa3MOVcg",
+   "1d9vcDOwtsRj8VugAwatAbxCQQ-YC22t-",
+   "14a02W7LJNYMJcfts2_GzYugvfrlcMjT_",
+   "1WEdrQWZ0dlpy-3fJNgoCOSeAfz00QqdQ"
+  ]
  },
  {
   "id": "the-book-of-ramen-unknown",

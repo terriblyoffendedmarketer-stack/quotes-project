@@ -164,6 +164,10 @@ def build():
         b["drive_url"] = f"https://drive.google.com/file/d/{main['id']}/view"
         b["direct_download_url"] = f"https://drive.usercontent.google.com/download?id={main['id']}&export=download"
         b["format"] = unit["format"] or b.get("format") or "EPUB"
+        if unit["series"] and len(files) > 1:     # every issue, in order, so the Nook can read them back to back
+            b["series_ids"] = [f["id"] for f in files]
+        else:
+            b.pop("series_ids", None)
         b["added"] = max(f["modified"] for f in files)[:10]          # Drive upload/modified date
         b["first_seen"] = b.get("first_seen") or ("" if prev else date.today().isoformat())  # drives the NEW badge
 

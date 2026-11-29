@@ -151,6 +151,32 @@
         height: calc(2.2rem + env(safe-area-inset-bottom)) !important;
       }
     }
+    /* Page number pill, turn feedback, page slider, first-run tap guide */
+    #pageProgressDisplay { font-variant-numeric: tabular-nums; }
+    .turn-flash {
+      position: fixed; top: 50%; transform: translateY(-50%); width: 46px; height: 92px; border-radius: 18px;
+      display: flex; align-items: center; justify-content: center; font-size: 30px; line-height: 1;
+      color: var(--terracotta); background: rgba(200, 90, 50, 0.13); opacity: 0; pointer-events: none; z-index: 45;
+      transition: opacity 0.35s ease;
+    }
+    .turn-flash.show { opacity: 1; transition: none; }
+    #turnFlashPrev { left: 6px; }
+    #turnFlashNext { right: 6px; }
+    #scrubber {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 48;
+      padding: 10px 16px calc(12px + env(safe-area-inset-bottom));
+      background: var(--reader-bg); border-top: 1px solid var(--reader-border); color: var(--reader-text);
+      box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.06);
+      transform: translateY(100%); opacity: 0; pointer-events: none;
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease;
+    }
+    #scrubber.visible { transform: none; opacity: 1; pointer-events: auto; }
+    #scrubRange { flex: 1; min-width: 0; height: 32px; accent-color: var(--terracotta); cursor: pointer; }
+    #comicStage { position: absolute; inset: 0; overflow: hidden; display: flex; align-items: center; justify-content: center; gap: 6px; }
+    #comicStage img { max-width: 100%; max-height: 100%; object-fit: contain; user-select: none; -webkit-user-drag: none; box-shadow: 0 2px 14px rgba(0,0,0,.12); background: #fff; }
+    #comicStage.spread img { max-width: calc(50% - 3px); }
+    #comicStage.fit-width { overflow-y: auto; align-items: flex-start; }
+    #comicStage.fit-width img { max-height: none; width: 100%; max-width: 100%; }
   </style>
 </head>
 <body class="theme-cream flex flex-col h-screen">
@@ -244,7 +270,7 @@
       <label class="p-1.5 sm:px-2.5 sm:py-1.5 rounded-lg border border-[var(--reader-border)] hover:border-[var(--terracotta)] text-xs font-semibold flex items-center gap-1 cursor-pointer transition" title="Open another EPUB">
         <span>📂</span>
         <span class="hidden lg:inline">Open EPUB</span>
-        <input type="file" id="filePicker" accept=".epub" class="hidden" onchange="handleFileSelect(event)">
+        <input type="file" id="filePicker" accept=".epub,.cbz,.cbr" class="hidden" onchange="handleFileSelect(event)">
       </label>
     </div>
   </header>
@@ -325,9 +351,34 @@
   <footer id="statusBar" class="h-8 px-6 sm:px-12 flex items-center justify-between text-[11px] z-20 shrink-0 bg-transparent text-stone-400 dark:text-stone-500 font-serif select-none pointer-events-none">
     <div id="chapterDisplay" class="truncate max-w-[200px] sm:max-w-md italic text-[11px] text-stone-400 dark:text-stone-500 font-serif"></div>
     <div class="flex items-center gap-2">
-      <span id="pageProgressDisplay" class="text-[11px] text-stone-400 dark:text-stone-500 font-serif tracking-wide">0%</span>
+      <span id="pageProgressDisplay" class="text-[11px] text-stone-500 dark:text-stone-400 font-sans tracking-wide px-2 py-0.5 rounded-full bg-black/[0.045] dark:bg-white/[0.07]" title="Page (EPUB pages are about one phone screen each)"></span>
     </div>
   </footer>
+
+  <!-- Which way the page just turned (touch only) -->
+  <div id="turnFlashPrev" class="turn-flash">‹</div>
+  <div id="turnFlashNext" class="turn-flash">›</div>
+
+  <!-- Page slider: shows with the top bar (tap the middle of the page) -->
+  <div id="scrubber">
+    <div class="max-w-3xl mx-auto flex items-center gap-3">
+      <button id="scrubBack" onclick="scrubJumpBack()" class="hidden shrink-0 px-2.5 py-1.5 rounded-lg border border-[var(--reader-border)] text-[11px] font-semibold whitespace-nowrap" title="Back to where you were before the jump"></button>
+      <input type="range" id="scrubRange" min="1" max="1" value="1" step="1" aria-label="Page">
+      <span id="scrubLabel" class="shrink-0 text-[12px] font-semibold tabular-nums whitespace-nowrap"></span>
+      <button id="comicFitBtn" onclick="toggleComicFit()" class="hidden shrink-0 px-2.5 py-1.5 rounded-lg border border-[var(--reader-border)] text-[11px] font-semibold whitespace-nowrap" title="Fit the whole page, or fill the width and scroll">↔ Width</button>
+    </div>
+    <div id="scrubChapter" class="max-w-3xl mx-auto text-[11px] text-stone-500 truncate text-center mt-1 min-h-[1em]"></div>
+  </div>
+
+  <!-- First-run guide to the tap areas (touch screens, once per device) -->
+  <div id="tapHint" class="hidden fixed inset-0 z-[70] flex select-none" onclick="dismissTapHint()">
+    <div class="flex-1 flex items-center justify-center bg-black/55 text-white text-sm font-bold border-r border-dashed border-white/40">‹ Back</div>
+    <div class="flex-1 flex flex-col items-center justify-center bg-black/40 text-white text-sm font-bold text-center px-3 gap-2">
+      <span>Menu &amp; page slider</span>
+      <span class="text-[11px] font-normal opacity-85 leading-snug">Or swipe left / right across the middle of the page.<br><br>Tap anywhere to start</span>
+    </div>
+    <div class="flex-1 flex items-center justify-center bg-black/55 text-white text-sm font-bold border-l border-dashed border-white/40">Next ›</div>
+  </div>
 
   <!-- Floating Highlight / Save Quote Toolbar -->
   <div id="highlightTooltip" class="bg-stone-900/95 backdrop-blur text-white rounded-2xl py-1.5 px-3 shadow-2xl flex items-center gap-2 border border-stone-700 pointer-events-auto">
@@ -422,7 +473,10 @@
       : (driveUrl.includes('drive.usercontent.google.com') ? driveUrl : '');
 
     // Reader State
+    const EPUB_POS_KEY = `mrc_epub_pos_${bookId}`;     // where you stopped, per book, on this device
     let book = null;
+    let locationsReady = false;
+    let lastLocation = null;
     let rendition = null;
     let currentCfi = null;
     let currentSelection = null;
@@ -559,6 +613,7 @@
       clearTimeout(headerHideTimer);
       const topHeader = document.getElementById('topHeader');
       if (topHeader) topHeader.classList.add('header-visible');
+      if (navState()) { updateNavDisplay(); document.getElementById('scrubber').classList.add('visible'); }
     }
 
     function scheduleHideHeader(delay = 600) {
@@ -573,10 +628,12 @@
       ) {
         return;
       }
+      if (scrubbing) return;
       clearTimeout(headerHideTimer);
       headerHideTimer = setTimeout(() => {
         const topHeader = document.getElementById('topHeader');
         if (topHeader) topHeader.classList.remove('header-visible');
+        document.getElementById('scrubber').classList.remove('visible');
       }, delay);
     }
 
@@ -591,7 +648,8 @@
 
     function handleGlobalMouseMove(e) {
       if (!isImmersiveMode) return;
-      if (e.clientY < 56) {
+      if (Date.now() - lastTouchAt < 1000) return;   // phones send fake mouse moves after every tap
+      if (e.clientY < 56 || e.clientY > window.innerHeight - 90) {
         showHeader();
       } else if (e.clientY > 80) {
         scheduleHideHeader(800);
@@ -670,7 +728,8 @@
       centerSpine.style.display = 'none';
       viewerEl.innerHTML = '<div id="pdfStage" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:12px"></div>';
       pdfPage = Math.min(Math.max(1, parseInt(localStorage.getItem(PDF_POS_KEY) || '1', 10)), pdfDoc.numPages);
-      bindPdfTouch();
+      bindStageGestures();
+      maybeShowTapHint();
       await renderPdf();
       document.removeEventListener('keydown', handleKeyNav);
       document.addEventListener('keydown', handleKeyNav);
@@ -710,8 +769,8 @@
       if (token !== pdfRenderToken) return;
       stage.replaceChildren(holder);
       const last = spread ? pdfPage + 1 : pdfPage;
-      pageProgressDisplay.innerText = `Page ${pdfPage}${spread ? `–${last}` : ''} of ${pdfDoc.numPages}`;
       chapterDisplay.innerText = '';
+      updateNavDisplay();
       try { localStorage.setItem(PDF_POS_KEY, String(pdfPage)); } catch (e) {}
     }
 
@@ -722,23 +781,569 @@
       if (next !== pdfPage) { pdfPage = next; renderPdf(); }
     }
 
-    function bindPdfTouch() {     // phone: tap left/right quarter to turn, middle toggles the bar; swipe to turn
-      let x0 = null, y0 = null, t0 = 0;
-      viewerEl.addEventListener('touchstart', e => { const p = e.touches[0]; x0 = p.clientX; y0 = p.clientY; t0 = Date.now(); }, { passive: true });
-      viewerEl.addEventListener('touchend', e => {
-        if (x0 === null) return;
-        const p = e.changedTouches[0], dx = p.clientX - x0, dy = p.clientY - y0;
-        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) pdfGo(dx < 0 ? 1 : -1);
-        else if (Math.abs(dx) < 10 && Math.abs(dy) < 10 && Date.now() - t0 < 400) {
-          const r = viewerEl.getBoundingClientRect(), fx = (p.clientX - r.left) / r.width;
-          if (fx < 0.25) pdfGo(-1); else if (fx > 0.75) pdfGo(1); else toggleHeaderVisible();
+    // -------------------------------------------------------------
+    // Page turning: ONE gesture model for EPUB, PDF and comics.
+    // Tap left third = back, right third = next, middle = menu + page slider (tap again to hide).
+    // Swipe left/right = next/back. Each touch turn flashes a small ‹ or › on that side.
+    // Gotchas:
+    // - epub.js swaps the iframe at chapter breaks. Touch state used to live per iframe, so the browser's
+    //   follow-up click landing on the NEW iframe turned the page a second time ("went the wrong way").
+    //   All gesture state is global now, clicks within 800 ms of a touch are ignored, and turns within
+    //   280 ms of the last one are dropped.
+    // - EPUB iframe coordinates are inside the chapter-wide iframe: convert with the frame's rect first.
+    // - Phones send fake mousemove events after taps; they used to re-hide the bar 0.8 s after you opened it.
+    // - Swiping in from the screen edge is Android's Back gesture, which closed the book. A history entry
+    //   now absorbs the first Back (with a toast); a second Back within 2 s leaves.
+    // -------------------------------------------------------------
+    let lastTouchAt = 0, lastTurnAt = 0, gesture = null, stageGesturesBound = false;
+    const TAP_PREV = 1 / 3, TAP_NEXT = 2 / 3;
+
+    function chromeVisible() {
+      return document.getElementById('topHeader').classList.contains('header-visible');
+    }
+    function flashTurn(dir) {
+      const el = document.getElementById(dir > 0 ? 'turnFlashNext' : 'turnFlashPrev');
+      el.classList.add('show');
+      requestAnimationFrame(() => requestAnimationFrame(() => el.classList.remove('show')));
+    }
+    function turn(dir, fromTouch) {
+      const now = Date.now();
+      if (now - lastTurnAt < 280) return;
+      lastTurnAt = now;
+      if (fromTouch) flashTurn(dir);
+      if (dir > 0) nextPage(); else prevPage();
+    }
+    function gestureStart(x, y, fingers) {
+      lastTouchAt = Date.now();
+      gesture = fingers === 1 ? { x, y, t: Date.now() } : null;   // pinch / two fingers: not a turn
+    }
+    function gestureEnd(x, y, hasSelection) {
+      lastTouchAt = Date.now();
+      const g = gesture; gesture = null;
+      if (!g || hasSelection) return;
+      const dx = x - g.x, dy = y - g.y, dt = Date.now() - g.t;
+      if (Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy) * 1.4 && dt < 900) { turn(dx < 0 ? 1 : -1, true); return; }
+      if (Math.abs(dx) < 12 && Math.abs(dy) < 12 && dt < 450) tapAt(x, true);
+    }
+    function tapAt(x, fromTouch) {
+      if (chromeVisible()) { scheduleHideHeader(0); return; }     // first tap just closes the menu
+      const r = viewerEl.getBoundingClientRect();
+      const fx = (x - r.left) / (r.width || window.innerWidth);
+      if (fx < TAP_PREV) turn(-1, fromTouch);
+      else if (fx > TAP_NEXT) turn(1, fromTouch);
+      else showHeader();
+    }
+    // PDF + comics draw into #viewer directly, so one set of listeners covers both.
+    function bindStageGestures() {
+      if (stageGesturesBound) return;
+      stageGesturesBound = true;
+      viewerEl.addEventListener('touchstart', e => gestureStart(e.touches[0].clientX, e.touches[0].clientY, e.touches.length), { passive: true });
+      viewerEl.addEventListener('touchend', e => { const t = e.changedTouches[0]; if (t) gestureEnd(t.clientX, t.clientY, false); }, { passive: true });
+      viewerEl.addEventListener('click', e => {             // mouse: same thirds as touch
+        if (Date.now() - lastTouchAt < 800) return;
+        tapAt(e.clientX, false);
+      });
+    }
+
+    // Android Back / edge swipe: keep the book open on the first one.
+    let backArmedAt = 0;
+    history.pushState({ nook: 1 }, '');
+    window.addEventListener('popstate', () => {
+      if (typeof closeAllDrawers === 'function') closeAllDrawers();
+      if (Date.now() - backArmedAt < 2000) { history.back(); return; }
+      backArmedAt = Date.now();
+      history.pushState({ nook: 1 }, '');
+      showToast('Swipe from the edge = Back. Do it again to leave the book.');
+    });
+
+    function maybeShowTapHint() {
+      if (!window.matchMedia('(hover: none)').matches) return;
+      try { if (localStorage.getItem('mrc_tap_hint_seen')) return; } catch (e) { return; }
+      document.getElementById('tapHint').classList.remove('hidden');
+    }
+    function dismissTapHint() {
+      document.getElementById('tapHint').classList.add('hidden');
+      lastTurnAt = Date.now();                                   // the dismissing tap must not turn a page
+      try { localStorage.setItem('mrc_tap_hint_seen', '1'); } catch (e) {}
+    }
+
+    // -------------------------------------------------------------
+    // Page number (bottom right) + slider. EPUB "pages" are epub.js locations of ~1000 characters,
+    // about one phone screen; they stay the same whatever the font size, so page 120 is always page 120.
+    // -------------------------------------------------------------
+    let scrubbing = false, scrubReturn = null;
+    function navState() {
+      if (comic) {
+        const step = comic.spread && comic.page + 1 < comic.pages.length && comic.page > 0 ? 2 : 1;
+        return { cur: comic.page + 1, last: comic.page + step, total: comic.pages.length, more: !comic.indexDone, label: comicPartLabel(comic.page) };
+      }
+      if (pdfDoc) {
+        const spread = pdfSpread() && pdfPage < pdfDoc.numPages;
+        return { cur: pdfPage, last: spread ? pdfPage + 1 : pdfPage, total: pdfDoc.numPages };
+      }
+      if (rendition && currentCfi && book && locationsReady) {
+        const i = book.locations.locationFromCfi(currentCfi);   // currentCfi comes from "relocated"; rendition.location lags
+        return { cur: i + 1, last: i + 1, total: book.locations.length(), label: chapterDisplay.innerText };
+      }
+      return null;
+    }
+    function pageText(st) {
+      return `${st.cur}${st.last > st.cur ? `–${st.last}` : ''} / ${st.total}${st.more ? '+' : ''}`;
+    }
+    function updateNavDisplay() {
+      const st = navState();
+      if (!st) return;
+      pageProgressDisplay.textContent = pageText(st);
+      if (scrubbing) return;
+      const range = document.getElementById('scrubRange');
+      range.max = String(st.total);
+      range.value = String(st.cur);
+      document.getElementById('scrubLabel').textContent = pageText(st);
+      document.getElementById('scrubChapter').textContent = st.label || '';
+    }
+    // epub.js stores locations as range CFIs ("epubcfi(base,start,end)"), and display()/spine.get() reject
+    // ranges with "No Section Found". Collapse to the range's start.
+    function locationCfi(i) {
+      const c = book.locations.cfiFromLocation(i);
+      const m = /^epubcfi\((.*?),(.*?),(.*?)\)$/.exec(c || '');
+      return m ? `epubcfi(${m[1]}${m[2]})` : c;
+    }
+    function epubChapterAt(n) {
+      try {
+        const cfi = locationCfi(n - 1);
+        const sec = book.spine.get(cfi);
+        const ch = sec && findChapterByHref(bookToc, sec.href);
+        return ch ? ch.label.trim() : '';
+      } catch (e) { return ''; }
+    }
+    function navGoTo(n) {
+      const st = navState();
+      if (!st) return;
+      n = Math.min(Math.max(1, n), st.total);
+      if (comic) return comicGoTo(n - 1);
+      if (pdfDoc) { pdfPage = n; renderPdf(); return; }
+      if (rendition) rendition.display(locationCfi(n - 1));
+    }
+    (function bindScrubber() {
+      const range = document.getElementById('scrubRange');
+      range.addEventListener('input', () => {
+        scrubbing = true;
+        clearTimeout(headerHideTimer);
+        const st = navState();
+        if (!st) return;
+        const n = Number(range.value);
+        document.getElementById('scrubLabel').textContent = `${n} / ${st.total}${st.more ? '+' : ''}`;
+        document.getElementById('scrubChapter').textContent = comic ? comicPartLabel(n - 1) : (pdfDoc ? '' : epubChapterAt(n));
+      });
+      range.addEventListener('change', () => {
+        const st = navState();
+        scrubbing = false;
+        if (!st) return;
+        const n = Number(range.value);
+        if (n === st.cur) return;
+        scrubReturn = st.cur;
+        const back = document.getElementById('scrubBack');
+        back.textContent = `↩ ${st.cur}`;
+        back.classList.remove('hidden');
+        navGoTo(n);
+      });
+    })();
+    function scrubJumpBack() {
+      if (scrubReturn == null) return;
+      const n = scrubReturn;
+      scrubReturn = null;
+      document.getElementById('scrubBack').classList.add('hidden');
+      navGoTo(n);
+    }
+
+    // -------------------------------------------------------------
+    // Comics (CBZ / CBR), reader.html?format=comic&drive_id=...[&parts=id1,id2,...]
+    // Pages stream from Drive one at a time with HTTP Range requests, so page 1 shows in seconds even for
+    // a 700 MB file and nothing is downloaded in full. A dropped local file works the same way (File.slice).
+    // - ZIP (.cbz, and .cbr files that are secretly ZIPs): central directory read from the end of the file.
+    // - RAR4 (.cbr): no directory, so headers are walked one by one (one small request per page), lazily,
+    //   in the background. The finished page list is cached in IndexedDB. Pages stored uncompressed are used
+    //   as-is; compressed ones are wrapped into a one-file RAR and unpacked by node-unrar-js (WebAssembly).
+    //   That only works because none of the shelf's comics are "solid" archives (scripts/inspect_comic_archives.py).
+    // Gotchas:
+    // - Drive's CORS response doesn't expose Content-Range, so the file size comes from files.get?fields=size.
+    // - RAR5 and solid RARs can't be read page-by-page; they get a clear message instead of a broken reader.
+    // - Deflated ZIP pages use DecompressionStream('deflate-raw') (Chrome 103+).
+    // -------------------------------------------------------------
+    const isComicMode = urlParams.get('format') === 'comic';
+    const COMIC_POS_KEY = `mrc_comic_page_${bookId}`;
+    const IMG_RE = /\.(jpe?g|png|gif|webp|avif|bmp)$/i;
+    let comic = null;
+
+    function rangeSourceFromDrive(id, key) {
+      const url = `https://www.googleapis.com/drive/v3/files/${id}?alt=media&key=${encodeURIComponent(key)}`;
+      return {
+        size: 0,
+        async init() {
+          const r = await fetch(`https://www.googleapis.com/drive/v3/files/${id}?fields=size,name&key=${encodeURIComponent(key)}`);
+          if (!r.ok) throw Object.assign(new Error(`HTTP ${r.status}`), { status: r.status });
+          const j = await r.json();
+          this.size = Number(j.size); this.name = j.name || '';
+        },
+        async read(start, end) {                      // [start, end) clipped to the file
+          end = Math.min(end, this.size);
+          if (end <= start) return new Uint8Array(0);
+          const r = await fetch(url, { headers: { Range: `bytes=${start}-${end - 1}` } });
+          if (r.status !== 206 && r.status !== 200) throw Object.assign(new Error(`HTTP ${r.status}`), { status: r.status });
+          const buf = new Uint8Array(await r.arrayBuffer());
+          return r.status === 200 ? buf.subarray(start, end) : buf;
         }
-        x0 = null;
-      }, { passive: true });
+      };
+    }
+    function rangeSourceFromBlob(blob, name) {
+      return { size: blob.size, name, async init() {}, async read(a, b) { return new Uint8Array(await blob.slice(a, Math.min(b, blob.size)).arrayBuffer()); } };
+    }
+    const u16 = (b, o) => b[o] | (b[o + 1] << 8);
+    const u32 = (b, o) => (b[o] | (b[o + 1] << 8) | (b[o + 2] << 16)) + b[o + 3] * 16777216;
+    const u64 = (b, o) => u32(b, o) + u32(b, o + 4) * 4294967296;
+    const naturalSort = (a, b) => a.name.localeCompare(b.name, undefined, { numeric: true, sensitivity: 'base' });
+
+    async function zipIndex(src) {
+      const tailLen = Math.min(src.size, 65557 + 20);
+      const tail = await src.read(src.size - tailLen, src.size);
+      let e = -1;
+      for (let i = tail.length - 22; i >= 0; i--) if (u32(tail, i) === 0x06054b50) { e = i; break; }
+      if (e < 0) throw new Error('Not a readable ZIP');
+      let count = u16(tail, e + 10), cdSize = u32(tail, e + 12), cdOff = u32(tail, e + 16);
+      if (cdOff === 0xffffffff || count === 0xffff) {             // ZIP64
+        const loc = e - 20;
+        if (loc >= 0 && u32(tail, loc) === 0x07064b50) {
+          const z = await src.read(u64(tail, loc + 8), u64(tail, loc + 8) + 56);
+          count = u64(z, 32); cdSize = u64(z, 40); cdOff = u64(z, 48);
+        }
+      }
+      const cd = await src.read(cdOff, cdOff + cdSize);
+      const pages = [];
+      for (let p = 0, k = 0; k < count && p + 46 <= cd.length; k++) {
+        if (u32(cd, p) !== 0x02014b50) break;
+        const method = u16(cd, p + 10), nlen = u16(cd, p + 28), xlen = u16(cd, p + 30), clen = u16(cd, p + 32);
+        let csize = u32(cd, p + 20), off = u32(cd, p + 42);
+        const name = new TextDecoder().decode(cd.subarray(p + 46, p + 46 + nlen));
+        if (csize === 0xffffffff || off === 0xffffffff) {       // ZIP64 extra field
+          for (let x = p + 46 + nlen; x + 4 <= p + 46 + nlen + xlen;) {
+            const id = u16(cd, x), sz = u16(cd, x + 2);
+            if (id === 1) {
+              let q = x + 4;
+              if (u32(cd, p + 24) === 0xffffffff) q += 8;
+              if (csize === 0xffffffff) { csize = u64(cd, q); q += 8; }
+              if (off === 0xffffffff) off = u64(cd, q);
+            }
+            x += 4 + sz;
+          }
+        }
+        if (IMG_RE.test(name) && !/(^|\/)(__MACOSX|\.)/.test(name)) pages.push({ kind: 'zip', name, method, off, csize, nlen });
+        p += 46 + nlen + xlen + clen;
+      }
+      pages.sort(naturalSort);
+      return pages;
+    }
+    async function zipPage(src, pg) {
+      const head = await src.read(pg.off, pg.off + 30);
+      const start = pg.off + 30 + u16(head, 26) + u16(head, 28);
+      const data = await src.read(start, start + pg.csize);
+      if (pg.method === 0) return data;
+      if (pg.method !== 8) throw new Error(`ZIP method ${pg.method} not supported`);
+      return new Uint8Array(await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
+    }
+
+    // RAR4 walker: yields pages as their headers are found (archive order).
+    async function rarOpen(src) {
+      const sig = await src.read(0, 8);
+      const isRar4 = sig[0] === 0x52 && sig[1] === 0x61 && sig[2] === 0x72 && sig[3] === 0x21 && sig[6] === 0x00;
+      if (!isRar4) throw new Error(sig[6] === 0x01 ? 'This is a RAR5 comic, which the Nook can\'t stream yet.' : 'Not a RAR file');
+      return { pos: 7, mainHeader: null, done: false };
+    }
+    async function rarNext(src, st) {                // returns the next image page, or null at the end
+      while (!st.done && st.pos + 7 <= src.size) {
+        const h = await src.read(st.pos, st.pos + 4096);
+        if (h.length < 7) { st.done = true; break; }
+        const type = h[2], flags = u16(h, 3), hsize = u16(h, 5);
+        if (type === 0x73) {                            // main archive header
+          if (flags & 0x0008) throw new Error('This comic is a "solid" RAR, which can\'t be read page by page.');
+          if (flags & 0x0080) throw new Error('This comic is password-protected.');
+          st.mainHeader = h.slice(0, hsize);
+          st.pos += hsize;
+          continue;
+        }
+        if (type === 0x7b) { st.done = true; break; }  // end of archive
+        if (type !== 0x74) {
+          const add = (flags & 0x8000) ? u32(h, 7) : 0;
+          st.pos += hsize + add;
+          continue;
+        }
+        let pack = u32(h, 7), unp = u32(h, 11);
+        const method = h[25], nlen = u16(h, 26);
+        let nameAt = 32;
+        if (flags & 0x0100) { pack += u32(h, 32) * 4294967296; unp += u32(h, 36) * 4294967296; nameAt = 40; }
+        const rawName = h.subarray(nameAt, nameAt + nlen), z = rawName.indexOf(0);   // unicode names: ASCII part, a 0, then encoded
+        const name = new TextDecoder('latin1').decode(z >= 0 ? rawName.subarray(0, z) : rawName).replace(/\\/g, '/');
+        const pg = { kind: 'rar', name, method, dataOff: st.pos + hsize, pack, header: Array.from(h.subarray(0, hsize)) };
+        st.pos += hsize + pack;
+        const isDir = (flags & 0x00e0) === 0x00e0;
+        if (flags & 0x0004) throw new Error('This comic is password-protected.');
+        if (!isDir && IMG_RE.test(name)) return pg;
+      }
+      st.done = true;
+      return null;
+    }
+    let unrarLib = null;
+    async function loadUnrar() {
+      if (unrarLib) return unrarLib;
+      const mod = await import('https://cdn.jsdelivr.net/npm/node-unrar-js@2.0.2/+esm');
+      const wasmBinary = await (await fetch('https://cdn.jsdelivr.net/npm/node-unrar-js@2.0.2/dist/js/unrar.wasm')).arrayBuffer();
+      unrarLib = { mod, wasmBinary };
+      return unrarLib;
+    }
+    async function rarPage(src, pg, mainHeader) {
+      const data = await src.read(pg.dataOff, pg.dataOff + pg.pack);
+      if (pg.method === 0x30) return data;              // stored: the bytes ARE the image
+      // Compressed: rebuild a tiny archive holding just this file, then unpack it.
+      const marker = new Uint8Array([0x52, 0x61, 0x72, 0x21, 0x1a, 0x07, 0x00]);
+      const end = new Uint8Array([0xc4, 0x3d, 0x7b, 0x00, 0x40, 0x07, 0x00]);
+      const parts = [marker, mainHeader, new Uint8Array(pg.header), data, end];
+      const buf = new Uint8Array(parts.reduce((n, x) => n + x.length, 0));
+      let o = 0; for (const x of parts) { buf.set(x, o); o += x.length; }
+      const { mod, wasmBinary } = await loadUnrar();
+      const ex = await mod.createExtractorFromData({ data: buf.buffer, wasmBinary: wasmBinary.slice(0) });
+      const out = ex.extract();
+      for (const f of out.files) if (f.extraction) return f.extraction;
+      throw new Error('Could not unpack this page');
+    }
+
+    // One "part" per file (a series like Watchmen has 12). Pages of all parts form one long list.
+    async function comicOpenPart(part) {
+      await part.src.init();
+      const sig = await part.src.read(0, 4);
+      if (sig[0] === 0x50 && sig[1] === 0x4b) {
+        part.type = 'zip';
+        part.pages = await zipIndex(part.src);
+        part.done = true;
+      } else {
+        part.type = 'rar';
+        part.rar = await rarOpen(part.src);
+        part.pages = [];
+        part.done = false;
+      }
+    }
+    function comicRebuildPages() {
+      comic.pages = [];
+      comic.parts.forEach((part, pi) => (part.pages || []).forEach((pg, i) => comic.pages.push({ part: pi, i })));
+      comic.indexDone = comic.parts.every(p => p.done);
+    }
+    function comicPartLabel(n) {
+      const ref = comic && comic.pages[n];
+      if (!ref || comic.parts.length < 2) return '';
+      return `Part ${ref.part + 1} of ${comic.parts.length}`;
+    }
+    // Index RAR parts one header at a time, until page `need` exists. Calls are queued one after another:
+    // two walkers on the same archive would read the same header twice.
+    let indexQueue = Promise.resolve();
+    function comicIndexUntil(need) {
+      const run = indexQueue.then(() => indexUntilNow(need));
+      indexQueue = run.catch(() => {});
+      return run;
+    }
+    async function indexUntilNow(need) {
+      for (const part of comic.parts) {
+        if (!part.type) await comicOpenPart(part);
+        while (!part.done) {
+          if (need !== Infinity && comic.pages.length > need) return;
+          const pg = await rarNext(part.src, part.rar);
+          if (pg) part.pages.push(pg); else part.done = true;
+          comicRebuildPages();
+        }
+        comicRebuildPages();
+      }
+    }
+    let indexing = null;
+    function comicBackgroundIndex() {
+      if (indexing) return indexing;
+      indexing = (async () => {
+        try {
+          while (!comic.indexDone) {                // small steps, so a slider jump can cut in
+            await comicIndexUntil(comic.pages.length + 15);
+            updateNavDisplay();
+          }
+          comicSaveIndex();
+        } catch (e) { console.warn('comic index', e); }
+        indexing = null;
+      })();
+      return indexing;
+    }
+    async function comicSaveIndex() {
+      if (!comic.cacheKey) return;
+      const data = comic.parts.map(p => ({ type: p.type, size: p.src.size, mainHeader: p.rar && p.rar.mainHeader ? Array.from(p.rar.mainHeader) : null, pages: p.pages }));
+      try { await saveBookToDB(comic.cacheKey, data); } catch (e) {}
+    }
+    async function comicLoadIndex() {
+      if (!comic.cacheKey) return false;
+      let data = null;
+      try { data = await loadBookFromDB(comic.cacheKey); } catch (e) {}
+      if (!Array.isArray(data) || data.length !== comic.parts.length) return false;
+      comic.parts.forEach((p, i) => {
+        p.type = data[i].type; p.pages = data[i].pages; p.done = true; p.src.size = data[i].size;
+        if (data[i].mainHeader) p.rar = { mainHeader: new Uint8Array(data[i].mainHeader), done: true };
+      });
+      comicRebuildPages();
+      return true;
+    }
+
+    const pageCache = new Map();                      // page index -> Promise<objectURL>, small LRU
+    function comicPageUrl(n) {
+      if (pageCache.has(n)) { const v = pageCache.get(n); pageCache.delete(n); pageCache.set(n, v); return v; }
+      const ref = comic.pages[n];
+      const part = comic.parts[ref.part], pg = part.pages[ref.i];
+      const p = (async () => {
+        if (!part.src.size) await part.src.init();
+        const bytes = part.type === 'zip' ? await zipPage(part.src, pg) : await rarPage(part.src, pg, part.rar.mainHeader);
+        const ext = (pg.name.match(IMG_RE) || [, 'jpeg'])[1].toLowerCase();
+        return URL.createObjectURL(new Blob([bytes], { type: `image/${ext === 'jpg' ? 'jpeg' : ext}` }));
+      })();
+      p.catch(() => pageCache.delete(n));
+      pageCache.set(n, p);
+      while (pageCache.size > 12) {
+        const [k, v] = pageCache.entries().next().value;
+        pageCache.delete(k);
+        v.then(u => URL.revokeObjectURL(u)).catch(() => {});
+      }
+      return p;
+    }
+    function comicSpreadOn() {
+      return spreadMode !== 'none' && readerViewport.clientWidth > 900 && readerViewport.clientWidth > readerViewport.clientHeight * 1.25;
+    }
+    let comicRenderToken = 0;
+    async function renderComic() {
+      const stage = document.getElementById('comicStage');
+      if (!stage || !comic.pages.length) return;
+      const token = ++comicRenderToken;
+      comic.spread = comicSpreadOn() && !comic.fitWidth;
+      // Spread: the cover (page 1) stands alone, then 2-3, 4-5... like a printed book.
+      const two = comic.spread && comic.page > 0 && comic.page + 1 < comic.pages.length;
+      const idx = two ? [comic.page, comic.page + 1] : [comic.page];
+      let urls;
+      try { urls = await Promise.all(idx.map(comicPageUrl)); }
+      catch (e) { console.warn(e); if (token === comicRenderToken) showToast(`Couldn't load this page: ${e.message}`); return; }
+      if (token !== comicRenderToken) return;
+      stage.classList.toggle('spread', two);
+      stage.replaceChildren(...urls.map(u => { const im = new Image(); im.src = u; im.alt = ''; im.draggable = false; return im; }));
+      stage.scrollTop = comic.scrollToEnd ? stage.scrollHeight : 0;
+      comic.scrollToEnd = false;
+      updateNavDisplay();
+      try { localStorage.setItem(COMIC_POS_KEY, String(comic.page)); } catch (e) {}
+      // Warm up the next pages (and keep indexing ahead of the reader).
+      for (let k = 1; k <= 3; k++) {
+        const n = comic.page + idx.length - 1 + k;
+        if (n < comic.pages.length) comicPageUrl(n).catch(() => {});
+      }
+      if (!comic.indexDone && comic.pages.length - comic.page < 8) comicIndexUntil(comic.page + 12).then(updateNavDisplay).catch(() => {});
+    }
+    async function comicGoTo(n) {
+      if (!comic.indexDone && n >= comic.pages.length) {
+        showToast('Finding that page…');
+        await comicIndexUntil(n);
+      }
+      comic.page = Math.min(Math.max(0, n), comic.pages.length - 1);
+      renderComic();
+    }
+    function comicGo(dir) {
+      const stage = document.getElementById('comicStage');
+      if (comic.fitWidth && stage) {                    // fill-width: scroll through the page first
+        const room = stage.scrollHeight - stage.clientHeight;
+        if (dir > 0 && stage.scrollTop < room - 4) { stage.scrollBy({ top: stage.clientHeight * 0.85, behavior: 'smooth' }); return; }
+        if (dir < 0 && stage.scrollTop > 4) { stage.scrollBy({ top: -stage.clientHeight * 0.85, behavior: 'smooth' }); return; }
+      }
+      const step = comic.spread ? (dir > 0 ? (comic.page === 0 ? 1 : 2) : (comic.page <= 1 ? 1 : 2)) : 1;
+      const next = comic.page + dir * step;
+      if (next < 0) return;
+      if (next >= comic.pages.length) {
+        if (comic.indexDone) { showToast('That was the last page.'); return; }
+        comicGoTo(next);
+        return;
+      }
+      if (dir < 0 && comic.fitWidth) comic.scrollToEnd = true;
+      comic.page = next;
+      renderComic();
+    }
+    function toggleComicFit() {
+      comic.fitWidth = !comic.fitWidth;
+      document.getElementById('comicStage').classList.toggle('fit-width', comic.fitWidth);
+      document.getElementById('comicFitBtn').textContent = comic.fitWidth ? '⤢ Whole page' : '↔ Width';
+      try { localStorage.setItem('mrc_comic_fit', comic.fitWidth ? 'width' : 'page'); } catch (e) {}
+      renderComic();
+    }
+
+    function comicFail(msg) {
+      setImmersiveMode(false);
+      readerViewport.classList.add('hidden');
+      dropZone.style.display = 'flex';
+      const keyBtn = !getDriveKey() && driveId
+        ? `<button onclick="setupTapToRead()" class="px-6 py-3 rounded-xl bg-[#C85A32] text-white font-bold shadow">⚡ Turn on tap-to-read</button>` : '';
+      dropZone.innerHTML = `
+        <div class="text-5xl mb-4">🗯️</div>
+        <h2 class="font-serif text-2xl font-bold mb-1">${bookTitle.replace(/[<>&]/g, '')}</h2>
+        <p class="text-sm text-stone-500 mb-6">by ${bookAuthor.replace(/[<>&]/g, '')}</p>
+        <p class="text-sm text-stone-500 mb-5 max-w-sm">${msg}</p>
+        ${keyBtn}
+        ${getDriveKey() ? `<button onclick="location.reload()" class="mt-2 text-sm font-bold text-[#C85A32] underline">Try again</button>` : ''}
+        <button onclick="document.getElementById('filePicker').click()" class="mt-4 text-xs text-stone-500 underline">Or open a .cbz / .cbr file from this device</button>`;
+    }
+
+    async function startComic(sources, cacheKey) {
+      ['toggleQuotesDrawer()', 'toggleTocDrawer()'].forEach(fn =>
+        document.querySelectorAll(`#topHeader button[onclick="${fn}"]`).forEach(b => b.style.display = 'none'));
+      pageCache.clear();
+      comic = { parts: sources.map(src => ({ src })), pages: [], page: 0, indexDone: false, cacheKey, fitWidth: false, spread: false };
+      dropZone.style.display = 'none';
+      readerViewport.classList.remove('hidden');
+      setImmersiveMode(true);
+      centerSpine.style.display = 'none';
+      viewerEl.innerHTML = '<div id="comicStage"></div>';
+      try { comic.fitWidth = localStorage.getItem('mrc_comic_fit') === 'width'; } catch (e) {}
+      document.getElementById('comicStage').classList.toggle('fit-width', comic.fitWidth);
+      const fitBtn = document.getElementById('comicFitBtn');
+      fitBtn.classList.remove('hidden');
+      fitBtn.textContent = comic.fitWidth ? '⤢ Whole page' : '↔ Width';
+      pageProgressDisplay.textContent = 'Opening…';
+      const saved = parseInt(localStorage.getItem(COMIC_POS_KEY) || '0', 10) || 0;
+      try {
+        const cached = await comicLoadIndex();
+        if (!cached) await comicIndexUntil(saved + 3);
+      } catch (e) {
+        console.warn('comic open', e);
+        if (e.status === 403 || e.status === 400) window.__driveFail = 'key';
+        comicFail(e.status ? `${driveFailMessage()} (${e.message})` : e.message);
+        return;
+      }
+      if (!comic.pages.length) { comicFail('No pages found in this file.'); return; }
+      comic.page = Math.min(saved, comic.pages.length - 1);
+      bindStageGestures();
+      document.removeEventListener('keydown', handleKeyNav);
+      document.addEventListener('keydown', handleKeyNav);
+      let t = null;
+      window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(renderComic, 200); });
+      await renderComic();
+      maybeShowTapHint();
+      if (!comic.indexDone) comicBackgroundIndex();
+    }
+    async function initComicReader() {
+      const key = getDriveKey();
+      if (!key || !driveId) {
+        comicFail(driveId ? 'Comics stream straight from your Drive, one page at a time. Turn on tap-to-read on this device first.' : 'Open a .cbz or .cbr file to read it here.');
+        return;
+      }
+      const ids = (urlParams.get('parts') || '').split(',').filter(Boolean);
+      const list = ids.length ? ids : [driveId];
+      await startComic(list.map(id => rangeSourceFromDrive(id, key)), `comicidx:${list.join(',')}`);
     }
 
     async function initReader() {
       if (isPdfMode) return initPdfReader();
+      if (isComicMode) return initComicReader();
       chapterDisplay.innerText = "";
       updateQuotesCount();
 
@@ -877,15 +1482,21 @@
       });
 
       // Locations generation for progress %
+      // locations.length() grows WHILE generate() runs, so page numbers wait for it to finish
+      locationsReady = false;
+      const thisBook = book;
       book.ready.then(() => {
         return book.locations.generate(1000);
       }).then(() => {
-        updateProgress();
+        if (thisBook !== book) return;
+        locationsReady = true;
+        updateProgress(lastLocation);
       });
 
       // Keyboard navigation
       document.removeEventListener("keydown", handleKeyNav);
       document.addEventListener("keydown", handleKeyNav);
+      maybeShowTapHint();
 
       // Restore saved highlights
       restoreHighlights();
@@ -917,78 +1528,40 @@
       rendition.hooks.content.register(contents => {
         contents.addStylesheet("https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400;1,7..72,600;1,7..72,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;0,6..72,800;1,6..72,400;1,6..72,600;1,6..72,700&display=swap");
 
-        // Touch & Tap Navigation inside EPUB.js iframe (Left 28% prev, Right 28% next, Center toggles chrome)
-        // Gotcha: in paginated mode the iframe is as wide as the WHOLE chapter (all pages side by side) and gets
-        // slid sideways, so iframe clientX / innerWidth are useless for "which side of the screen". Convert the tap
-        // to a fraction of the visible #viewer box instead. (Swipes only use deltas, which is why they worked.)
-        function tapZone(clientX) {
-          const frame = contents.window.frameElement;
-          const fr = frame ? frame.getBoundingClientRect() : { left: 0 };
-          const vr = viewerEl.getBoundingClientRect();
-          const fx = (fr.left + clientX - vr.left) / (vr.width || window.innerWidth);
-          return fx < 0.28 ? 'prev' : fx > 0.72 ? 'next' : 'middle';
-        }
-        let touchStartX = 0;
-        let touchStartY = 0;
-        let touchStartTime = 0;
-
+        // Touch & tap inside the EPUB iframe go through the shared gesture model (see "Page turning" above).
+        const toScreen = (cx, cy) => {
+          const fr = contents.window.frameElement ? contents.window.frameElement.getBoundingClientRect() : { left: 0, top: 0 };
+          return [fr.left + cx, fr.top + cy];
+        };
+        const hasSel = () => { const sel = contents.window.getSelection(); return !!(sel && sel.toString().trim().length > 0); };
         contents.document.addEventListener('touchstart', (e) => {
-          if (e.touches && e.touches[0]) {
-            touchStartX = e.touches[0].clientX;
-            touchStartY = e.touches[0].clientY;
-            touchStartTime = Date.now();
-          }
+          const [x, y] = toScreen(e.touches[0].clientX, e.touches[0].clientY);
+          gestureStart(x, y, e.touches.length);
         }, { passive: true });
-
         contents.document.addEventListener('touchend', (e) => {
-          if (!e.changedTouches || !e.changedTouches[0]) return;
-          const deltaX = e.changedTouches[0].clientX - touchStartX;
-          const deltaY = e.changedTouches[0].clientY - touchStartY;
-          const duration = Date.now() - touchStartTime;
-
-          // Guard: if user has active text selection, do not trigger turn
-          const sel = contents.window.getSelection();
-          if (sel && sel.toString().trim().length > 0) return;
-
-          // Swipe gesture (horizontal swipe > 45px in < 500ms)
-          if (Math.abs(deltaX) > 45 && Math.abs(deltaY) < 60 && duration < 500) {
-            if (deltaX < 0) {
-              nextPage();
-            } else {
-              prevPage();
-            }
-            return;
-          }
-
-          // Single tap detection
-          if (Math.abs(deltaX) < 15 && Math.abs(deltaY) < 15 && duration < 400) {
-            const zone = tapZone(e.changedTouches[0].clientX);
-            if (zone === 'prev') prevPage();
-            else if (zone === 'next') nextPage();
-            else toggleHeaderVisible();
-          }
+          const t = e.changedTouches && e.changedTouches[0];
+          if (!t) return;
+          const [x, y] = toScreen(t.clientX, t.clientY);
+          gestureEnd(x, y, hasSel());
         }, { passive: true });
-
         contents.document.addEventListener('click', (e) => {
-          // Guard touch-emulated clicks
-          if (e.detail === 0 || Date.now() - touchStartTime < 500) return;
-          const sel = contents.window.getSelection();
-          if (sel && sel.toString().trim().length > 0) return;
-          if (window.innerWidth < 640) {
-            const zone = tapZone(e.clientX);
-            if (zone === 'prev') prevPage();
-            else if (zone === 'next') nextPage();
-            else toggleHeaderVisible();
-          }
+          if (Date.now() - lastTouchAt < 800) return;          // the browser's echo of a tap we already handled
+          if (window.innerWidth >= 640 || hasSel()) return;     // desktop: arrows, keys and the side buttons
+          if (e.target.closest && e.target.closest('a[href]')) return;
+          tapAt(toScreen(e.clientX, e.clientY)[0], false);
         });
       });
 
       applyThemeToRendition();
-      rendition.display(targetCfi || currentCfi || undefined);
+      let savedCfi = null;
+      try { savedCfi = localStorage.getItem(EPUB_POS_KEY); } catch (e) {}
+      rendition.display(targetCfi || currentCfi || savedCfi || undefined);
 
       rendition.on("relocated", location => {
         currentCfi = location.start.cfi;
-        updateProgress();
+        try { localStorage.setItem(EPUB_POS_KEY, currentCfi); } catch (e) {}
+        lastLocation = location;
+        updateProgress(location);
       });
 
       rendition.on("selected", (cfiRange, contents) => {
@@ -1094,6 +1667,11 @@
     }
 
     async function processFile(file) {
+      if (/\.(cbz|cbr)$/i.test(file.name)) {
+        showToast(`Opening ${file.name}...`);
+        await startComic([rangeSourceFromBlob(file, file.name)], null);
+        return;
+      }
       showToast(`Loading ${file.name}...`);
       const buffer = await file.arrayBuffer();
       try {
@@ -1108,18 +1686,21 @@
     // Page Turning & Navigation
     // -------------------------------------------------------------
     function nextPage() {
+      if (comic) return comicGo(1);
       if (pdfDoc) return pdfGo(1);
       if (rendition) rendition.next();
       hideHighlightTooltip();
     }
 
     function prevPage() {
+      if (comic) return comicGo(-1);
       if (pdfDoc) return pdfGo(-1);
       if (rendition) rendition.prev();
       hideHighlightTooltip();
     }
 
     function handleKeyNav(e) {
+      if (e.target && e.target.id === 'scrubRange') return;   // arrows move the slider there
       if (e.key === "ArrowRight" || e.key === "PageDown" || e.key === " ") {
         nextPage();
       } else if (e.key === "ArrowLeft" || e.key === "PageUp") {
@@ -1127,19 +1708,17 @@
       }
     }
 
-    function updateProgress() {
-      if (!rendition || !rendition.location) return;
-      const loc = rendition.location;
-      if (book && book.locations && book.locations.length()) {
-        const pct = Math.floor(book.locations.percentageFromCfi(loc.start.cfi) * 100);
-        pageProgressDisplay.innerText = `${pct}%`;
-      }
+    function updateProgress(location) {
+      const loc = location || (rendition && rendition.location);
+      if (!loc) return;
       if (loc.start && loc.start.href) {
         const chapter = findChapterByHref(bookToc, loc.start.href);
         if (chapter) {
           chapterDisplay.innerText = chapter.label.trim();
         }
       }
+      if (locationsReady) updateNavDisplay();
+      else pageProgressDisplay.textContent = 'Counting pages…';
     }
 
     function findChapterByHref(toc, href) {
