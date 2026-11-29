@@ -161,7 +161,7 @@
   <header class="sticky top-0 z-40 bg-[var(--canvas)]/95 backdrop-blur-md border-b border-[var(--border)] px-4 md:px-8 py-2.5 md:py-3.5">
     <!-- Desktop Header: Exactly Solidified Layout (hidden on mobile < md) -->
     <div class="hidden md:flex max-w-7xl mx-auto items-center justify-between gap-4">
-      <div class="flex items-center gap-3">
+      <div class="flex items-center gap-3 min-w-0 shrink">
         <!-- Bespoke "My Reading Corner" Emblem Logo -->
         <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#8A2814] via-[#C85A32] to-[#E08736] p-0.5 shadow-md flex items-center justify-center shrink-0 border border-[#F59E0B]/25">
           <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -183,32 +183,33 @@
             <h1 class="font-serif font-bold text-lg md:text-xl text-[var(--text-heading)] tracking-tight leading-none">
               My Reading Corner
             </h1>
-            <span class="text-[9px] font-mono uppercase tracking-wider text-[var(--terracotta)] bg-[var(--amber-bg)] border border-[var(--terracotta)]/30 px-1.5 py-0.5 rounded font-bold hidden sm:inline">
+            <span class="text-[9px] font-mono uppercase tracking-wider text-[var(--terracotta)] bg-[var(--amber-bg)] border border-[var(--terracotta)]/30 px-1.5 py-0.5 rounded font-bold hidden 2xl:inline">
               CURATED NOOK
             </span>
           </div>
-          <p class="text-[11px] font-medium text-[var(--text-muted)] mt-1 hidden sm:block">
+          <p class="text-[11px] font-medium text-[var(--text-muted)] mt-1 hidden 2xl:block truncate">
             Personal Reading Corner • 681 in Drive • 628 with Covers • 572 with Quotes
           </p>
         </div>
       </div>
 
       <!-- Search Input -->
-      <div class="flex-1 max-w-md mx-2">
+      <div class="flex-1 min-w-[260px] max-w-2xl mx-2">
         <div class="relative">
           <input 
-            type="text" 
+            type="search" 
             id="searchInput" 
-            oninput="handleSearch()"
+            oninput="handleSearch(this.value)"
+            autocomplete="off" spellcheck="false"
             placeholder="Search books, authors, themes, quotes..." 
-            class="w-full pl-9 pr-4 py-2 bg-[var(--card-bg)] border border-[var(--border)] rounded-full text-xs text-[var(--text-heading)] placeholder-[var(--text-muted)] focus:outline-none focus:ring-2 focus:ring-[var(--terracotta)]/30 focus:border-[var(--terracotta)] shadow-sm transition"
+            class="w-full pl-10 pr-4 py-2.5 bg-[var(--card-bg)] border border-[var(--border)] rounded-full text-sm text-[var(--text-heading)] placeholder-[var(--text-muted)] focus:outline-none focus:ring-2 focus:ring-[var(--terracotta)]/30 focus:border-[var(--terracotta)] shadow-sm transition"
           />
-          <span class="absolute left-3.5 top-2.5 text-[var(--text-muted)] text-xs">🔍</span>
+          <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-[var(--text-muted)] text-sm pointer-events-none">🔍</span>
         </div>
       </div>
 
       <!-- Controls -->
-      <div class="flex items-center gap-2.5">
+      <div class="flex items-center gap-2.5 shrink-0">
         <!-- 3-Mode View Switcher -->
         <div class="bg-[var(--card-bg)] p-1 rounded-xl border border-[var(--border)] flex items-center text-xs shadow-sm">
           <button 
@@ -217,7 +218,7 @@
             class="px-3 py-1 rounded-lg font-semibold transition bg-[var(--terracotta)] text-white shadow-sm flex items-center gap-1.5"
             title="Spacious 5-column book jackets with hover preview">
             <span>📌</span>
-            <span class="hidden md:inline">Covers</span>
+            <span class="hidden 2xl:inline">Covers</span>
           </button>
           <button 
             id="viewBtnEditorial" 
@@ -225,7 +226,7 @@
             class="px-3 py-1 rounded-lg font-medium transition text-[var(--text-muted)] hover:text-[var(--text-heading)] flex items-center gap-1.5"
             title="Spacious 2-column cards with full synopsis and curator note">
             <span>📰</span>
-            <span class="hidden md:inline">Editorial</span>
+            <span class="hidden 2xl:inline">Editorial</span>
           </button>
           <button 
             id="viewBtnSplit" 
@@ -233,7 +234,7 @@
             class="px-3 py-1 rounded-lg font-medium transition text-[var(--text-muted)] hover:text-[var(--text-heading)] flex items-center gap-1.5"
             title="Two-pane bookshelf split reader">
             <span>📚</span>
-            <span class="hidden md:inline">Bookshelf</span>
+            <span class="hidden 2xl:inline">Bookshelf</span>
           </button>
         </div>
 
@@ -244,7 +245,7 @@
           class="shrink-0 px-2.5 sm:px-3 py-1.5 bg-[var(--terracotta)] text-white hover:bg-[var(--terracotta-hover)] rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-sm cursor-pointer">
           <span>📖</span>
           <span class="hidden 2xl:inline">Open Reading Nook</span>
-          <span class="hidden md:inline 2xl:hidden">Reading Nook</span>
+          <span class="hidden xl:inline 2xl:hidden">Nook</span>
           <span class="inline md:hidden">Reading Nook</span>
         </button>
 
@@ -254,8 +255,7 @@
           title="Surprise me with a random book"
           class="shrink-0 px-2.5 sm:px-3 py-1.5 bg-[var(--amber-bg)] text-[var(--terracotta)] border border-[var(--terracotta)]/30 hover:bg-[var(--terracotta)] hover:text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-sm">
           <span>✨</span>
-          <span class="hidden lg:inline">Surprise Me</span>
-          <span class="hidden sm:inline lg:hidden">Surprise</span>
+          <span class="hidden 2xl:inline">Surprise Me</span>
         </button>
 
         <!-- Tidy Drive names: only shown when served by scripts/serve_bookshelf.py on this Mac -->
@@ -272,8 +272,7 @@
           title="Copy clean list for TBR trackers (681 books)"
           class="shrink-0 px-2.5 sm:px-3 py-1.5 bg-[var(--card-bg)] hover:bg-[var(--card-hover)] border border-[var(--border)] text-[var(--text-heading)] rounded-xl text-xs font-semibold transition flex items-center gap-1.5 shadow-sm">
           <span>📋</span>
-          <span class="hidden lg:inline">Copy TBR (681)</span>
-          <span class="hidden sm:inline lg:hidden">TBR (681)</span>
+          <span class="hidden 2xl:inline">Copy TBR (681)</span>
         </button>
 
         <!-- Theme Toggle -->
@@ -965,11 +964,24 @@
       }
     }
 
+    // Lowercased title/author/pitch/quotes per book, built once (search runs on every keystroke).
+    const SEARCH_TEXT = new Map();
+    function searchText(b) {
+      let t = SEARCH_TEXT.get(b);
+      if (t === undefined) {
+        t = [b.title, b.author, b.pitch, ...(b.quotes || []).map(x => x.quote)]
+          .map(x => (x || "").toLowerCase()).join("\n");
+        SEARCH_TEXT.set(b, t);
+      }
+      return t;
+    }
+
     function getFilteredBooks() {
       const dInput = document.getElementById("searchInput");
       const mInput = document.getElementById("mobileSearchInput");
       const q = ((dInput ? dInput.value : "") || (mInput ? mInput.value : "")).toLowerCase().trim();
       const quotesOnly = document.getElementById("filterQuotesOnly").checked;
+      const words = q ? q.split(/\s+/) : [];
 
       let list = SHELF_DATA.filter(b => {
         if (activeCategory === "Archived") {
@@ -981,12 +993,9 @@
           if (!cats.includes(activeCategory) && b.category !== activeCategory) return false;
         }
         if (quotesOnly && !b.has_quote_bank) return false;
-        if (q) {
-          const matchTitle = (b.title || "").toLowerCase().includes(q);
-          const matchAuthor = (b.author || "").toLowerCase().includes(q);
-          const matchPitch = (b.pitch || "").toLowerCase().includes(q);
-          const matchQuotes = (b.quotes || []).some(item => (item.quote || "").toLowerCase().includes(q));
-          if (!matchTitle && !matchAuthor && !matchPitch && !matchQuotes) return false;
+        if (words.length) {  // every word must appear somewhere (title, author, pitch or quotes)
+          const t = searchText(b);
+          if (!words.every(w => t.includes(w))) return false;
         }
         return true;
       });
@@ -1064,17 +1073,27 @@
       renderCurrentView();
     }
 
+    // Keeps the typed text as-is (the old version trimmed it and wrote it back, which
+    // deleted every space as you typed) and waits for a typing pause before re-rendering.
+    let searchTimer = null;
+    let lastSearch = "";
     function handleSearch(val) {
       const dInput = document.getElementById("searchInput");
       const mInput = document.getElementById("mobileSearchInput");
       const clearBtn = document.getElementById("mobileSearchClearBtn");
-      const query = (val !== undefined ? val : (dInput?.value || mInput?.value || "")).trim();
+      const raw = val !== undefined ? val : (dInput?.value || mInput?.value || "");
 
-      if (dInput && dInput.value !== query) dInput.value = query;
-      if (mInput && mInput.value !== query) mInput.value = query;
-      if (clearBtn) clearBtn.classList.toggle("hidden", !query);
+      if (dInput && dInput.value !== raw) dInput.value = raw;
+      if (mInput && mInput.value !== raw) mInput.value = raw;
+      if (clearBtn) clearBtn.classList.toggle("hidden", !raw);
 
-      renderCurrentView();
+      clearTimeout(searchTimer);
+      const q = raw.trim().toLowerCase();
+      if (q === lastSearch) return;  // e.g. only a trailing space added: nothing to redo
+      searchTimer = setTimeout(() => {
+        lastSearch = q;
+        renderCurrentView();
+      }, q ? 200 : 0);
     }
 
     function clearSearchInput() {
