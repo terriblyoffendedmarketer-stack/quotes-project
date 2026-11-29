@@ -3629,19 +3629,31 @@
   },
   "5-points-in-magic-juan-tamariz": {
    "pitch": "",
-   "pitch_source": "blanked (no verified synopsis found)"
+   "pitch_source": "blanked (no verified synopsis found)",
+   "cover_url": "covers/1Sqru32BRFdhn-rY4Cjv8mKi1EAIdo2gK.jpg",
+   "cover_source": "verified"
   },
   "cardmagic-richard-kaufman": {
    "pitch": "",
-   "pitch_source": "blanked (no verified synopsis found)"
+   "pitch_source": "blanked (no verified synopsis found)",
+   "cover_url": "covers/1Sl178lB1psvH2LAoGEcIzqrZ0AJJ517A.jpg",
+   "cover_source": "verified"
   },
   "magic-experiments-with-the-art-thoughts-on-the-artistry-kostya-kimlat": {
    "pitch": "",
-   "pitch_source": "blanked (no verified synopsis found)"
+   "pitch_source": "blanked (no verified synopsis found)",
+   "cover_url": "covers/1FVs9S4P2RP_SDEfsGXsMJ5W8D5JZXdCQ.jpg",
+   "cover_source": "verified"
   },
   "the-complete-works-of-derek-dingle-richard-kaufman": {
    "pitch": "",
-   "pitch_source": "blanked (no verified synopsis found)"
+   "pitch_source": "blanked (no verified synopsis found)",
+   "cover_url": "covers/1wdIsE94UKwQS9ibU5zrNMnd8PZrWtZEq.jpg",
+   "cover_source": "verified"
+  },
+  "dune-1-frank-herbert": {
+   "cover_url": "covers/1Dedw5KOONe-x_MhRPqV9SNCUwej_E3s8.jpg",
+   "cover_source": "verified"
   }
  }
 }

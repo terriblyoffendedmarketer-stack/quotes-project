@@ -30249,5 +30249,75 @@
   "isbn": null,
   "epub_desc": "",
   "candidates": []
+ },
+ "1Sqru32BRFdhn-rY4Cjv8mKi1EAIdo2gK": {
+  "id": "5-points-in-magic-juan-tamariz",
+  "drive_id": "1Sqru32BRFdhn-rY4Cjv8mKi1EAIdo2gK",
+  "title": "5 Points in Magic",
+  "author": "Juan Tamariz",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "1Dedw5KOONe-x_MhRPqV9SNCUwej_E3s8": {
+  "id": "dune-1-frank-herbert",
+  "drive_id": "1Dedw5KOONe-x_MhRPqV9SNCUwej_E3s8",
+  "title": "Dune 1",
+  "author": "Frank Herbert",
+  "format": "EPUB",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": "9781101658055",
+  "epub_desc": "<p>Here is the novel that will be forever considered a triumph of the imagination. Set on the desert planet Arrakis, Dune is the story of the boy Paul Atreides, who would become the mysterious man known as Muad'Dib. He would avenge the traitorous plot against his noble family&#8212;and would bring to fruition humankind's most ancient and unattainable dream.<br><p>A stunning blend of adventure and mysticism, environmentalism and politics, Dune won the first Nebula Award, shared the Hugo Award, and formed the basis of what it undoubtedly the grandest epic in science fiction.",
+  "candidates": [
+   {
+    "src": "openlibrary-isbn",
+    "cmp": "https://covers.openlibrary.org/b/isbn/9781101658055-L.jpg?default=false",
+    "url": "https://covers.openlibrary.org/b/isbn/9781101658055-L.jpg",
+    "desc": "",
+    "w": 283,
+    "h": 500,
+    "sim": -0.124
+   }
+  ]
+ },
+ "1FVs9S4P2RP_SDEfsGXsMJ5W8D5JZXdCQ": {
+  "id": "magic-experiments-with-the-art-thoughts-on-the-artistry-kostya-kimlat",
+  "drive_id": "1FVs9S4P2RP_SDEfsGXsMJ5W8D5JZXdCQ",
+  "title": "Magic Experiments With The Art : Thoughts On The Artistry",
+  "author": "Kostya Kimlat",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "1Sl178lB1psvH2LAoGEcIzqrZ0AJJ517A": {
+  "id": "cardmagic-richard-kaufman",
+  "drive_id": "1Sl178lB1psvH2LAoGEcIzqrZ0AJJ517A",
+  "title": "Cardmagic",
+  "author": "Richard Kaufman",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "1wdIsE94UKwQS9ibU5zrNMnd8PZrWtZEq": {
+  "id": "the-complete-works-of-derek-dingle-richard-kaufman",
+  "drive_id": "1wdIsE94UKwQS9ibU5zrNMnd8PZrWtZEq",
+  "title": "The Complete Works of Derek Dingle",
+  "author": "Richard Kaufman",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
  }
 }

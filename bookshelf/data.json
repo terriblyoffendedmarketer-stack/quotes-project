@@ -5778,6 +5778,32 @@
   "pitch_source": "blanked (no verified synopsis found)"
  },
  {
+  "title": "Dune 1",
+  "author": "Frank Herbert",
+  "id": "dune-1-frank-herbert",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "covers/1Dedw5KOONe-x_MhRPqV9SNCUwej_E3s8.jpg",
+  "pitch": "",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1Dedw5KOONe-x_MhRPqV9SNCUwej_E3s8",
+  "drive_url": "https://drive.google.com/file/d/1Dedw5KOONe-x_MhRPqV9SNCUwej_E3s8/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1Dedw5KOONe-x_MhRPqV9SNCUwej_E3s8&export=download",
+  "format": "EPUB",
+  "added": "2026-11-29",
+  "first_seen": "2026-11-29",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-11-29",
+  "cover_source": "verified"
+ },
+ {
   "id": "dungeon-crawler-carl-matt-dinniman",
   "title": "Dungeon Crawler Carl",
   "author": "Matt Dinniman",
@@ -29692,7 +29718,7 @@
   "author": "Juan Tamariz",
   "id": "5-points-in-magic-juan-tamariz",
   "category": "Philosophy, Essays & Misc",
-  "cover_url": "",
+  "cover_url": "covers/1Sqru32BRFdhn-rY4Cjv8mKi1EAIdo2gK.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -29711,7 +29737,8 @@
   ],
   "is_fun_pick": false,
   "enriched": "2026-11-28",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "verified"
  },
  {
   "id": "byte-of-python-swaroop-ch",
@@ -29939,7 +29966,7 @@
   "author": "Richard Kaufman",
   "id": "cardmagic-richard-kaufman",
   "category": "Philosophy, Essays & Misc",
-  "cover_url": "",
+  "cover_url": "covers/1Sl178lB1psvH2LAoGEcIzqrZ0AJJ517A.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -29958,7 +29985,8 @@
   ],
   "is_fun_pick": false,
   "enriched": "2026-11-28",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "verified"
  },
  {
   "title": "David Williamson Story",
@@ -30222,7 +30250,7 @@
   "author": "Kostya Kimlat",
   "id": "magic-experiments-with-the-art-thoughts-on-the-artistry-kostya-kimlat",
   "category": "Philosophy, Essays & Misc",
-  "cover_url": "",
+  "cover_url": "covers/1FVs9S4P2RP_SDEfsGXsMJ5W8D5JZXdCQ.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -30241,7 +30269,8 @@
   ],
   "is_fun_pick": false,
   "enriched": "2026-11-28",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "verified"
  },
  {
   "title": "Mnemonica",
@@ -30664,7 +30693,7 @@
   "author": "Richard Kaufman",
   "id": "the-complete-works-of-derek-dingle-richard-kaufman",
   "category": "Philosophy, Essays & Misc",
-  "cover_url": "",
+  "cover_url": "covers/1wdIsE94UKwQS9ibU5zrNMnd8PZrWtZEq.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -30683,7 +30712,8 @@
   ],
   "is_fun_pick": false,
   "enriched": "2026-11-28",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "verified"
  },
  {
   "id": "the-copywriter-s-handbook-robert-w-bly",

@@ -1404,6 +1404,18 @@
   "best_sim": 0.126
  },
  {
+  "id": "dune-1-frank-herbert",
+  "title": "Dune 1",
+  "author": "Frank Herbert",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/1Dedw5KOONe-x_MhRPqV9SNCUwej_E3s8.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "<p>Here is the novel that will be forever considered a triumph of the imagination. Set on the desert planet Arrakis, Dune is the story of the boy Paul Atreides, who would become the mysterious man known as Muad'Dib. He would avenge the traitorous plot against his noble family&#8212;and would bring to fruition humankind's most ancient and unattainable dream.<br><p>A stunning blend of adventure and mysticism, environmentalism and politics, Dune won the first Nebula Award, shared the Hugo Award, and formed the basis of what it undoubtedly the grandest epic in science fiction.",
+  "best_sim": -0.124
+ },
+ {
   "id": "dungeon-crawler-carl-matt-dinniman",
   "title": "Dungeon Crawler Carl",
   "author": "Matt Dinniman",
@@ -7380,6 +7392,18 @@
   "best_sim": -1
  },
  {
+  "id": "5-points-in-magic-juan-tamariz",
+  "title": "5 Points in Magic",
+  "author": "Juan Tamariz",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/1Sqru32BRFdhn-rY4Cjv8mKi1EAIdo2gK.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
   "id": "byte-of-python-swaroop-ch",
   "title": "A Byte of Python",
   "author": "Swaroop C H",
@@ -7420,9 +7444,9 @@
   "title": "Aunt Mary's Terrible Secret : A Professional Card Routine",
   "author": "David Williamson",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/1THU8IVEhyFfNeHL9pSdPTbranPUfRPt8.jpg",
   "new": "covers/1THU8IVEhyFfNeHL9pSdPTbranPUfRPt8.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1
@@ -7452,13 +7476,25 @@
   "best_sim": 0.982
  },
  {
+  "id": "cardmagic-richard-kaufman",
+  "title": "Cardmagic",
+  "author": "Richard Kaufman",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/1Sl178lB1psvH2LAoGEcIzqrZ0AJJ517A.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
   "id": "david-williamson-story-unknown",
   "title": "David Williamson Story",
   "author": "Unknown",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/1puPzjvSlwnECPSKxiJ7FQHpgVUEYM4Lr.jpg",
   "new": "covers/1puPzjvSlwnECPSKxiJ7FQHpgVUEYM4Lr.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": 0.016
@@ -7480,9 +7516,9 @@
   "title": "Expert Card Technique",
   "author": "Jean Hugard",
   "decision": "apple right book",
-  "old": "https://covers.openlibrary.org/b/id/13191073-L.jpg",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/06/ec/57/06ec57e1-6a63-aec7-c97a-c9e55f688dcb/9781420971668.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/06/ec/57/06ec57e1-6a63-aec7-c97a-c9e55f688dcb/9781420971668.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "“Expert Card Technique” by Jean Hugard and Frederick Braue is a detailed and instructive guide on how to master the manipulation of cards. Jean Hugard, born John Gerard Rodney Boyce in Queensland, Australia in 1872, began his professional career as a magician in 1896 and eventually moved to America in 1915 where he worked in vaudeville and as a stage magician. He retired from performing professionally around 1930 and began a prolific and successful career writing books on magic. As he became older and lost his eyesight, the magician Frederick Braue began co-writing several books with Hugard on the art of card magic. Braue was a journalist and semi-professional magician who specialized in card tricks and was viewed as a master at this skill. In their book “Expert Card Technique”, these magical geniuses show even the most novice beginner how to learn to manipulate cards in basic ways and then moves on to teach more advanced flourishes, such as forces, fans, and prearranged decks. This guide is indispensable to anyone who wishes to handle cards with impressive dexterity and for those studying magic, as these are skills that must be mastered before complicated card tricks can be performed with ease.",
   "epub_desc": "<P>If you have ever tried to do a card trick and failed, you know what it is to be embarrassed. You may try to cover up by doing a more difficult trick and fail again. The way out of this dilemma, however, is not immediate, but it is reliable: a surer mastery of technique. This means the proper instruction book, and practice.<BR>In this definitive work on card technique, step-by-step instructions teach you the correct methods for the basic manipulations and the more advanced flourishes, and only then allow you to learn tricks. Offering the most foolproof methods available, Jean Hugard and Fredrick Braue explain such basic manipulations as the palm, the shuffle, the lift, the side slip, the pass, the glimpse, the jog, and the reverse. They detail various false deals, crimps, and changes and the more advanced execution needed for forces, fans, and the use of the prearranged deck. Also presented is a wide variety of tricks, including discoveries, self-working tricks, one-handed...",
   "best_sim": 0.683
@@ -7500,25 +7536,13 @@
   "best_sim": -0.004
  },
  {
-  "id": "harlan-tarbell-tarbell-course",
-  "title": "Harlan Tarbell",
-  "author": "Tarbell Course",
-  "decision": "file cover",
-  "old": "",
-  "new": "covers/1MwH56dTEITzKYl6kuEz65wApGG0MMUHs.jpg",
-  "changed": true,
-  "trusted_desc": "",
-  "epub_desc": "",
-  "best_sim": -1
- },
- {
   "id": "how-magic-works-david-williamson",
   "title": "How Magic Works",
   "author": "David Williamson",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/1UbBvJeMqwzzI43HTbNdC_SQm0aXYrITb.jpg",
   "new": "covers/1UbBvJeMqwzzI43HTbNdC_SQm0aXYrITb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1
@@ -7560,13 +7584,25 @@
   "best_sim": 0.606
  },
  {
+  "id": "magic-experiments-with-the-art-thoughts-on-the-artistry-kostya-kimlat",
+  "title": "Magic Experiments With The Art : Thoughts On The Artistry",
+  "author": "Kostya Kimlat",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/1FVs9S4P2RP_SDEfsGXsMJ5W8D5JZXdCQ.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
   "id": "juan-tamariz-mnemonica",
   "title": "Mnemonica",
   "author": "Juan Tamariz",
   "decision": "file cover",
-  "old": "https://covers.openlibrary.org/b/id/7256138-L.jpg",
+  "old": "covers/1LWW4UoabKwaQJXPb9FbClpxItFzQmtop.jpg",
   "new": "covers/1LWW4UoabKwaQJXPb9FbClpxItFzQmtop.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -0.094
@@ -7576,9 +7612,9 @@
   "title": "Modern Coin Magic",
   "author": "J. B. Bobo",
   "decision": "apple right book",
-  "old": "https://covers.openlibrary.org/b/id/309724-L.jpg",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/f8/35/00/f83500b7-31fd-1e1d-5a23-63c28bdbeda4/9781447499022.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication3/v4/f8/35/00/f83500b7-31fd-1e1d-5a23-63c28bdbeda4/9781447499022.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "Originally published in 1952, this classic guidebook provides a complete treatise on sleight of hand coin conjuring, making an excellent companion for those who want to impress and entertain with some classic magic tricks. Complete with instructional diagrams, it explains a variety of coin act techniques, including vanishing, sleeving and cuffing. The final chapter helps you to prepare the routine for your coin magic performance. Contents include: Preface; J. B. Bobo; Acknowledgments; Prologue - of Coins and Conjuring; 1 Coin Concealments; 2 Basic Technique; 3 Coin Vanishes; 4 Complete Coin Vanishes; 5 Quick Tricks; 6 Cuffing; 7 The Art of Sleeving; 8 Coins Across; 9 Coin Classics; 10 Coin Boxes; 11 Trick Coin Trickery; 12 Shell and Folding Half; 13 Stage Coin Magic; 14 The Miser’s Dream; 15 The Stanley Collins Section, 16 Routines. We are republishing this rare work in a modern, high quality, and affordable edition, complete with a newly written introduction and reproductions of the original illustrations.",
   "epub_desc": "<P>When party guests request a few tricks, be prepared. Ask for a coin, and perform some of the tricks in this book. Because you will not have been aided by special stage apparatus, the results will be all the more astonishing. As tricks with coins are so readily improvised, they are among the most impressive forms of legerdemain.<BR>This book is the most complete treatise ever written on sleight-of-hand coin conjuring. Celebrated magician J. B. Bobo has gathered here the best and most useful of all coin tricks &#8212; not only his own, but those of some four dozen notable prestidigitators, including such greats as Robert-Houdin, Professer Hoffman, and &#8212; the greatest of all coin conjurers &#8212; T. Nelson Downs.<BR>All the tested, traditional methods of coin magic are here. Bobo has added to these the best of the modern innovations, while eliminating all of the out-of-date and impractical sleights of his sources. You will learn all about palms, holds, flips, switches,...",
   "best_sim": 0.566
@@ -7600,9 +7636,9 @@
   "title": "Paul Cummings -Tapalack",
   "author": "Unknown",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/18tuU-_XzYjInP7t-Dryd0RaFyYqIworZ.jpg",
   "new": "covers/18tuU-_XzYjInP7t-Dryd0RaFyYqIworZ.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1
@@ -7612,9 +7648,9 @@
   "title": "Paul Cummings FASDIU 1",
   "author": "Unknown",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/1aGN912yoNgfWyis_sLkzjB3czoFksxVi.jpg",
   "new": "covers/1aGN912yoNgfWyis_sLkzjB3czoFksxVi.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1
@@ -7624,9 +7660,9 @@
   "title": "Paul Cummings FASDIU 2",
   "author": "Unknown",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/1rBULq-m2h_E1nQtTSHIpeGACzQ4IFMh6.jpg",
   "new": "covers/1rBULq-m2h_E1nQtTSHIpeGACzQ4IFMh6.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1
@@ -7660,9 +7696,9 @@
   "title": "Revelations",
   "author": "Dai Vernon",
   "decision": "file cover",
-  "old": "https://covers.openlibrary.org/b/id/11285864-L.jpg",
+  "old": "covers/1vFr4GRHwlAtTG7TcUMxVZrZfa25rM5lp.jpg",
   "new": "covers/1vFr4GRHwlAtTG7TcUMxVZrZfa25rM5lp.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": 0.056
@@ -7714,6 +7750,18 @@
   "trusted_desc": "Perhaps the most influential and widely read political work of the 19th century, Karl Marx and Friedrich Engels’  The Manifesto of the Communist Party  succinctly lays out the political theory and history of class struggle.  Following a short introduction, the  Manifesto  develops over four short chapters, discussing the historical background of class struggle, the relationship of Communists with other socialist and working class movements, a critical review of other contemporary socialist literature and thinking, and finally a brief summary of the Communist position related to the contemporary political situations in various European countries, concluding with the rousing call-to-arms, “Workingmen of all countries unite!”  This edition, translated by Samuel Moore, includes Engels’ own Preface and footnote annotations written for the English edition of 1888.",
   "epub_desc": "",
   "best_sim": 0.276
+ },
+ {
+  "id": "the-complete-works-of-derek-dingle-richard-kaufman",
+  "title": "The Complete Works of Derek Dingle",
+  "author": "Richard Kaufman",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/1wdIsE94UKwQS9ibU5zrNMnd8PZrWtZEq.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
  },
  {
   "id": "the-copywriter-s-handbook-robert-w-bly",
@@ -7768,9 +7816,9 @@
   "title": "The Original Course in Magic of Harlan Tarbell",
   "author": "Harlan Tarbell",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/1Jsa6OuRmLFnX9K9iKyPRSz84DzQDbCX-.jpg",
   "new": "covers/1Jsa6OuRmLFnX9K9iKyPRSz84DzQDbCX-.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1
@@ -7780,9 +7828,9 @@
   "title": "The Royal Road to Card Magic",
   "author": "Jean Hugard",
   "decision": "apple right book",
-  "old": "https://covers.openlibrary.org/b/id/312798-L.jpg",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/80/0e/5c/800e5cd9-3b23-0f6f-efc6-e2614983506b/9780486156682.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/80/0e/5c/800e5cd9-3b23-0f6f-efc6-e2614983506b/9780486156682.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "Would you like to confound your friends, amaze your acquaintances, amuse and dazzle crowds at parties and gatherings? Mastering a few card tricks will allow you to do all that and more. With the help of this book, anyone can develop a versatile repertoire of first-rate card tricks. In fact, mastery of just the first chapter will enable you to perform a half-dozen astounding and entertaining sleights of hand.  The authors, both noted authorities on magic, present complete, easy-to-understand explanations of shuffles, flourishes, the glide, the glimpse, false shuffles and cuts, the pass, the classic force, and many other techniques. These will enable card handlers to perform over 100 mind-boggling feats of card magic, including Thought Stealer, Gray's Spelling Trick, Do as I Do, Now You See It, Obliging Aces, Rapid Transit, Kangaroo Card, A Tipsy Trick, and dozens of others. Illustrated with more than 120 clear line cuts that make the explanations easy to follow, this exciting introduction to card conjuring will enable even beginners to develop professional-level skill and the ability to perform tricks guaranteed to astound family and friends.",
   "epub_desc": "",
   "best_sim": 0.071
@@ -7792,9 +7840,9 @@
   "title": "The Secrets of Brother John Hamman: Scan",
   "author": "Richard Kaufman",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/1uYMk6lTluKIn6pGnt2ETmh9XynlO4Emy.jpg",
   "new": "covers/1uYMk6lTluKIn6pGnt2ETmh9XynlO4Emy.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1
@@ -7828,9 +7876,9 @@
   "title": "Ultimate Secrets of Card Magic",
   "author": "Dai Vernon",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/1wTUJmVBd8kT6xslGz6aOjBhQVQxXkbMT.jpg",
   "new": "covers/1wTUJmVBd8kT6xslGz6aOjBhQVQxXkbMT.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1
@@ -7840,9 +7888,9 @@
   "title": "Vintage Newspaper Substack Cover",
   "author": "Unknown",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/1KtuG66U_q6zf-YJXIEy6jJGSIbBXeRq2.jpg",
   "new": "covers/1KtuG66U_q6zf-YJXIEy6jJGSIbBXeRq2.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1
@@ -7864,9 +7912,9 @@
   "title": "Williamsons Wonders",
   "author": "Richard Kaufman",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/1Y5D888ZiUalJ1kXNQvYNTR8TBckCUe_X.jpg",
   "new": "covers/1Y5D888ZiUalJ1kXNQvYNTR8TBckCUe_X.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1

@@ -1,6 +1,6 @@
-# Cover sourcing — 2026-11-27
+# Cover sourcing — 2026-11-29
 
-Counts: apple right book: 299, file cover: 123, jacket: 23, lookup failed: 4, matched apple: 161, matched current: 37, matched openlibrary-isbn: 18, no file cover: 13
+Counts: apple right book: 299, file cover: 127, jacket: 23, lookup failed: 4, matched apple: 161, matched current: 37, matched openlibrary-isbn: 18, no file cover: 13
 
 | Book | Decision | best sim | changed |
 |---|---|---|---|
@@ -121,6 +121,7 @@ Counts: apple right book: 299, file cover: 123, jacket: 23, lookup failed: 4, ma
 | Did Somebody Say Totalitarianism? — Slavoj Žižek | matched apple (sim 0.899) | 0.899 |  |
 | Do Androids Dream of Electric Sheep? — Philip K. Dick | apple right book | 0.122 |  |
 | Dostoevsky: Language, Faith and Fiction — Rowan Williams | file cover | 0.126 |  |
+| Dune 1 — Frank Herbert | file cover | -0.124 | yes |
 | Dungeon Crawler Carl — Matt Dinniman | file cover | 0.73 |  |
 | East of Eden — John Steinbeck | apple right book | 0.247 |  |
 | Eichmann in Jerusalem: A Report on the Banality of Evil — Hannah Arendt | apple right book | 0.47 |  |
@@ -619,47 +620,50 @@ Counts: apple right book: 299, file cover: 123, jacket: 23, lookup failed: 4, ma
 | User Story Mapping: Discover the Whole Story, Build the Right Product — Jeff Patton & Peter Economy | apple right book | -1 | yes |
 | Zero to One: Notes on Startups, or How to Build the Future — Peter Thiel | apple right book | 0.356 |  |
 | 5 Dead Copywriters to Bring Your Copy Back to Life — Anonymous | file cover | -1 |  |
+| 5 Points in Magic — Juan Tamariz | file cover | -1 | yes |
 | A Byte of Python — Swaroop C H | file cover | -1 |  |
 | Adweek Copywriting Handbook — Joseph Sugarman | matched apple (sim 0.981) | 0.985 |  |
 | Ann Handley on Newsletters — Ann Handley | file cover | -1 |  |
-| Aunt Mary's Terrible Secret : A Professional Card Routine — David Williamson | file cover | -1 | yes |
+| Aunt Mary's Terrible Secret : A Professional Card Routine — David Williamson | file cover | -1 |  |
 | Bad Pharma: How Drug Companies Mislead Doctors and Harm Patients — Ben Goldacre | apple right book | 0.047 |  |
 | Bad Science: Quacks, Hacks, and Big Pharma Flacks — Ben Goldacre | matched openlibrary-isbn (sim 0.982) | 0.982 |  |
-| David Williamson Story — Unknown | file cover | 0.016 | yes |
+| Cardmagic — Richard Kaufman | file cover | -1 | yes |
+| David Williamson Story — Unknown | file cover | 0.016 |  |
 | DS — Dave Gerhardt | file cover | -1 |  |
-| Expert Card Technique — Jean Hugard | apple right book | 0.683 | yes |
+| Expert Card Technique — Jean Hugard | apple right book | 0.683 |  |
 | Freedom: The Courage to Be Yourself — Osho | apple right book | -0.004 |  |
-| Harlan Tarbell — Tarbell Course | file cover | -1 | yes |
-| How Magic Works — David Williamson | file cover | -1 | yes |
+| How Magic Works — David Williamson | file cover | -1 |  |
 | How to Research Anything: Smart Research Habits for Curious Adults — Polymath Investor | jacket | -1 |  |
 | Intercom on Jobs-to-be-Done — Intercom | file cover | -1 |  |
 | Intimacy: Trusting Oneself and the Other — Osho | apple right book | 0.606 |  |
-| Mnemonica — Juan Tamariz | file cover | -0.094 | yes |
-| Modern Coin Magic — J. B. Bobo | apple right book | 0.566 | yes |
+| Magic Experiments With The Art : Thoughts On The Artistry — Kostya Kimlat | file cover | -1 | yes |
+| Mnemonica — Juan Tamariz | file cover | -0.094 |  |
+| Modern Coin Magic — J. B. Bobo | apple right book | 0.566 |  |
 | On the Genealogy of Morals — Friedrich Nietzsche | apple right book | 0.13 |  |
-| Paul Cummings -Tapalack — Unknown | file cover | -1 | yes |
-| Paul Cummings FASDIU 1 — Unknown | file cover | -1 | yes |
-| Paul Cummings FASDIU 2 — Unknown | file cover | -1 | yes |
+| Paul Cummings -Tapalack — Unknown | file cover | -1 |  |
+| Paul Cummings FASDIU 1 — Unknown | file cover | -1 |  |
+| Paul Cummings FASDIU 2 — Unknown | file cover | -1 |  |
 | Practical Lock Picking — Deviant Ollam | matched apple (sim 0.996) | 0.996 |  |
 | Product-Led Growth — Wes Bush | apple right book | -0.183 |  |
-| Revelations — Dai Vernon | file cover | 0.056 | yes |
+| Revelations — Dai Vernon | file cover | 0.056 |  |
 | Scarne On Cards — John Scarne | matched current (sim 0.83) | 0.83 |  |
 | Sophie's World — Jostein Gaarder | apple right book | -0.007 |  |
 | The Argumentative Indian — Amartya Sen | apple right book | 0.774 |  |
 | The Communist Manifesto — Karl Marx & Friedrich Engels | apple right book | 0.276 |  |
+| The Complete Works of Derek Dingle — Richard Kaufman | file cover | -1 | yes |
 | The Copywriter's Handbook — Robert W. Bly | apple right book | 0.084 |  |
 | The Copywriting Sourcebook — Andy Maslen | file cover | 0.105 |  |
 | The Death of the Author — Roland Barthes | file cover | 0.006 |  |
 | The Neil French Collection — Neil French | file cover | -1 | yes |
-| The Original Course in Magic of Harlan Tarbell — Harlan Tarbell | file cover | -1 | yes |
-| The Royal Road to Card Magic — Jean Hugard | apple right book | 0.071 | yes |
-| The Secrets of Brother John Hamman: Scan — Richard Kaufman | file cover | -1 | yes |
+| The Original Course in Magic of Harlan Tarbell — Harlan Tarbell | file cover | -1 |  |
+| The Royal Road to Card Magic — Jean Hugard | apple right book | 0.071 |  |
+| The Secrets of Brother John Hamman: Scan — Richard Kaufman | file cover | -1 |  |
 | The Six Pillars of Self-Esteem — Nathaniel Branden | apple right book | 0.261 |  |
 | Ultimate Guide to Street Photography — Anonymous | file cover | 0.071 |  |
-| Ultimate Secrets of Card Magic — Dai Vernon | file cover | -1 | yes |
-| Vintage Newspaper Substack Cover — Unknown | file cover | -1 | yes |
+| Ultimate Secrets of Card Magic — Dai Vernon | file cover | -1 |  |
+| Vintage Newspaper Substack Cover — Unknown | file cover | -1 |  |
 | What Every BODY Is Saying — Joe Navarro | apple right book | 0.679 |  |
-| Williamsons Wonders — Richard Kaufman | file cover | -1 | yes |
+| Williamsons Wonders — Richard Kaufman | file cover | -1 |  |
 | (500) Days of Summer (Screenplay) — Scott Neustadter & Michael H. Weber | jacket | -1 |  |
 | Aligarh (Screenplay) — Apurva Asrani (dir. Hansal Mehta) | lookup failed: kept current | -1 |  |
 | American Fiction (Screenplay) — Cord Jefferson | no file cover: kept current (unverified) | -1 |  |
