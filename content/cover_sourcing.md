@@ -1,6 +1,6 @@
-# Cover sourcing — 2026-11-29
+# Cover sourcing — 2026-11-30
 
-Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, matched apple: 161, matched current: 37, matched openlibrary-isbn: 18, no file cover: 15
+Counts: apple right book: 301, file cover: 119, jacket: 23, lookup failed: 10, matched apple: 161, matched current: 37, matched openlibrary-isbn: 18, no file cover: 15
 
 | Book | Decision | best sim | changed |
 |---|---|---|---|
@@ -15,12 +15,13 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | Screenplay: The Foundations of Screenwriting — Syd Field | apple right book | 0.529 |  |
 | Sculpting in Time — Andrei Tarkovsky | file cover | 0.766 |  |
 | Story: Substance, Structure, Style and the Principles of Screenwriting — Robert McKee | apple right book | 0.15 |  |
-| The 6 Rules of Fiction — Tiago Amaral | file cover | -1 | yes |
+| The 6 Rules of Fiction — Tiago Amaral | file cover | -1 |  |
 | The 9 Shots Guide — Tim Runia | file cover | -1 |  |
 | The Anatomy of Story: 22 Steps to Becoming a Master Storyteller — John Truby | apple right book | 0.016 |  |
 | The Art of Dramatic Writing — Lajos Egri | apple right book | 0.088 |  |
 | Akira (Complete Series) — Katsuhiro Otomo | matched current (sim 0.983) | 0.983 |  |
-| Goodnight Punpun (Complete Series) — Inio Asano | file cover | 0.387 | yes |
+| Goodnight Punpun (Complete Series) — Inio Asano | file cover | 0.387 |  |
+| The Incal — Unknown | file cover | 0.595 | yes |
 | The Riddler: Year One — Paul Dano & Stevan Subić | apple right book | -1 |  |
 | The Sandman (Complete) — Neil Gaiman | apple right book | -1 |  |
 | Understanding Comics: The Invisible Art — Scott McCloud | no file cover: kept current (unverified) | -1 |  |
@@ -32,7 +33,7 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | 99 Ways to Tell a Story: Exercises in Style — Matt Madden | no file cover: kept current (unverified) | -1 |  |
 | A Brief History of Seven Killings — Marlon James | apple right book | -0.118 |  |
 | A Canticle For Leibowitz — Walter M. Miller Jr. | apple right book | 0.218 |  |
-| A Cup of Zen — Kai Tsukimi | file cover | -1 | yes |
+| A Cup of Zen — Kai Tsukimi | file cover | -1 |  |
 | A Handmaids Tale — Margaret Atwood | file cover | -0.228 |  |
 | A Man of Means — P. G. Wodehouse | apple right book | 0.089 |  |
 | A Mind for Numbers: How to Excel at Math and Science — Barbara Oakley | apple right book | 0.05 |  |
@@ -121,7 +122,7 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | Did Somebody Say Totalitarianism? — Slavoj Žižek | matched apple (sim 0.899) | 0.899 |  |
 | Do Androids Dream of Electric Sheep? — Philip K. Dick | apple right book | 0.122 |  |
 | Dostoevsky: Language, Faith and Fiction — Rowan Williams | file cover | 0.126 |  |
-| Dune 1 — Frank Herbert | lookup failed: kept current | -0.124 |  |
+| Dune 1 — Frank Herbert | apple right book | 0.064 |  |
 | Dungeon Crawler Carl — Matt Dinniman | file cover | 0.73 |  |
 | East of Eden — John Steinbeck | apple right book | 0.247 |  |
 | Eichmann in Jerusalem: A Report on the Banality of Evil — Hannah Arendt | apple right book | 0.47 |  |
@@ -143,7 +144,7 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | Frankenstein — Mary Shelley | apple right book | 0.42 |  |
 | Freakonomics — Steven D. Levitt & Stephen J. Dubner | apple right book | -0.045 |  |
 | Frogs into Princes — Richard Bandler & John Grinder | file cover | -0.039 |  |
-| Fyodor Dostoevsky: Reading Order & Chronological Guide — Fyodor Dostoevsky | apple right book | -1 | yes |
+| Fyodor Dostoevsky: Reading Order & Chronological Guide — Fyodor Dostoevsky | apple right book | -1 |  |
 | Geometry for Ocelots — Exurb1a | matched current (sim 0.986) | 0.986 |  |
 | Giovanni's Room — James Baldwin | matched apple (sim 1.0) | 1.0 |  |
 | Goddess of the Market: Ayn Rand and the American Right — Jennifer Burns | matched current (sim 0.992) | 0.992 |  |
@@ -177,6 +178,7 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | Homage to Catalonia — George Orwell | apple right book | 0.316 |  |
 | How Brands Grow — Byron Sharp | apple right book | 0.628 |  |
 | How to ADHD — Jessica McCabe | matched apple (sim 0.919) | 0.919 |  |
+| How to Be a Writer — Ruskin Bond | apple right book | 0.6 | yes |
 | How to Be Miserable — Randy J. Paterson | matched apple (sim 0.998) | 0.998 |  |
 | How to Not Die Alone — Logan Ury | matched apple (sim 0.981) | 0.995 |  |
 | How to Solve Your Own Murder — Kristen Perrin | apple right book | -0.061 |  |
@@ -214,11 +216,11 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | Koyomimonogatari (Part 1) (Monogatari, Vol. 14) — NisiOisin | file cover | 0.407 |  |
 | Koyomimonogatari (Part 2) (Monogatari, Vol. 14.5) — NisiOisin | matched apple (sim 1.0) | 1.0 |  |
 | Kubitsuri High School (Zaregoto, Vol. 3) — NisiOisin | file cover | -1 |  |
-| Kurukshetra — Ramdhari Singh Dinkar | file cover | -1 | yes |
+| Kurukshetra — Ramdhari Singh Dinkar | file cover | -1 |  |
 | Language and Symbolic Systems — Yuen Ren Chao | file cover | -0.235 |  |
 | Lessons in Stoicism — John Sellars | file cover | -1 |  |
 | Letters on Ethics (Letters from a Stoic) — Seneca | matched apple (sim 0.8) | 0.967 |  |
-| Letters to a Young Poet — Rainer Maria Rilke | apple right book | -1 | yes |
+| Letters to a Young Poet — Rainer Maria Rilke | apple right book | -1 |  |
 | Letters to Milena — Franz Kafka | matched openlibrary-isbn (sim 0.872) | 0.872 |  |
 | Life After Life — Kate Atkinson | apple right book | -0.039 |  |
 | Linchpin — Seth Godin | apple right book | 0.65 |  |
@@ -263,11 +265,11 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | Nithalle Ki Diary — Harishankar Parsai | file cover | -1 |  |
 | No Longer Human — Osamu Dazai | matched apple (sim 0.935) | 0.935 |  |
 | No More Mr. Nice Guy — Robert A. Glover | apple right book | 0.202 |  |
-| No Nation for Women — Priyanka Dubey | apple right book | 0.682 | yes |
+| No Nation for Women — Priyanka Dubey | apple right book | 0.682 |  |
 | No One Knows: Stories — Osamu Dazai | matched apple (sim 0.993) | 0.993 |  |
 | Notes from Underground & The Double — Fyodor Dostoevsky | file cover | 0.321 |  |
 | Nothing Lasts Forever — Roderick Thorp | apple right book | -0.216 |  |
-| Nudge: Improving Decisions About Health, Wealth, and Happiness — Richard H. Thaler & Cass R. Sunstein | apple right book | -1 | yes |
+| Nudge: Improving Decisions About Health, Wealth, and Happiness — Richard H. Thaler & Cass R. Sunstein | apple right book | -1 |  |
 | Nuts and Bolts: “Thought” Verbs — Chuck Palahniuk | jacket | -1 |  |
 | Obviously Awesome — April Dunford | matched apple (sim 0.991) | 0.991 |  |
 | Odd Thomas — Dean Koontz | apple right book | 0.217 |  |
@@ -291,7 +293,7 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | Owarimonogatari (Part 3) (Monogatari, Vol. 17) — NisiOisin | matched apple (sim 1.0) | 1.0 |  |
 | Owning Your Own Shadow — Robert A. Johnson | apple right book | 0.179 |  |
 | Parable of the Sower — Octavia E. Butler | matched apple (sim 0.999) | 0.999 |  |
-| Paradise and Other Stories — Khushwant Singh | file cover | -1 | yes |
+| Paradise and Other Stories — Khushwant Singh | file cover | -1 |  |
 | Persuader (Jack Reacher #7) — Lee Child | apple right book | -0.049 |  |
 | Pet Sematary — Stephen King | apple right book | 0.37 |  |
 | Piranesi — Susanna Clarke | matched apple (sim 0.816) | 0.846 |  |
@@ -378,7 +380,7 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | The Book of Laughter and Forgetting — Milan Kundera | apple right book | 0.268 |  |
 | The Book Thief — Markus Zusak | apple right book | 0.164 |  |
 | The Brand Book — Daryl Fielding | apple right book | -0.128 |  |
-| The Brand Flip — Marty Neumeier | matched apple (sim 1.0) | 1.0 | yes |
+| The Brand Flip — Marty Neumeier | matched apple (sim 1.0) | 1.0 |  |
 | The Brand Gap — Marty Neumeier | matched current (sim 0.909) | 0.909 |  |
 | The Brothers Karamazov — Fyodor Dostoevsky | apple right book | 0.06 |  |
 | The Burnout Society — Byung-Chul Han | matched apple (sim 0.99) | 0.99 |  |
@@ -401,10 +403,10 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | The Disappears — Marlon James | apple right book | 0.003 |  |
 | The Discovery of India — Jawaharlal Nehru | apple right book | -0.26 |  |
 | The Dispossessed — Ursula K. Le Guin | file cover | 0.012 |  |
-| The Dream of a Ridiculous Man — Fyodor Dostoevsky | apple right book | 0.259 | yes |
+| The Dream of a Ridiculous Man — Fyodor Dostoevsky | apple right book | 0.259 |  |
 | The Electric Kool-Aid Acid Test — Tom Wolfe | apple right book | -1 |  |
 | The Elements of Style — William Strunk Jr. & E. B. White | apple right book | -1 |  |
-| The Experience Machine — Andy Clark | apple right book | -1 | yes |
+| The Experience Machine — Andy Clark | apple right book | -1 |  |
 | The Facts Behind the Helsinki Roccamatios — Yann Martel | no file cover: kept current (unverified) | -1 |  |
 | The Fifth Science — Exurb1a | no file cover: kept current (unverified) | -1 |  |
 | The Fifth Season (The Broken Earth #1) — N. K. Jemisin | apple right book | -1 |  |
@@ -419,7 +421,7 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | The Gay Science — Friedrich Nietzsche | apple right book | -1 |  |
 | The God of Small Things — Arundhati Roy | apple right book | -1 |  |
 | The Goldfinch — Donna Tartt | matched apple (sim 0.803) | 0.803 |  |
-| The Great Business Reformation: How AI Agents Are Rewriting the Rules of Enterprise — Anonymous | file cover | -1 | yes |
+| The Great Business Reformation: How AI Agents Are Rewriting the Rules of Enterprise — Anonymous | file cover | -1 |  |
 | The Great Indian Novel — Shashi Tharoor | file cover | 0.186 |  |
 | The Grownup — Gillian Flynn | apple right book | 0.796 |  |
 | The Hard Thing About Hard Things — Ben Horowitz | matched apple (sim 0.995) | 0.995 |  |
@@ -456,14 +458,14 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | The Mythical Man-Month — Frederick P. Brooks Jr. | file cover | 0.057 |  |
 | The Name of the Wind — Patrick Rothfuss | matched apple (sim 0.849) | 0.849 |  |
 | The Network State — Balaji Srinivasan | no file cover: kept current (unverified) | -1 |  |
-| The New Control Society — Jon Askonas | file cover | -1 | yes |
+| The New Control Society — Jon Askonas | file cover | -1 |  |
 | The Night We Burned — S. F. Kosa | matched apple (sim 1.0) | 1.0 |  |
 | The Obstacle Is the Way — Ryan Holiday | matched current (sim 0.898) | 0.898 |  |
 | The Old Man and the Sea — Ernest Hemingway | apple right book | 0.139 |  |
 | The Ones Who Walk Away from Omelas — Ursula K. Le Guin | apple right book | -1 |  |
 | The Origin of Others — Toni Morrison | apple right book | -1 |  |
 | The Paper Menagerie and Other Stories — Ken Liu | matched current (sim 0.959) | 0.959 |  |
-| The Paradox of Self-Knowledge: Why Consciousness Must Forget to Find Itself — Anonymous | file cover | -1 | yes |
+| The Paradox of Self-Knowledge: Why Consciousness Must Forget to Find Itself — Anonymous | file cover | -1 |  |
 | The Picture of Dorian Gray — Oscar Wilde | apple right book | 0.378 |  |
 | The Plague — Albert Camus | apple right book | 0.425 |  |
 | The Political Symphony: Why Nations Choose Different Paths — Anonymous | file cover | -1 |  |
@@ -494,7 +496,7 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | The Stand — Stephen King | apple right book | 0.208 |  |
 | The State of Affairs — Esther Perel | apple right book | 0.505 |  |
 | The Status Game: On Social Position and How We Use It — Will Storr | apple right book | 0.045 |  |
-| The Stream of Homer: On Story, Heroism, and the River That Runs Underneath Everything — Anonymous | file cover | -1 | yes |
+| The Stream of Homer: On Story, Heroism, and the River That Runs Underneath Everything — Anonymous | file cover | -1 |  |
 | The Structure of Scientific Revolutions — Thomas S. Kuhn | matched apple (sim 0.999) | 0.999 |  |
 | The Temple of the Golden Pavilion — Yukio Mishima | file cover | -1 |  |
 | The Ten Loves of Nishino — Hiromi Kawakami | apple right book | 0.471 |  |
@@ -546,16 +548,16 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | What We Owe to Each Other — T. M. Scanlon | apple right book | -0.017 |  |
 | When Languages Die — K. David Harrison | apple right book | 0.784 |  |
 | Where Are You Going, Where Have You Been? — Joyce Carol Oates | file cover | -0.246 |  |
-| White Nights — Fyodor Dostoevsky | matched apple (sim 0.998) | 0.998 | yes |
+| White Nights — Fyodor Dostoevsky | matched apple (sim 0.998) | 0.998 |  |
 | Why I Am a Hindu — Shashi Tharoor | apple right book | 0.757 |  |
 | Why I Am an Atheist — Bhagat Singh | matched apple (sim 0.887) | 0.887 |  |
 | Why Nations Fail — Daron Acemoglu & James A. Robinson | apple right book | 0.748 |  |
 | Why We Sleep: Unlocking the Power of Sleep and Dreams — Matthew Walker | apple right book | 0.258 |  |
 | Woman at Point Zero — Nawal El Saadawi | apple right book | 0.337 |  |
 | World War Z — Max Brooks | matched openlibrary-isbn (sim 1.0) | 1.0 |  |
-| Writing Craft Essays — Chuck Palahniuk | jacket | -1 |  |
+| Writing Craft Essays — Chuck Palahniuk | lookup failed: kept current | -1 |  |
 | You Are Not So Smart — David McRaney | apple right book | -0.063 |  |
-| You Can Have an Amazing Memory — Dominic O'Brien | apple right book | -0.027 | yes |
+| You Can Have an Amazing Memory — Dominic O'Brien | apple right book | -0.027 |  |
 | Your Ad Ignored Here — Tom Fishburne | file cover | -1 |  |
 | Zen In The Art Of Writing — Ray Bradbury | apple right book | 0.135 |  |
 | Zoku Owarimonogatari (Monogatari, Vol. 18) — NisiOisin | matched apple (sim 1.0) | 1.0 |  |
@@ -568,7 +570,7 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | Introducing Economics — David Orrell | matched apple (sim 0.943) | 0.943 |  |
 | Introducing Fascism — Stuart Hood | matched apple (sim 0.99) | 0.99 |  |
 | Introducing Feminism — Cathia Jenainati | matched apple (sim 0.999) | 0.999 |  |
-| Introducing Jesus — Anthony O'Hear | matched apple (sim 0.992) | 0.992 | yes |
+| Introducing Jesus — Anthony O'Hear | matched apple (sim 0.992) | 0.992 |  |
 | Introducing Joyce — David Norris | matched apple (sim 1.0) | 1.0 |  |
 | Introducing Jung — Maggie Hyde | matched apple (sim 0.997) | 0.997 |  |
 | Introducing Logic — Dan Cryan | matched apple (sim 0.998) | 0.998 |  |
@@ -586,7 +588,7 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | Product-Market Fit — Harvard Innovation Labs | lookup failed: kept current | -1 |  |
 | A Self-Help Guide for Copywriters — Dan Nelken | matched apple (sim 0.984) | 0.984 |  |
 | Atomic Design — Brad Frost | file cover | 0.121 |  |
-| Build: An Unorthodox Guide to Making Things Worth Making — Tony Fadell | apple right book | -1 | yes |
+| Build: An Unorthodox Guide to Making Things Worth Making — Tony Fadell | apple right book | -1 |  |
 | Building a StoryBrand — Donald Miller | apple right book | 0.295 |  |
 | Buyer Personas — Adele Revella | file cover | -0.026 |  |
 | Content Strategy for the Web — Kristina Halvorson | apple right book | 0.447 |  |
@@ -617,7 +619,7 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | The Mirror Makers — Stephen Fox | file cover | 0.059 |  |
 | Traction — Gabriel Weinberg & Justin Mares | apple right book | 0.161 |  |
 | Unleashing the Ideavirus — Seth Godin | apple right book | 0.028 |  |
-| User Story Mapping: Discover the Whole Story, Build the Right Product — Jeff Patton & Peter Economy | apple right book | -1 | yes |
+| User Story Mapping: Discover the Whole Story, Build the Right Product — Jeff Patton & Peter Economy | apple right book | -1 |  |
 | Zero to One: Notes on Startups, or How to Build the Future — Peter Thiel | apple right book | 0.356 |  |
 | 5 Dead Copywriters to Bring Your Copy Back to Life — Anonymous | file cover | -1 |  |
 | 5 Points in Magic — Juan Tamariz | file cover | -1 |  |
@@ -654,7 +656,7 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | The Copywriter's Handbook — Robert W. Bly | apple right book | 0.084 |  |
 | The Copywriting Sourcebook — Andy Maslen | file cover | 0.105 |  |
 | The Death of the Author — Roland Barthes | file cover | 0.006 |  |
-| The Neil French Collection — Neil French | file cover | -1 | yes |
+| The Neil French Collection — Neil French | file cover | -1 |  |
 | The Original Course in Magic of Harlan Tarbell — Harlan Tarbell | file cover | -1 |  |
 | The Royal Road to Card Magic — Jean Hugard | apple right book | 0.071 |  |
 | The Secrets of Brother John Hamman: Scan — Richard Kaufman | file cover | -1 |  |
@@ -668,12 +670,12 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | Aligarh (Screenplay) — Apurva Asrani (dir. Hansal Mehta) | lookup failed: kept current | -1 |  |
 | American Fiction (Screenplay) — Cord Jefferson | no file cover: kept current (unverified) | -1 |  |
 | Arrival (Screenplay) — Eric Heisserer (based on Ted Chiang) | jacket | -1 |  |
-| Dangal (Screenplay) — Nitesh Tiwari, Piyush Gupta, Shreyas Jain & Nikhil Mehrotra | jacket | -1 |  |
+| Dangal (Screenplay) — Nitesh Tiwari, Piyush Gupta, Shreyas Jain & Nikhil Mehrotra | lookup failed: kept current | -1 |  |
 | Dev.D (Screenplay) — Anurag Kashyap & Vikramaditya Motwane | lookup failed: kept current | -1 |  |
 | Everything Everywhere All at Once (Screenplay) — Daniel Kwan & Daniel Scheinert (Daniels) | jacket | -1 |  |
 | Fight Club (Screenplay) — Jim Uhls (dir. David Fincher) | jacket | -1 |  |
 | Gangs of Wasseypur: Part 1 (Screenplay) — Anurag Kashyap, Zeishan Quadri, Akhilesh Jaiswal & Sachin Ladia | jacket | -1 |  |
-| Get Out (Screenplay) — Jordan Peele | apple right book | 0.025 | yes |
+| Get Out (Screenplay) — Jordan Peele | apple right book | 0.025 |  |
 | Groundhog Day (Screenplay) — Danny Rubin & Harold Ramis | jacket | -1 |  |
 | Jojo Rabbit (Screenplay) — Taika Waititi | jacket | -1 |  |
 | Logan (Screenplay) — James Mangold, Scott Frank & Michael Green | jacket | -1 |  |
@@ -681,7 +683,7 @@ Counts: apple right book: 299, file cover: 118, jacket: 25, lookup failed: 9, ma
 | Masaan (Screenplay) — Varun Grover (dir. Neeraj Ghaywan) | jacket | -1 |  |
 | Memories of Murder (살인의 추억 Screenplay) — Bong Joon-ho & Shim Sung-bo | lookup failed: kept current | -1 |  |
 | Oldboy (올드보이 Screenplay) — Park Chan-wook, Hwang Jo-yun & Lim Joon-hyung | jacket | -1 |  |
-| Parasite (기생충 Screenplay) — Bong Joon-ho & Han Jin-won | apple right book | -1 | yes |
+| Parasite (기생충 Screenplay) — Bong Joon-ho & Han Jin-won | apple right book | -1 |  |
 | Snowpiercer (설국열차 Screenplay) — Bong Joon-ho & Kelly Masterson | lookup failed: kept current | -1 |  |
 | The Lunchbox (Screenplay) — Ritesh Batra | jacket | -1 |  |
 | The Martian (Screenplay) — Drew Goddard (dir. Ridley Scott) | jacket | -1 |  |

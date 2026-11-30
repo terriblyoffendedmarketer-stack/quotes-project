@@ -1587,7 +1587,7 @@
    "pitch_source": "verified (Apple Books)"
   },
   "the-annotated-critical-laozi-unknown": {
-   "cover_url": "covers/1Zh7IJq_ykg7XTWz3-B_gRsu8NGrWTBMA.jpg",
+   "cover_url": "https://covers.openlibrary.org/b/id/662232-L.jpg",
    "cover_source": "verified",
    "pitch": "",
    "pitch_source": "blanked (no verified synopsis found)"
@@ -1686,7 +1686,7 @@
    "pitch_source": "verified (Apple Books)"
   },
   "hbr-on-strategic-marketing-unknown": {
-   "cover_url": "covers/1MnmvA3wa0lbmJGDGL487Y-KtElvEMVUK.jpg",
+   "cover_url": "https://covers.openlibrary.org/b/id/7742431-L.jpg",
    "cover_source": "verified"
   },
   "the-copywriter-s-handbook-robert-w-bly": {
@@ -3653,6 +3653,14 @@
   },
   "dune-1-frank-herbert": {
    "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/1000x1000bb.jpg",
+   "cover_source": "verified"
+  },
+  "the-incal-unknown": {
+   "cover_url": "covers/18ZekH2qfVsbdvxTutjpRHOrGnBOKXMmr.jpg",
+   "cover_source": "verified"
+  },
+  "how-to-be-a-writer-ruskin-bond": {
+   "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/bf/a5/ac/bfa5ac7c-375a-3f96-5705-bc8285a0f53a/9789353579388.jpg/1000x1000bb.jpg",
    "cover_source": "verified"
   }
  }

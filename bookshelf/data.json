@@ -704,6 +704,33 @@
   ]
  },
  {
+  "title": "The Incal",
+  "author": "Unknown",
+  "id": "the-incal-unknown",
+  "category": "Comics & Graphic Novels",
+  "cover_url": "covers/18ZekH2qfVsbdvxTutjpRHOrGnBOKXMmr.jpg",
+  "pitch": "",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "comics-graphic-novels"
+  ],
+  "drive_id": "18ZekH2qfVsbdvxTutjpRHOrGnBOKXMmr",
+  "drive_url": "https://drive.google.com/file/d/18ZekH2qfVsbdvxTutjpRHOrGnBOKXMmr/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=18ZekH2qfVsbdvxTutjpRHOrGnBOKXMmr&export=download",
+  "format": "CBZ",
+  "added": "2026-11-29",
+  "first_seen": "2026-11-30",
+  "categories": [
+   "Comics & Graphic Novels"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-11-30",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
   "id": "the-riddler-year-one",
   "title": "The Riddler: Year One",
   "author": "Paul Dano & Stevan Subić",
@@ -8728,6 +8755,33 @@
   ],
   "added": "2025-07-13",
   "first_seen": "",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
+  "title": "How to Be a Writer",
+  "author": "Ruskin Bond",
+  "id": "how-to-be-a-writer-ruskin-bond",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/bf/a5/ac/bfa5ac7c-375a-3f96-5705-bc8285a0f53a/9789353579388.jpg/1000x1000bb.jpg",
+  "pitch": "",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1NqBTM-4-IZdRTLtEkap4uftMxsxhQm-e",
+  "drive_url": "https://drive.google.com/file/d/1NqBTM-4-IZdRTLtEkap4uftMxsxhQm-e/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1NqBTM-4-IZdRTLtEkap4uftMxsxhQm-e&export=download",
+  "format": "EPUB",
+  "added": "2026-11-30",
+  "first_seen": "2026-11-30",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-11-30",
   "cover_source": "verified",
   "no_cover": false
  },
@@ -17776,7 +17830,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1Zh7IJq_ykg7XTWz3-B_gRsu8NGrWTBMA/view",
-  "cover_url": "covers/1Zh7IJq_ykg7XTWz3-B_gRsu8NGrWTBMA.jpg",
+  "cover_url": "https://covers.openlibrary.org/b/id/662232-L.jpg",
   "pitch": "",
   "why_love": "Most people who pick up a Tao Te Ching expect a fortune cookie with a beard, five thousand characters of tidy wisdom to be sipped like weak tea. Jonathan Star's edition refuses that comfort, and that refusal is exactly why it earns a place on a shelf of serious books. Star gives you the verbatim, character-by-character rendering, so the single glyph that a dozen translators have flattened into 'the Way,' 'the path,' 'the course,' or 'the method' suddenly sprawls out into all of its unruly possibilities. You watch the ambiguity breathe. It turns the reader from a passive recipient of ancient pronouncements into a co-conspirator, forced to weigh meanings and reach a conclusion of their own.\n\nWhat makes this book hit like a freight train is the sense that the text itself was always an argument with its own readers. The Laozi reads like something compressed by centuries of mouths, rhymes, and quarrels, and Star's apparatus lets you hear the grain of the original Chinese beneath the English veneer. If you own only one edition of the Tao Te Ching and you love language more than you love comfort, this is the one that will keep you arguing with it at two in the morning.",
   "tags": [
@@ -28819,7 +28873,7 @@
   "category": "Harvard Business Review",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1MnmvA3wa0lbmJGDGL487Y-KtElvEMVUK/view",
-  "cover_url": "covers/1MnmvA3wa0lbmJGDGL487Y-KtElvEMVUK.jpg",
+  "cover_url": "https://covers.openlibrary.org/b/id/7742431-L.jpg",
   "pitch": "Increase your marketing impact and deliver competitive advantage. These definitive Harvard Business Review articles will help you build relationships with profitable customers, distinguish your offerings from others, and coordinate fruitfully with your partners in sales.",
   "why_love": "Every few years a business anthology arrives that reads less like a manual and more like a set of arguments worth having over dinner, and this collection of Harvard Business Review pieces on strategic marketing is one of them. What I love is the rhythm of the thing: sharp, unhurried essays that refuse to flatter the reader, each one circling the same stubborn question of why some companies seem to win customers while others merely shout at them. The voices shift across decades of thinking, yet they share a restless suspicion of easy slogans, and that intellectual honesty is rare. Keep it on the shelf beside your favorite cynics and romantics, because marketing, at its best, is simply the old human art of being understood.",
   "tags": [
@@ -31131,32 +31185,6 @@
   "cover_source": "verified",
   "pitch_source": "blanked (no verified synopsis found)",
   "no_cover": false
- },
- {
-  "title": "Scarne On Cards",
-  "author": "John Scarne",
-  "id": "scarne-on-cards-john-scarne",
-  "category": "Philosophy, Essays & Misc",
-  "cover_url": "https://covers.openlibrary.org/b/id/291642-L.jpg",
-  "pitch": "",
-  "why_love": "",
-  "quotes": [],
-  "has_quote_bank": false,
-  "tags": [
-   "philosophy-essays-misc"
-  ],
-  "drive_id": "1WMrafZS8SKDinecrd-ClIqmpwq369jIf",
-  "drive_url": "https://drive.google.com/file/d/1WMrafZS8SKDinecrd-ClIqmpwq369jIf/view",
-  "direct_download_url": "https://drive.usercontent.google.com/download?id=1WMrafZS8SKDinecrd-ClIqmpwq369jIf&export=download",
-  "format": "PDF",
-  "added": "2026-11-27",
-  "first_seen": "2026-11-27",
-  "categories": [
-   "Philosophy, Essays & Misc"
-  ],
-  "is_fun_pick": false,
-  "enriched": "2026-11-27",
-  "pitch_source": "blanked (no verified synopsis found)"
  },
  {
   "id": "sophies-world-a-novel-about-the-unknown",
