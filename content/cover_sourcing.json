@@ -208,9 +208,9 @@
   "title": "The Incal",
   "author": "Unknown",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/18ZekH2qfVsbdvxTutjpRHOrGnBOKXMmr.jpg",
   "new": "covers/18ZekH2qfVsbdvxTutjpRHOrGnBOKXMmr.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": 0.595
@@ -2092,9 +2092,9 @@
   "title": "How to Be a Writer",
   "author": "Ruskin Bond",
   "decision": "apple right book",
-  "old": "",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/bf/a5/ac/bfa5ac7c-375a-3f96-5705-bc8285a0f53a/9789353579388.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/bf/a5/ac/bfa5ac7c-375a-3f96-5705-bc8285a0f53a/9789353579388.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "Writing for me is the simplest and greatest pleasure in the world. How to be a Writer is peppered with nuggets of practical advice for every person who is aspiring to write and be published, all told in Ruskin Bond's characteristic understated, tongue-in-cheek, humorous style. So, what is it that a person requires the most to become a writer? A love of books, of language, of life, an observant eye and a good memory along with enthusiasm, optimism and persistence. This book is an exclusive glimpse into the writing credo of Ruskin Bond, an author who has had an incredibly successful writing career spanning over seventy years.",
   "epub_desc": "How to be a Writer",
   "best_sim": 0.6
@@ -4324,9 +4324,9 @@
   "title": "The Annotated Critical Laozi (Tao Te Ching)",
   "author": "Laozi",
   "decision": "no file cover: kept current (unverified)",
-  "old": "covers/1Zh7IJq_ykg7XTWz3-B_gRsu8NGrWTBMA.jpg",
+  "old": "https://covers.openlibrary.org/b/id/662232-L.jpg",
   "new": "https://covers.openlibrary.org/b/id/662232-L.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -0.016
@@ -6964,9 +6964,9 @@
   "title": "HBR on Strategic Marketing",
   "author": "Harvard Business Review",
   "decision": "no file cover: kept current (unverified)",
-  "old": "covers/1MnmvA3wa0lbmJGDGL487Y-KtElvEMVUK.jpg",
+  "old": "https://covers.openlibrary.org/b/id/7742431-L.jpg",
   "new": "https://covers.openlibrary.org/b/id/7742431-L.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": 0.0
@@ -7500,6 +7500,78 @@
   "best_sim": 0.982
  },
  {
+  "id": "card-college-index",
+  "title": "Card College",
+  "author": "Index",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/1tHpEQ3i7G0wl9yDv0KuMy4wA52LIyLfd.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "card-college-1-roberto-giobbi",
+  "title": "Card College 1",
+  "author": "Roberto Giobbi",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "card-college-2-roberto-giobbi",
+  "title": "Card College 2",
+  "author": "Roberto Giobbi",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "card-college-3-roberto-giobbi",
+  "title": "Card College 3",
+  "author": "Roberto Giobbi",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "card-college-4-roberto-giobbi",
+  "title": "Card College 4",
+  "author": "Roberto Giobbi",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "card-college-5-roberto-giobbi",
+  "title": "Card College 5",
+  "author": "Roberto Giobbi",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
   "id": "cardmagic-richard-kaufman",
   "title": "Cardmagic",
   "author": "Richard Kaufman",
@@ -7512,16 +7584,40 @@
   "best_sim": -1
  },
  {
-  "id": "david-williamson-story-unknown",
-  "title": "David Williamson Story",
-  "author": "Unknown",
-  "decision": "file cover",
-  "old": "covers/1puPzjvSlwnECPSKxiJ7FQHpgVUEYM4Lr.jpg",
-  "new": "covers/1puPzjvSlwnECPSKxiJ7FQHpgVUEYM4Lr.jpg",
+  "id": "carneycopia-stephen-minch",
+  "title": "Carneycopia",
+  "author": "Stephen Minch",
+  "decision": "no file cover: kept current (unverified)",
+  "old": "https://covers.openlibrary.org/b/id/6971434-L.jpg",
+  "new": "https://covers.openlibrary.org/b/id/6971434-L.jpg",
   "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
-  "best_sim": 0.016
+  "best_sim": 0.134
+ },
+ {
+  "id": "coin-magic-richard-kaufman",
+  "title": "Coin Magic",
+  "author": "Richard Kaufman",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "designing-miracles-darwin-ortiz",
+  "title": "Designing Miracles",
+  "author": "Darwin Ortiz",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/19tvDJZoCGFAhoKvGcSv1fqcuMtSCa9bR.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
  },
  {
   "id": "dave-gerhardt-ds-unknown",
@@ -7530,6 +7626,18 @@
   "decision": "file cover",
   "old": "covers/1QDeg1fRbaX_MWqWD8khLfQTdbLuo9rZE.jpg",
   "new": "covers/1QDeg1fRbaX_MWqWD8khLfQTdbLuo9rZE.jpg",
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "essays-richard-osterlind",
+  "title": "Essays",
+  "author": "Richard Osterlind",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
   "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
@@ -7558,18 +7666,6 @@
   "trusted_desc": "Learn how to set yourself free with the philosophies of one of the twentieth century’s greatest spiritual teachers in  Freedom: The Courage to Be Yourself .    In  Freedom , Osho outlines three stages of freedom. The first is “freedom from,” which is a freedom that comes from breaking out of what he calls the “psychological slavery” imposed by outside forces such as parents, society, or religion. The next stage is “freedom for,” a positive freedom that comes from embracing and creating something—a fulfilling relationship, for example, or an artistic or humanitarian vision. And lastly there is “just freedom,” the highest and ultimate freedom. This last freedom is more than being for or against something; it is the freedom of simply being oneself and responding truthfully to each moment.  This book helps readers to identify the obstacles to their freedom, both circumstantial and self-imposed, to choose their battles wisely, and to find the courage to be true to themselves.   Osho challenges readers to examine and break free of the conditioned belief systems and prejudices that limit their capacity to enjoy life in all its richness. He has been described by the  Sunday Times  of London as one of the “1000 Makers of the 20th Century” and by  Sunday Mid-Day  (India) as one of the ten people—along with Gandhi, Nehru, and Buddha—who have changed the destiny of India. Since his death in 1990, the influence of his teachings continues to expand, reaching seekers of all ages in virtually every country of the world.",
   "epub_desc": "",
   "best_sim": -0.004
- },
- {
-  "id": "how-magic-works-david-williamson",
-  "title": "How Magic Works",
-  "author": "David Williamson",
-  "decision": "file cover",
-  "old": "covers/1UbBvJeMqwzzI43HTbNdC_SQm0aXYrITb.jpg",
-  "new": "covers/1UbBvJeMqwzzI43HTbNdC_SQm0aXYrITb.jpg",
-  "changed": false,
-  "trusted_desc": "",
-  "epub_desc": "",
-  "best_sim": -1
  },
  {
   "id": "how-to-research-anything-unknown",
@@ -7606,6 +7702,30 @@
   "trusted_desc": "One of the greatest spiritual teachers of the twentieth century shares his wisdom about building loving relationships in  Intimacy: Trusting Oneself and the Other .    “Hit-and-run” relationships have become common in our society as it has grown more rootless, less tied to traditional family structures, and more accepting of casual sex. But at the same time, there arises an undercurrent of feeling that something is missing—a quality of intimacy.  This quality has very little to do with the physical, though sex is certainly one possible door. Far more important is a willingness to expose our deepest feelings and vulnerabilities, with the trust that the other person will treat them with care. Ultimately, the willingness to take the risk of intimacy has to be grounded in an inner strength that knows that even if the other remains closed, even if that trust is betrayed, we will not suffer any permanent damage.  In this gentle and compassionate guide, Osho takes his readers step-by-step through what makes people afraid of intimacy, how to encounter those fears and go beyond them, and what they can do to nourish themselves and their relationships to support more openness and trust.   Osho challenges readers to examine and break free of the conditioned belief systems and prejudices that limit their capacity to enjoy life in all its richness. He has been described by the  Sunday Times  of London as one of the “1000 Makers of the 20th Century” and by  Sunday Mid-Day  (India) as one of the ten people—along with Gandhi, Nehru, and Buddha—who have changed the destiny of India. Since his death in 1990, the influence of his teachings continues to expand, reaching seekers of all ages in virtually every country of the world.",
   "epub_desc": "",
   "best_sim": 0.606
+ },
+ {
+  "id": "joshua-jay-the-complete-course-in-magic-unknown",
+  "title": "Joshua Jay -The Complete Course In Magic",
+  "author": "Unknown",
+  "decision": "matched apple (sim 0.834)",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/44/cb/76/44cb7606-b7dc-b157-a930-07161bdd1b39/9780761159681.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Magic is everywhere, from the big spectacle celebrity of David Copperfield and Siegfried and Roy to the quirky Penn and Teller to the spooky David Blaine and Criss Angel to the endless material on YouTube. But until now, learning it has never been easy—that's all about to change with  Magic , a book that does for close-up magic what  How to Grill  does for barbecue. Written by charismatic young magician Joshua Jay,  Magic  combines expertise, photographs, and step-by-step directions showing how to perform 100 tricks.   Joshua Jay took home the top prize at the World Magic Seminar (the Olympics of magic) when he was just 16 years old. Now he continues to perform magic, write about magic, eat, sleep, and breathe magic. Here, he brings all his passion and knowledge to teaching magic. Each trick is broken down into the Effect, the Secret, the Set-up, and, most important, the Performance, with lessons on what to say, how to direct the audience's attention, where to keep your hands, and so on. (In other words, how to be smart about the things your audience is surprisingly clueless about.)   Here are the Ten Greatest Card Tricks; tricks to dazzle a dinner date; tricks to perform for the boss (poke a hole through his shirt, then magically mend it); tricks especially for kids; and even tricks for an audience in another state—with \"Australian Self-Help,\" you can find a participant's chosen card over the phone. It's the Aha! book for a subject whose time has come.",
+  "epub_desc": "",
+  "best_sim": 0.834
+ },
+ {
+  "id": "magic-by-misdirection-dariel-fitzkee",
+  "title": "Magic by Misdirection",
+  "author": "Dariel Fitzkee",
+  "decision": "apple right book",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/3b/62/07/3b620704-8c90-4414-9879-14233edeea36/cover.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "When a magician steps out in front of an audience, lie does so as an entertainer. The fact that he is a magician is entirely secondary, from the viewpoint of his spectators. While it is true that the audience may be there because he is a magician, it is even more true that his spectators are there because they expect to be entertained-entertained by magic. Very frequently even this is not true. Many times the audience is there to be entertained, without consideration being given as to the particular kind of entertainment. Most frequently, perhaps, the magician is merely one of several types of entertainers. Thus SHOWMANSHIP FOR MAGICIANS attempts to cover what I believe to be the most important field for the performing magician. It is intended to help the magician to prepare his performance so that it will be most palatable for his spectators. To some, this may seem as if the cart were before the horse. At first thought it might seem more logical to start with the mechanics of magic. It might be argued that before you can have an entertaining magician, you must have a magician. I choose the opposite viewpoint. I select this stand because I feel the performer must be an entertainer first.",
+  "epub_desc": "",
+  "best_sim": -0.025
  },
  {
   "id": "magic-experiments-with-the-art-thoughts-on-the-artistry-kostya-kimlat",
@@ -7728,16 +7848,28 @@
   "best_sim": 0.056
  },
  {
-  "id": "scarne-on-cards-john-scarne",
-  "title": "Scarne On Cards",
-  "author": "John Scarne",
-  "decision": "matched current (sim 0.83)",
-  "old": "https://covers.openlibrary.org/b/id/291642-L.jpg",
-  "new": "https://covers.openlibrary.org/b/id/291642-L.jpg",
-  "changed": false,
+  "id": "richard-s-almanac-richard-kaufman",
+  "title": "Richard's Almanac",
+  "author": "Richard Kaufman",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/1KXyFBSoBFXoKdCF9B3yAKme48EyPMSyc.jpg",
+  "changed": true,
   "trusted_desc": "",
   "epub_desc": "",
-  "best_sim": 0.83
+  "best_sim": -1
+ },
+ {
+  "id": "secrets-draun-from-underground-richard-kaufman",
+  "title": "Secrets Draun from Underground",
+  "author": "Richard Kaufman",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/1Pi5MG6wfT3T2MYFTHGMF8Wlz0B363MLA.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
  },
  {
   "id": "sophies-world-a-novel-about-the-unknown",
@@ -7750,6 +7882,18 @@
   "trusted_desc": "A page-turning novel that is also an exploration of the great philosophical concepts of Western thought, Jostein Gaarder's  Sophie's World  has fired the imagination of readers all over the world, with more than twenty million copies in print.    One day fourteen-year-old Sophie Amundsen comes home from school to find in her mailbox two notes, with one question on each: \"Who are you?\" and \"Where does the world come from?\" From that irresistible beginning, Sophie becomes obsessed with questions that take her far beyond what she knows of her Norwegian village. Through those letters, she enrolls in a kind of correspondence course, covering Socrates to Sartre, with a mysterious philosopher, while receiving letters addressed to another girl. Who is Hilde? And why does her mail keep turning up? To unravel this riddle, Sophie must use the philosophy she is learning—but the truth turns out to be far more complicated than she could have imagined.",
   "epub_desc": "",
   "best_sim": -0.007
+ },
+ {
+  "id": "strong-magic-darwin-ortiz",
+  "title": "Strong Magic",
+  "author": "Darwin Ortiz",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/1zmXC_2n0_a0tYKsCdYNdFjIpkmjsfyLX.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
  },
  {
   "id": "the-argumentative-indian-amartya-unknown",
@@ -7860,13 +8004,13 @@
   "best_sim": 0.071
  },
  {
-  "id": "the-secrets-of-brother-john-hamman-scan-richard-kaufman",
-  "title": "The Secrets of Brother John Hamman: Scan",
-  "author": "Richard Kaufman",
+  "id": "the-secrets-of-brother-john-hamman-richard-kauffman",
+  "title": "The Secrets of Brother John Hamman",
+  "author": "Richard Kauffman",
   "decision": "file cover",
-  "old": "covers/1uYMk6lTluKIn6pGnt2ETmh9XynlO4Emy.jpg",
-  "new": "covers/1uYMk6lTluKIn6pGnt2ETmh9XynlO4Emy.jpg",
-  "changed": false,
+  "old": "",
+  "new": "covers/1MkbJDBx0CfZ9MfruSbc1u7jH5ImajgiA.jpg",
+  "changed": true,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1

@@ -1,6 +1,6 @@
-# Cover sourcing — 2026-11-30
+# Cover sourcing — 2026-12-01
 
-Counts: apple right book: 301, file cover: 119, jacket: 23, lookup failed: 10, matched apple: 161, matched current: 37, matched openlibrary-isbn: 18, no file cover: 15
+Counts: apple right book: 302, file cover: 122, jacket: 30, lookup failed: 10, matched apple: 162, matched current: 36, matched openlibrary-isbn: 18, no file cover: 16
 
 | Book | Decision | best sim | changed |
 |---|---|---|---|
@@ -21,7 +21,7 @@ Counts: apple right book: 301, file cover: 119, jacket: 23, lookup failed: 10, m
 | The Art of Dramatic Writing — Lajos Egri | apple right book | 0.088 |  |
 | Akira (Complete Series) — Katsuhiro Otomo | matched current (sim 0.983) | 0.983 |  |
 | Goodnight Punpun (Complete Series) — Inio Asano | file cover | 0.387 |  |
-| The Incal — Unknown | file cover | 0.595 | yes |
+| The Incal — Unknown | file cover | 0.595 |  |
 | The Riddler: Year One — Paul Dano & Stevan Subić | apple right book | -1 |  |
 | The Sandman (Complete) — Neil Gaiman | apple right book | -1 |  |
 | Understanding Comics: The Invisible Art — Scott McCloud | no file cover: kept current (unverified) | -1 |  |
@@ -178,7 +178,7 @@ Counts: apple right book: 301, file cover: 119, jacket: 23, lookup failed: 10, m
 | Homage to Catalonia — George Orwell | apple right book | 0.316 |  |
 | How Brands Grow — Byron Sharp | apple right book | 0.628 |  |
 | How to ADHD — Jessica McCabe | matched apple (sim 0.919) | 0.919 |  |
-| How to Be a Writer — Ruskin Bond | apple right book | 0.6 | yes |
+| How to Be a Writer — Ruskin Bond | apple right book | 0.6 |  |
 | How to Be Miserable — Randy J. Paterson | matched apple (sim 0.998) | 0.998 |  |
 | How to Not Die Alone — Logan Ury | matched apple (sim 0.981) | 0.995 |  |
 | How to Solve Your Own Murder — Kristen Perrin | apple right book | -0.061 |  |
@@ -364,7 +364,7 @@ Counts: apple right book: 301, file cover: 119, jacket: 23, lookup failed: 10, m
 | The Agony of Eros — Byung-Chul Han | apple right book | -1 |  |
 | The Alloy of Law (Mistborn #4) — Brandon Sanderson | apple right book | -0.034 |  |
 | The Amazing Adventures of Kavalier & Clay — Michael Chabon | apple right book | 0.196 |  |
-| The Annotated Critical Laozi (Tao Te Ching) — Laozi | no file cover: kept current (unverified) | -0.016 | yes |
+| The Annotated Critical Laozi (Tao Te Ching) — Laozi | no file cover: kept current (unverified) | -0.016 |  |
 | The Anthropocene Reviewed — John Green | matched apple (sim 0.873) | 0.994 |  |
 | The Antidote: Happiness for People Who Can't Stand Positive Thinking — Oliver Burkeman | apple right book | 0.427 |  |
 | The Art of Choosing — Sheena Iyengar | apple right book | -0.012 |  |
@@ -584,7 +584,7 @@ Counts: apple right book: 301, file cover: 119, jacket: 23, lookup failed: 10, m
 | unMind — Siddharth Tripathi | file cover | 0.377 |  |
 | HBR on Communication — Harvard Business Review | jacket | -1 |  |
 | HBR on Persuasive Presentations — Harvard Business Review | file cover | 0.638 |  |
-| HBR on Strategic Marketing — Harvard Business Review | no file cover: kept current (unverified) | 0.0 | yes |
+| HBR on Strategic Marketing — Harvard Business Review | no file cover: kept current (unverified) | 0.0 |  |
 | Product-Market Fit — Harvard Innovation Labs | lookup failed: kept current | -1 |  |
 | A Self-Help Guide for Copywriters — Dan Nelken | matched apple (sim 0.984) | 0.984 |  |
 | Atomic Design — Brad Frost | file cover | 0.121 |  |
@@ -629,15 +629,25 @@ Counts: apple right book: 301, file cover: 119, jacket: 23, lookup failed: 10, m
 | Aunt Mary's Terrible Secret : A Professional Card Routine — David Williamson | file cover | -1 |  |
 | Bad Pharma: How Drug Companies Mislead Doctors and Harm Patients — Ben Goldacre | apple right book | 0.047 |  |
 | Bad Science: Quacks, Hacks, and Big Pharma Flacks — Ben Goldacre | matched openlibrary-isbn (sim 0.982) | 0.982 |  |
+| Card College — Index | file cover | -1 | yes |
+| Card College 1 — Roberto Giobbi | jacket | -1 |  |
+| Card College 2 — Roberto Giobbi | jacket | -1 |  |
+| Card College 3 — Roberto Giobbi | jacket | -1 |  |
+| Card College 4 — Roberto Giobbi | jacket | -1 |  |
+| Card College 5 — Roberto Giobbi | jacket | -1 |  |
 | Cardmagic — Richard Kaufman | file cover | -1 |  |
-| David Williamson Story — Unknown | file cover | 0.016 |  |
+| Carneycopia — Stephen Minch | no file cover: kept current (unverified) | 0.134 |  |
+| Coin Magic — Richard Kaufman | jacket | -1 |  |
+| Designing Miracles — Darwin Ortiz | file cover | -1 | yes |
 | DS — Dave Gerhardt | file cover | -1 |  |
+| Essays — Richard Osterlind | jacket | -1 |  |
 | Expert Card Technique — Jean Hugard | apple right book | 0.683 |  |
 | Freedom: The Courage to Be Yourself — Osho | apple right book | -0.004 |  |
-| How Magic Works — David Williamson | file cover | -1 |  |
 | How to Research Anything: Smart Research Habits for Curious Adults — Polymath Investor | jacket | -1 |  |
 | Intercom on Jobs-to-be-Done — Intercom | file cover | -1 |  |
 | Intimacy: Trusting Oneself and the Other — Osho | apple right book | 0.606 |  |
+| Joshua Jay -The Complete Course In Magic — Unknown | matched apple (sim 0.834) | 0.834 | yes |
+| Magic by Misdirection — Dariel Fitzkee | apple right book | -0.025 | yes |
 | Magic Experiments With The Art : Thoughts On The Artistry — Kostya Kimlat | lookup failed: kept current | -1 |  |
 | Mnemonica — Juan Tamariz | file cover | -0.094 |  |
 | Modern Coin Magic — J. B. Bobo | apple right book | 0.566 |  |
@@ -648,8 +658,10 @@ Counts: apple right book: 301, file cover: 119, jacket: 23, lookup failed: 10, m
 | Practical Lock Picking — Deviant Ollam | matched apple (sim 0.996) | 0.996 |  |
 | Product-Led Growth — Wes Bush | apple right book | -0.183 |  |
 | Revelations — Dai Vernon | file cover | 0.056 |  |
-| Scarne On Cards — John Scarne | matched current (sim 0.83) | 0.83 |  |
+| Richard's Almanac — Richard Kaufman | file cover | -1 | yes |
+| Secrets Draun from Underground — Richard Kaufman | file cover | -1 | yes |
 | Sophie's World — Jostein Gaarder | apple right book | -0.007 |  |
+| Strong Magic — Darwin Ortiz | file cover | -1 | yes |
 | The Argumentative Indian — Amartya Sen | apple right book | 0.774 |  |
 | The Communist Manifesto — Karl Marx & Friedrich Engels | apple right book | 0.276 |  |
 | The Complete Works of Derek Dingle — Richard Kaufman | file cover | -1 |  |
@@ -659,7 +671,7 @@ Counts: apple right book: 301, file cover: 119, jacket: 23, lookup failed: 10, m
 | The Neil French Collection — Neil French | file cover | -1 |  |
 | The Original Course in Magic of Harlan Tarbell — Harlan Tarbell | file cover | -1 |  |
 | The Royal Road to Card Magic — Jean Hugard | apple right book | 0.071 |  |
-| The Secrets of Brother John Hamman: Scan — Richard Kaufman | file cover | -1 |  |
+| The Secrets of Brother John Hamman — Richard Kauffman | file cover | -1 | yes |
 | The Six Pillars of Self-Esteem — Nathaniel Branden | apple right book | 0.261 |  |
 | Ultimate Guide to Street Photography — Anonymous | file cover | 0.071 |  |
 | Ultimate Secrets of Card Magic — Dai Vernon | file cover | -1 |  |

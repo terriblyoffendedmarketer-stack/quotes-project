@@ -30554,5 +30554,231 @@
     "sim": 0.384
    }
   ]
+ },
+ "1tHpEQ3i7G0wl9yDv0KuMy4wA52LIyLfd": {
+  "id": "card-college-index",
+  "drive_id": "1tHpEQ3i7G0wl9yDv0KuMy4wA52LIyLfd",
+  "title": "Card College",
+  "author": "Index",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "1tO20ZAbWvBuseUzpMMm54bHEgKHgGS_a": {
+  "id": "card-college-1-roberto-giobbi",
+  "drive_id": "1tO20ZAbWvBuseUzpMMm54bHEgKHgGS_a",
+  "title": "Card College 1",
+  "author": "Roberto Giobbi",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "1eLNfLbuy4KlBGuSkJMCf_M_1p83cjRdE": {
+  "id": "card-college-2-roberto-giobbi",
+  "drive_id": "1eLNfLbuy4KlBGuSkJMCf_M_1p83cjRdE",
+  "title": "Card College 2",
+  "author": "Roberto Giobbi",
+  "format": "PDF",
+  "has_ref": false,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "1TerC7x016_jsQ7bSDt5frYpCDPW5Kwhs": {
+  "id": "card-college-4-roberto-giobbi",
+  "drive_id": "1TerC7x016_jsQ7bSDt5frYpCDPW5Kwhs",
+  "title": "Card College 4",
+  "author": "Roberto Giobbi",
+  "format": "PDF",
+  "has_ref": false,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "13aFvljKmarxrLK0DZ9mGXuQCVrfX5fGV": {
+  "id": "card-college-5-roberto-giobbi",
+  "drive_id": "13aFvljKmarxrLK0DZ9mGXuQCVrfX5fGV",
+  "title": "Card College 5",
+  "author": "Roberto Giobbi",
+  "format": "PDF",
+  "has_ref": false,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "1B_yOLF8QftUbRm7t-Htp8y9ybBnbRKXI": {
+  "id": "card-college-3-roberto-giobbi",
+  "drive_id": "1B_yOLF8QftUbRm7t-Htp8y9ybBnbRKXI",
+  "title": "Card College 3",
+  "author": "Roberto Giobbi",
+  "format": "PDF",
+  "has_ref": false,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "1OgnY1E1ZxYZBUwvrmazkDRUI2Wd-Rxxg": {
+  "id": "carneycopia-stephen-minch",
+  "drive_id": "1OgnY1E1ZxYZBUwvrmazkDRUI2Wd-Rxxg",
+  "title": "Carneycopia",
+  "author": "Stephen Minch",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": [
+   {
+    "src": "current",
+    "cmp": "https://covers.openlibrary.org/b/id/6971434-L.jpg",
+    "url": "https://covers.openlibrary.org/b/id/6971434-L.jpg",
+    "desc": "",
+    "w": 200,
+    "h": 286,
+    "sim": 0.134
+   }
+  ]
+ },
+ "1UIs5IkKMRdJ7gv86PK0qbdh7iUYsSGpA": {
+  "id": "coin-magic-richard-kaufman",
+  "drive_id": "1UIs5IkKMRdJ7gv86PK0qbdh7iUYsSGpA",
+  "title": "Coin Magic",
+  "author": "Richard Kaufman",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "1miz6FghF82clK7DdAxmzaUGEgiyQyrT0": {
+  "id": "essays-richard-osterlind",
+  "drive_id": "1miz6FghF82clK7DdAxmzaUGEgiyQyrT0",
+  "title": "Essays",
+  "author": "Richard Osterlind",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "1IPKXeUVCdN0EImK_fzyVHQS_YYG776fg": {
+  "id": "joshua-jay-the-complete-course-in-magic-unknown",
+  "drive_id": "1IPKXeUVCdN0EImK_fzyVHQS_YYG776fg",
+  "title": "Joshua Jay -The Complete Course In Magic",
+  "author": "Unknown",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": [
+   {
+    "src": "apple",
+    "title": "Magic: The Complete Course",
+    "author": "Joshua Jay",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/44/cb/76/44cb7606-b7dc-b157-a930-07161bdd1b39/9780761159681.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/44/cb/76/44cb7606-b7dc-b157-a930-07161bdd1b39/9780761159681.jpg/1000x1000bb.jpg",
+    "desc": "Magic is everywhere, from the big spectacle celebrity of David Copperfield and Siegfried and Roy to the quirky Penn and Teller to the spooky David Blaine and Criss Angel to the endless material on YouTube. But until now, learning it has never been easy—that's all about to change with  Magic , a book that does for close-up magic what  How to Grill  does for barbecue. Written by charismatic young magician Joshua Jay,  Magic  combines expertise, photographs, and step-by-step directions showing how to perform 100 tricks.   Joshua Jay took home the top prize at the World Magic Seminar (the Olympics of magic) when he was just 16 years old. Now he continues to perform magic, write about magic, eat, sleep, and breathe magic. Here, he brings all his passion and knowledge to teaching magic. Each trick is broken down into the Effect, the Secret, the Set-up, and, most important, the Performance, with lessons on what to say, how to direct the audience's attention, where to keep your hands, and so on. (In other words, how to be smart about the things your audience is surprisingly clueless about.)   Here are the Ten Greatest Card Tricks; tricks to dazzle a dinner date; tricks to perform for the boss (poke a hole through his shirt, then magically mend it); tricks especially for kids; and even tricks for an audience in another state—with \"Australian Self-Help,\" you can find a participant's chosen card over the phone. It's the Aha! book for a subject whose time has come.",
+    "w": 469,
+    "h": 600,
+    "sim": 0.834
+   }
+  ]
+ },
+ "19tvDJZoCGFAhoKvGcSv1fqcuMtSCa9bR": {
+  "id": "designing-miracles-darwin-ortiz",
+  "drive_id": "19tvDJZoCGFAhoKvGcSv1fqcuMtSCa9bR",
+  "title": "Designing Miracles",
+  "author": "Darwin Ortiz",
+  "format": "EPUB",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "1KXyFBSoBFXoKdCF9B3yAKme48EyPMSyc": {
+  "id": "richard-s-almanac-richard-kaufman",
+  "drive_id": "1KXyFBSoBFXoKdCF9B3yAKme48EyPMSyc",
+  "title": "Richard's Almanac",
+  "author": "Richard Kaufman",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "1Pi5MG6wfT3T2MYFTHGMF8Wlz0B363MLA": {
+  "id": "secrets-draun-from-underground-richard-kaufman",
+  "drive_id": "1Pi5MG6wfT3T2MYFTHGMF8Wlz0B363MLA",
+  "title": "Secrets Draun from Underground",
+  "author": "Richard Kaufman",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "1zmXC_2n0_a0tYKsCdYNdFjIpkmjsfyLX": {
+  "id": "strong-magic-darwin-ortiz",
+  "drive_id": "1zmXC_2n0_a0tYKsCdYNdFjIpkmjsfyLX",
+  "title": "Strong Magic",
+  "author": "Darwin Ortiz",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "1JotifXP4RzUvbl-MLGqyuy9fXsR8ABIu": {
+  "id": "magic-by-misdirection-dariel-fitzkee",
+  "drive_id": "1JotifXP4RzUvbl-MLGqyuy9fXsR8ABIu",
+  "title": "Magic by Misdirection",
+  "author": "Dariel Fitzkee",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": [
+   {
+    "src": "apple",
+    "title": "Magic by Misdirection",
+    "author": "Dariel Fitzkee",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/3b/62/07/3b620704-8c90-4414-9879-14233edeea36/cover.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/3b/62/07/3b620704-8c90-4414-9879-14233edeea36/cover.jpg/1000x1000bb.jpg",
+    "desc": "When a magician steps out in front of an audience, lie does so as an entertainer. The fact that he is a magician is entirely secondary, from the viewpoint of his spectators. While it is true that the audience may be there because he is a magician, it is even more true that his spectators are there because they expect to be entertained-entertained by magic. Very frequently even this is not true. Many times the audience is there to be entertained, without consideration being given as to the particular kind of entertainment. Most frequently, perhaps, the magician is merely one of several types of entertainers. Thus SHOWMANSHIP FOR MAGICIANS attempts to cover what I believe to be the most important field for the performing magician. It is intended to help the magician to prepare his performance so that it will be most palatable for his spectators. To some, this may seem as if the cart were before the horse. At first thought it might seem more logical to start with the mechanics of magic. It might be argued that before you can have an entertaining magician, you must have a magician. I choose the opposite viewpoint. I select this stand because I feel the performer must be an entertainer first.",
+    "w": 373,
+    "h": 600,
+    "sim": -0.025
+   }
+  ]
+ },
+ "1MkbJDBx0CfZ9MfruSbc1u7jH5ImajgiA": {
+  "id": "the-secrets-of-brother-john-hamman-richard-kauffman",
+  "drive_id": "1MkbJDBx0CfZ9MfruSbc1u7jH5ImajgiA",
+  "title": "The Secrets of Brother John Hamman",
+  "author": "Richard Kauffman",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
  }
 }
