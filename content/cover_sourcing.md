@@ -1,4 +1,4 @@
-# Cover sourcing — 2026-12-01
+# Cover sourcing — 2026-12-02
 
 Counts: apple right book: 302, file cover: 122, jacket: 30, lookup failed: 10, matched apple: 162, matched current: 36, matched openlibrary-isbn: 18, no file cover: 16
 
@@ -629,7 +629,7 @@ Counts: apple right book: 302, file cover: 122, jacket: 30, lookup failed: 10, m
 | Aunt Mary's Terrible Secret : A Professional Card Routine — David Williamson | file cover | -1 |  |
 | Bad Pharma: How Drug Companies Mislead Doctors and Harm Patients — Ben Goldacre | apple right book | 0.047 |  |
 | Bad Science: Quacks, Hacks, and Big Pharma Flacks — Ben Goldacre | matched openlibrary-isbn (sim 0.982) | 0.982 |  |
-| Card College — Index | file cover | -1 | yes |
+| Card College — Index | file cover | -1 |  |
 | Card College 1 — Roberto Giobbi | jacket | -1 |  |
 | Card College 2 — Roberto Giobbi | jacket | -1 |  |
 | Card College 3 — Roberto Giobbi | jacket | -1 |  |
@@ -638,7 +638,7 @@ Counts: apple right book: 302, file cover: 122, jacket: 30, lookup failed: 10, m
 | Cardmagic — Richard Kaufman | file cover | -1 |  |
 | Carneycopia — Stephen Minch | no file cover: kept current (unverified) | 0.134 |  |
 | Coin Magic — Richard Kaufman | jacket | -1 |  |
-| Designing Miracles — Darwin Ortiz | file cover | -1 | yes |
+| Designing Miracles — Darwin Ortiz | file cover | -1 |  |
 | DS — Dave Gerhardt | file cover | -1 |  |
 | Essays — Richard Osterlind | jacket | -1 |  |
 | Expert Card Technique — Jean Hugard | apple right book | 0.683 |  |
@@ -646,8 +646,8 @@ Counts: apple right book: 302, file cover: 122, jacket: 30, lookup failed: 10, m
 | How to Research Anything: Smart Research Habits for Curious Adults — Polymath Investor | jacket | -1 |  |
 | Intercom on Jobs-to-be-Done — Intercom | file cover | -1 |  |
 | Intimacy: Trusting Oneself and the Other — Osho | apple right book | 0.606 |  |
-| Joshua Jay -The Complete Course In Magic — Unknown | matched apple (sim 0.834) | 0.834 | yes |
-| Magic by Misdirection — Dariel Fitzkee | apple right book | -0.025 | yes |
+| Joshua Jay -The Complete Course In Magic — Unknown | matched apple (sim 0.834) | 0.834 |  |
+| Magic by Misdirection — Dariel Fitzkee | apple right book | -0.025 |  |
 | Magic Experiments With The Art : Thoughts On The Artistry — Kostya Kimlat | lookup failed: kept current | -1 |  |
 | Mnemonica — Juan Tamariz | file cover | -0.094 |  |
 | Modern Coin Magic — J. B. Bobo | apple right book | 0.566 |  |
@@ -658,10 +658,10 @@ Counts: apple right book: 302, file cover: 122, jacket: 30, lookup failed: 10, m
 | Practical Lock Picking — Deviant Ollam | matched apple (sim 0.996) | 0.996 |  |
 | Product-Led Growth — Wes Bush | apple right book | -0.183 |  |
 | Revelations — Dai Vernon | file cover | 0.056 |  |
-| Richard's Almanac — Richard Kaufman | file cover | -1 | yes |
-| Secrets Draun from Underground — Richard Kaufman | file cover | -1 | yes |
+| Richard's Almanac — Richard Kaufman | file cover | -1 |  |
+| Secrets Draun from Underground — Richard Kaufman | file cover | -1 |  |
 | Sophie's World — Jostein Gaarder | apple right book | -0.007 |  |
-| Strong Magic — Darwin Ortiz | file cover | -1 | yes |
+| Strong Magic — Darwin Ortiz | file cover | -1 |  |
 | The Argumentative Indian — Amartya Sen | apple right book | 0.774 |  |
 | The Communist Manifesto — Karl Marx & Friedrich Engels | apple right book | 0.276 |  |
 | The Complete Works of Derek Dingle — Richard Kaufman | file cover | -1 |  |
@@ -671,7 +671,7 @@ Counts: apple right book: 302, file cover: 122, jacket: 30, lookup failed: 10, m
 | The Neil French Collection — Neil French | file cover | -1 |  |
 | The Original Course in Magic of Harlan Tarbell — Harlan Tarbell | file cover | -1 |  |
 | The Royal Road to Card Magic — Jean Hugard | apple right book | 0.071 |  |
-| The Secrets of Brother John Hamman — Richard Kauffman | file cover | -1 | yes |
+| The Secrets of Brother John Hamman — Richard Kauffman | file cover | -1 |  |
 | The Six Pillars of Self-Esteem — Nathaniel Branden | apple right book | 0.261 |  |
 | Ultimate Guide to Street Photography — Anonymous | file cover | 0.071 |  |
 | Ultimate Secrets of Card Magic — Dai Vernon | file cover | -1 |  |
