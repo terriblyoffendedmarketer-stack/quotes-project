@@ -1416,6 +1416,18 @@
   "best_sim": 0.126
  },
  {
+  "id": "dubliners-james-joyce",
+  "title": "Dubliners",
+  "author": "James Joyce Joyce",
+  "decision": "apple right book",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/5c/8a/2d/5c8a2d45-7abf-84e3-2e48-072618ff8166/dubliners.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Dubliners is a collection of 15 short stories by James Joyce, first published in 1914. They form a naturalistic depiction of Irish middle class life in and around Dublin in the early years of the 20th century.  \nThe stories were written when Irish nationalism was at its peak, and a search for a national identity and purpose was raging; at a crossroads of history and culture, Ireland was jolted by various converging ideas and influences. They centre on Joyce's idea of an epiphany: a moment where a character experiences self-understanding or illumination. Many of the characters in Dubliners later appear in minor roles in Joyce's novel Ulysses. The initial stories in the collection are narrated by child protagonists, and as the stories continue, they deal with the lives and concerns of progressively older people. This is in line with Joyce's tripartite division of the collection into childhood, adolescence and maturity.",
+  "epub_desc": "",
+  "best_sim": 0.407
+ },
+ {
   "id": "dune-1-frank-herbert",
   "title": "Dune 1",
   "author": "Frank Herbert",
@@ -3132,6 +3144,18 @@
   "best_sim": 0.202
  },
  {
+  "id": "no-name-wilkie-collins",
+  "title": "No Name",
+  "author": "Wilkie Collins",
+  "decision": "matched apple (sim 1.0)",
+  "old": "https://covers.openlibrary.org/b/id/103261-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication/60/e7/b0/mzi.qzoydkon.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Magdalen and her sister Norah, beloved daughters of Mr and Mrs Vanstone, find themselves the victims of a catastrophic oversight. Their father has neglected to change his will, and when the girls are suddenly orphaned, their inheritance goes to their uncle. Now penniless, the conventional Norah takes up a position as a governess, but the defiant and tempestuous Magdalen cannot accept the loss of what is rightfully hers and decides to do whatever she can to win it back. With the help of cunning Captain Wragge, she concocts a scheme that involves disguise, deceit and astonishing self-transformation. In this compelling, labyrinthine story Wilkie Collins brilliantly demonstrates the gap between justice and the law, and in the subversive Magdalen he portrays one of the most exhilarating heroines of Victorian fiction.",
+  "epub_desc": "<p>Condemned by Victorian critics as immoral, but regarded today as a novel of outstanding social insight, <strong>No Name</strong> shows William Wilkie Collins at the height of his literary powers. It is the story of two sisters, Magdalen and Norah, who discover after the deaths of their dearly beloved parents that their parents were not married at the time of their births. Disinherited and ousted from their estate, they must fend for themselves and either resign themselves to their fate or determine to recover their wealth by whatever means.</p>",
+  "best_sim": 1.0
+ },
+ {
   "id": "no-nation-for-women-priyanka-dubey",
   "title": "No Nation for Women",
   "author": "Priyanka Dubey",
@@ -3298,6 +3322,18 @@
   "trusted_desc": "CELEBRATING 50 YEARS OF WRITING with fresh testimonials from fellow writers about why they love Stephen King and  On Writing —and a few new words on the joy of writing from King himself.     *ONE OF  TIME  MAGAZINE’S TOP 100 NONFICTION BOOKS OF ALL TIME*    Immensely helpful and illuminating to any aspiring writer, this special edition of Stephen King’s critically lauded, million-copy bestseller shares the experiences, habits, and convictions that have shaped him and his work.   “Long live the King” hailed  Entertainment Weekly  upon publication of Stephen King’s  On Writing . Part memoir, part master class by one of the bestselling authors of all time, this superb volume is a revealing and practical view of the writer’s craft, comprising the basic tools of the trade every writer must have. King’s advice is grounded in his vivid memories from childhood through his emergence as a writer, from his struggling early career to his widely reported, near-fatal accident in 1999—and how the inextricable link between writing and living spurred his recovery. Brilliantly structured, friendly and inspiring,  On Writing  will empower and entertain everyone who reads it—fans, writers, and anyone who loves a great story well told.",
   "epub_desc": "",
   "best_sim": 0.022
+ },
+ {
+  "id": "one-hundred-names-cecelia-ahern",
+  "title": "One Hundred Names",
+  "author": "Cecelia Ahern",
+  "decision": "apple right book",
+  "old": "https://covers.openlibrary.org/b/id/8193173-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/13/73/17/13731757-f098-4cc6-e5f6-b1f26d7b54a6/9780062248640.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Internationally bestselling author Cecelia Ahern's One Hundred Names is the story of secrets, second chances, and the hidden connections that unite our lives—a universal tale that will grip you with its emotional power and mesmerize you with its magic.  Scandal has derailed Journalist Kitty Logan's career, a setback that is soon compounded by an even more devastating loss. Constance, the woman who taught Kitty everything she knew, is dying. At her mentor's bedside, Kitty asks her—what is the one story she always wanted to write?  The answer lies in a single sheet of paper buried in Constance's office—a list of 100 names—with no notes or explanation. But before Kitty can talk to her friend, it is too late.  Determined to unlock the mystery and rebuild her own shaky confidence, Kitty throws herself into the investigation, using her skills and savvy to track down each of the names on the list and uncover their connection. Meeting these ordinary people and learning their stories, Kitty begins to piece together an unexpected portrait of Constance's life. . . and starts to understand her own.",
+  "epub_desc": "",
+  "best_sim": 0.077
  },
  {
   "id": "one-hundred-years-of-solitude-gabriel-garcia-marquez",
@@ -3958,6 +3994,18 @@
   "trusted_desc": "A fully revised and updated edition&#xa0;with writing prompts and challenges in every chapter   Today’s writers need more spunk than Strunk: whether it's the Great American e-mail,  Madison Avenue advertising, or Grammy Award-winning rap lyrics, memorable writing  must jump off the page. Copy veteran Constance Hale is on a mission to make creative  communication, both the lyrical and the unlawful, an option for everyone.   With its  crisp, witty tone,  Sin and Syntax&#xa0; covers grammar’s ground rules while revealing countless  unconventional syntax secrets (such as how to use—Gasp!—interjections or when to  pepper your prose with slang) that make for sinfully good writing. Discover how to:   *Distinguish between words that are “pearls” and words that are “potatoes”   *     Avoid “couch potato thinking” and “commitment phobia” when choosing verbs   *     Use literary devices such as onomatopoeia, alliteration, and metaphor (and understand  what you're doing)   Everyone needs to know how to write stylish prose—students, professionals,  and seasoned writers alike.  Whether you’re writing to sell, shock, or just sing,  Sin and Syntax—now celebrating 20 years in print—is the guide you need to improve your command of the English language.",
   "epub_desc": "",
   "best_sim": 0.178
+ },
+ {
+  "id": "six-easy-pieces-richard-p-feynman",
+  "title": "Six Easy Pieces",
+  "author": "Richard Phillips Feynman",
+  "decision": "file cover",
+  "old": "https://covers.openlibrary.org/b/id/134755-L.jpg",
+  "new": "covers/1h_1YwEXDnhFjtij6r2caF0ITjYPEsHNW.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "<p>The six easiest chapters from Feynman's landmark work, <I>Lectures on Physics</I>&#8212; specifically designed for the general, non-scientist reader.",
+  "best_sim": 0.183
  },
  {
   "id": "six-walks-in-the-fictional-woods-umberto-eco",
@@ -4800,6 +4848,18 @@
   "best_sim": 0.259
  },
  {
+  "id": "the-eighth-day-of-creation-horace-freeland-judson",
+  "title": "The Eighth Day of Creation",
+  "author": "Horace Freeland Judson",
+  "decision": "file cover",
+  "old": "https://covers.openlibrary.org/b/id/4433506-L.jpg",
+  "new": "covers/1lExB5a-_wKUOGsN9GfSsT60t7kwmXuM-.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -0.104
+ },
+ {
   "id": "the-electric-kool-aid-acid-test-tom-wolfe",
   "title": "The Electric Kool-Aid Acid Test",
   "author": "Tom Wolfe",
@@ -5520,6 +5580,18 @@
   "best_sim": -1
  },
  {
+  "id": "the-origin-of-species-by-means-of-natural-charles-darwin",
+  "title": "The Origin of Species by Means of Natural",
+  "author": "Charles Darwin",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/17cQVIUBe2y3XaEQ0XFrvumPGRyFlWuCT.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "SUMMARY:\nPerhaps the most readable and accessible of the great works of scientific imagination, The Origin of Species sold out on the day it was published in 1859. Theologians quickly labeled Charles Darwin the most dangerous man in England, and, as the Saturday Review noted, the uproar over the book quickly \"passed beyond the bounds of the study and lecture-room into the drawing-room and the public street.\" Yet, after reading it, Darwin's friend and colleague T. H. Huxley had a different reaction: \"How extremely stupid not to have thought of that.\"Based largely on Darwin's experience as a naturalist while on a five-year voyage aboard H.M.S. Beagle, The Origin of Species set forth a theory of evolution and natural selection that challenged contemporary beliefs about divine providence and the immutability of species. A landmark contribution to philosophical and scientific thought, this edition also includes an introductory historical sketch and a glossary Darwin later added to the original text.Charles Darwin grew up considered, by his own account, \"a very ordinary boy, rather below the common standard of intellect.\" A quirk of fate kept him from the career his father had deemed appropriate--that of a country parson--when a botanist recommended Darwin for an appointment as a naturalist aboard H.M.S. Beagle from 1831 to 1836. Darwin is also the author of the five-volume work Zoology of the Voyage of the Beagle (1839) and The Descent of Man (1871).From the Trade Paperback edition.",
+  "best_sim": 0.363
+ },
+ {
   "id": "the-paper-menagerie-and-other-stories-ken-liu",
   "title": "The Paper Menagerie and Other Stories",
   "author": "Ken Liu",
@@ -6010,6 +6082,18 @@
   "trusted_desc": "From  New York Times  bestselling author Cixin Liu,  The Wandering Earth  is a science fiction short story collection featuring the title tale--the basis for the blockbuster international film, now streaming on Netflix.   These ten stories, including five Chinese Galaxy Award-winners, are a blazingly original ode to planet Earth, its pasts, and its futures. Liu's fiction takes the reader to the edge of the universe and the end of time, to meet stranger fates than we could have ever imagined.   With a melancholic and keen understanding of human nature, Liu's stories show humanity's attempts to reason, navigate, and above all, survive in a desolate cosmos.  At the Publisher's request, this title is being sold without Digital Rights Management Software (DRM) applied.",
   "epub_desc": "<div><p>I’ve never seen the night, nor seen a star; I’ve seen neither spring, nor fall, nor winter. I was born at the end of the Reining Age, just as the Earth’s rotation was coming to a final halt. </p> <p>The Sun is about to unleash a helium flash, threatening to swallow all terrestrial planets in the solar system. On Earth, the Unity Government has erected Earth Engines. With them it plans to propel our planet out of the solar system, setting it on a journey into outer space in search of a new sun. The Earth begins its centuries-long, wandering travels through outer space.</p> <p>Just as we began our journey, my grandfather passed away, his burnt body ravaged by infection. </p> <p>In his final moments, he repeated over and over, <em>“Oh, Earth, my wandering Earth...”</em></p></div>",
   "best_sim": 0.429
+ },
+ {
+  "id": "the-wealth-of-nations-books-i-iii-adam-smith",
+  "title": "The Wealth of Nations Books I-III",
+  "author": "Adam Smith",
+  "decision": "matched apple (sim 0.998)",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication/11/02/da/mzi.ljdbcimn.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Smith's THE WEALTH OF NATIONS was the first comprehensive treatment of political economy.  Originally delivered in the form of lectures at Glasgow, the book's publication in 1776 co-incided with America's Declaration of Independence. These volumes include Smith's assessment of the mercantile system, his advocacy of the freedom of commerce and industry, and his famous prophecy that \"America will be one of the foremost nations of the world\".",
+  "epub_desc": "",
+  "best_sim": 0.998
  },
  {
   "id": "brandon-sanderson-the-well-of-ascension",

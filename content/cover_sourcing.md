@@ -1,6 +1,6 @@
-# Cover sourcing — 2026-12-02
+# Cover sourcing — 2026-12-03
 
-Counts: apple right book: 302, file cover: 122, jacket: 30, lookup failed: 10, matched apple: 162, matched current: 36, matched openlibrary-isbn: 18, no file cover: 16
+Counts: apple right book: 304, file cover: 125, jacket: 30, lookup failed: 10, matched apple: 164, matched current: 36, matched openlibrary-isbn: 18, no file cover: 16
 
 | Book | Decision | best sim | changed |
 |---|---|---|---|
@@ -122,6 +122,7 @@ Counts: apple right book: 302, file cover: 122, jacket: 30, lookup failed: 10, m
 | Did Somebody Say Totalitarianism? — Slavoj Žižek | matched apple (sim 0.899) | 0.899 |  |
 | Do Androids Dream of Electric Sheep? — Philip K. Dick | apple right book | 0.122 |  |
 | Dostoevsky: Language, Faith and Fiction — Rowan Williams | file cover | 0.126 |  |
+| Dubliners — James Joyce Joyce | apple right book | 0.407 | yes |
 | Dune 1 — Frank Herbert | apple right book | 0.064 |  |
 | Dungeon Crawler Carl — Matt Dinniman | file cover | 0.73 |  |
 | East of Eden — John Steinbeck | apple right book | 0.247 |  |
@@ -265,6 +266,7 @@ Counts: apple right book: 302, file cover: 122, jacket: 30, lookup failed: 10, m
 | Nithalle Ki Diary — Harishankar Parsai | file cover | -1 |  |
 | No Longer Human — Osamu Dazai | matched apple (sim 0.935) | 0.935 |  |
 | No More Mr. Nice Guy — Robert A. Glover | apple right book | 0.202 |  |
+| No Name — Wilkie Collins | matched apple (sim 1.0) | 1.0 | yes |
 | No Nation for Women — Priyanka Dubey | apple right book | 0.682 |  |
 | No One Knows: Stories — Osamu Dazai | matched apple (sim 0.993) | 0.993 |  |
 | Notes from Underground & The Double — Fyodor Dostoevsky | file cover | 0.321 |  |
@@ -279,6 +281,7 @@ Counts: apple right book: 302, file cover: 122, jacket: 30, lookup failed: 10, m
 | On Literature — Umberto Eco | apple right book | -0.053 |  |
 | On Writing Well: The Classic Guide to Writing Nonfiction — William Zinsser | file cover | 0.032 |  |
 | On Writing: A Memoir of the Craft — Stephen King | apple right book | 0.022 |  |
+| One Hundred Names — Cecelia Ahern | apple right book | 0.077 | yes |
 | One Hundred Years of Solitude — Gabriel Garcia Marquez | apple right book | 0.253 |  |
 | One Part Woman — Perumal Murugan | apple right book | -0.079 |  |
 | One Plus One Equals Three — Dave Trott | matched apple (sim 0.993) | 0.993 |  |
@@ -334,6 +337,7 @@ Counts: apple right book: 302, file cover: 122, jacket: 30, lookup failed: 10, m
 | Short Storybaazi — Divya Prakash Dubey | file cover | -1 |  |
 | Siddhartha — Hermann Hesse | apple right book | 0.589 |  |
 | Sin and Syntax — Constance Hale | apple right book | 0.178 |  |
+| Six Easy Pieces — Richard Phillips Feynman | file cover | 0.183 | yes |
 | Six Walks in the Fictional Woods — Umberto Eco | apple right book | 0.018 |  |
 | Skeleton Creek — Patrick Carman | file cover | 0.087 |  |
 | Slaughterhouse-Five — Kurt Vonnegut | apple right book | 0.269 |  |
@@ -404,6 +408,7 @@ Counts: apple right book: 302, file cover: 122, jacket: 30, lookup failed: 10, m
 | The Discovery of India — Jawaharlal Nehru | apple right book | -0.26 |  |
 | The Dispossessed — Ursula K. Le Guin | file cover | 0.012 |  |
 | The Dream of a Ridiculous Man — Fyodor Dostoevsky | apple right book | 0.259 |  |
+| The Eighth Day of Creation — Horace Freeland Judson | file cover | -0.104 | yes |
 | The Electric Kool-Aid Acid Test — Tom Wolfe | apple right book | -1 |  |
 | The Elements of Style — William Strunk Jr. & E. B. White | apple right book | -1 |  |
 | The Experience Machine — Andy Clark | apple right book | -1 |  |
@@ -464,6 +469,7 @@ Counts: apple right book: 302, file cover: 122, jacket: 30, lookup failed: 10, m
 | The Old Man and the Sea — Ernest Hemingway | apple right book | 0.139 |  |
 | The Ones Who Walk Away from Omelas — Ursula K. Le Guin | apple right book | -1 |  |
 | The Origin of Others — Toni Morrison | apple right book | -1 |  |
+| The Origin of Species by Means of Natural — Charles Darwin | file cover | 0.363 | yes |
 | The Paper Menagerie and Other Stories — Ken Liu | matched current (sim 0.959) | 0.959 |  |
 | The Paradox of Self-Knowledge: Why Consciousness Must Forget to Find Itself — Anonymous | file cover | -1 |  |
 | The Picture of Dorian Gray — Oscar Wilde | apple right book | 0.378 |  |
@@ -505,6 +511,7 @@ Counts: apple right book: 302, file cover: 122, jacket: 30, lookup failed: 10, m
 | The Trees — Percival Everett | apple right book | 0.212 |  |
 | The Village of Eight Graves — Seishi Yokomizo | matched apple (sim 0.818) | 0.999 |  |
 | The Wandering Earth — Cixin Liu | apple right book | 0.429 |  |
+| The Wealth of Nations Books I-III — Adam Smith | matched apple (sim 0.998) | 0.998 | yes |
 | The Well of Ascension (Mistborn #2) — Brandon Sanderson | apple right book | 0.698 |  |
 | The Wisdom of a Broken Heart — Susan Piver | apple right book | -1 |  |
 | The Work of Art in the Age of Mechanical Reproduction — Walter Benjamin | matched current (sim 0.866) | 0.866 |  |
