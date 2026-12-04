@@ -31424,5 +31424,53 @@
     "sim": 0.023
    }
   ]
+ },
+ "1QKHu9L9nfJGQYBbkp4DcvnLwMxVvw7b1": {
+  "id": "the-country-will-bring-us-no-peace-matthieu-simard",
+  "drive_id": "1QKHu9L9nfJGQYBbkp4DcvnLwMxVvw7b1",
+  "title": "The Country Will Bring Us No Peace",
+  "author": "Matthieu Simard",
+  "format": "EPUB",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": "9781770566125",
+  "epub_desc": "<p>Simon and Marie can't seem to have a baby. And so they flee the city for an idyllic village, where things will certainly be better. But the town is gloomy, even hostile &#8212; things haven't been the same since the factory closed down and a broadcast antenna was erected. Now there are no birds singing, and people have started disappearing.</p>",
+  "candidates": [
+   {
+    "src": "apple",
+    "title": "The Country Will Bring Us No Peace",
+    "author": "Matthieu Simard & Pablo Strauss",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/71/82/b4/7182b46f-927b-c667-29ff-6ae9fc676ddb/9781770566125.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/71/82/b4/7182b46f-927b-c667-29ff-6ae9fc676ddb/9781770566125.jpg/1000x1000bb.jpg",
+    "desc": "ONE OF  BOOK RIOT 'S \"20 MUST-READ HORROR BOOKS YOU'VE NEVER HEARD OF\"   Simon and Marie can’t seem to have a baby. And so they flee the city for an idyllic village, where things will certainly be better. But the town is gloomy, even hostile -- things haven’t been the same since the factory closed down and a broadcast antenna was erected. Now there are no birds singing, and people have started disappearing.",
+    "w": 382,
+    "h": 600,
+    "sim": 0.999
+   }
+  ]
+ },
+ "1CellH9vSQsR6CIdfdjUgzW6n6Oh20MSf": {
+  "id": "nothing-but-the-rain-naomi-salman",
+  "drive_id": "1CellH9vSQsR6CIdfdjUgzW6n6Oh20MSf",
+  "title": "Nothing but the Rain",
+  "author": "Naomi Salman",
+  "format": "EPUB",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": "9781250849816",
+  "epub_desc": "<p><i>A sleepy little town discovers its memories have become part of the water cycle in Naomi Salman's debut novella, </i>Nothing but the Rain<i>. </i><br>The rain in Aloisville is never-ending, and no one can remember when it started. There's not much they can remember. With every drop that hits their skin, a bit of memory is washed away. Stay too long in the wet, and you'll lose everything you used to be.<br>By the time Laverne begins keeping a journal, the small town she calls home has been irreparably changed. Every drop of water is dangerous, from leaky faucets to the near-constant rainfall, and a careless trip outside can mean a life down the drain. With mysterious forces preventing escape, calls for rebellion seem to be on every resident's lips. But Laverne has no interest in fighting. She has no interest in rebellion. She just wants to survive.<br>At the Publisher's request, this title is being sold without Digital Rights Management Software (DRM) applied.</p>",
+  "candidates": [
+   {
+    "src": "apple",
+    "title": "Nothing but the Rain",
+    "author": "Naomi Salman",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/d5/02/a5/d502a56b-034f-fab2-5db4-dd36a2002ebc/9781250849816.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/d5/02/a5/d502a56b-034f-fab2-5db4-dd36a2002ebc/9781250849816.jpg/1000x1000bb.jpg",
+    "desc": "A sleepy little town discovers its memories have become part of the water cycle in Naomi Salman's debut novella,  Nothing but the Rain .    The rain in Aloisville is never-ending, and no one can remember when it started. There’s not much they can remember. With every drop that hits their skin, a bit of memory is washed away. Stay too long in the wet, and you’ll lose everything you used to be.  By the time Laverne begins keeping a journal, the small town she calls home has been irreparably changed. Every drop of water is dangerous, from leaky faucets to the near-constant rainfall, and a careless trip outside can mean a life down the drain. With mysterious forces preventing escape, calls for rebellion seem to be on every resident’s lips. But Laverne has no interest in fighting. She has no interest in rebellion. She just wants to survive.  At the Publisher's request, this title is being sold without Digital Rights Management Software (DRM) applied.",
+    "w": 375,
+    "h": 600,
+    "sim": 0.993
+   }
+  ]
  }
 }
