@@ -1420,9 +1420,9 @@
   "title": "Dubliners",
   "author": "James Joyce Joyce",
   "decision": "apple right book",
-  "old": "",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/5c/8a/2d/5c8a2d45-7abf-84e3-2e48-072618ff8166/dubliners.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/5c/8a/2d/5c8a2d45-7abf-84e3-2e48-072618ff8166/dubliners.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "Dubliners is a collection of 15 short stories by James Joyce, first published in 1914. They form a naturalistic depiction of Irish middle class life in and around Dublin in the early years of the 20th century.  \nThe stories were written when Irish nationalism was at its peak, and a search for a national identity and purpose was raging; at a crossroads of history and culture, Ireland was jolted by various converging ideas and influences. They centre on Joyce's idea of an epiphany: a moment where a character experiences self-understanding or illumination. Many of the characters in Dubliners later appear in minor roles in Joyce's novel Ulysses. The initial stories in the collection are narrated by child protagonists, and as the stories continue, they deal with the lives and concerns of progressively older people. This is in line with Joyce's tripartite division of the collection into childhood, adolescence and maturity.",
   "epub_desc": "",
   "best_sim": 0.407
@@ -3148,9 +3148,9 @@
   "title": "No Name",
   "author": "Wilkie Collins",
   "decision": "matched apple (sim 1.0)",
-  "old": "https://covers.openlibrary.org/b/id/103261-L.jpg",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication/60/e7/b0/mzi.qzoydkon.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication/60/e7/b0/mzi.qzoydkon.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "Magdalen and her sister Norah, beloved daughters of Mr and Mrs Vanstone, find themselves the victims of a catastrophic oversight. Their father has neglected to change his will, and when the girls are suddenly orphaned, their inheritance goes to their uncle. Now penniless, the conventional Norah takes up a position as a governess, but the defiant and tempestuous Magdalen cannot accept the loss of what is rightfully hers and decides to do whatever she can to win it back. With the help of cunning Captain Wragge, she concocts a scheme that involves disguise, deceit and astonishing self-transformation. In this compelling, labyrinthine story Wilkie Collins brilliantly demonstrates the gap between justice and the law, and in the subversive Magdalen he portrays one of the most exhilarating heroines of Victorian fiction.",
   "epub_desc": "<p>Condemned by Victorian critics as immoral, but regarded today as a novel of outstanding social insight, <strong>No Name</strong> shows William Wilkie Collins at the height of his literary powers. It is the story of two sisters, Magdalen and Norah, who discover after the deaths of their dearly beloved parents that their parents were not married at the time of their births. Disinherited and ousted from their estate, they must fend for themselves and either resign themselves to their fate or determine to recover their wealth by whatever means.</p>",
   "best_sim": 1.0
@@ -3190,6 +3190,18 @@
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": 0.321
+ },
+ {
+  "id": "nothing-but-the-rain-naomi-salman",
+  "title": "Nothing but the Rain",
+  "author": "Naomi Salman",
+  "decision": "matched apple (sim 0.993)",
+  "old": "https://covers.openlibrary.org/b/id/13331143-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/d5/02/a5/d502a56b-034f-fab2-5db4-dd36a2002ebc/9781250849816.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "A sleepy little town discovers its memories have become part of the water cycle in Naomi Salman's debut novella,  Nothing but the Rain .    The rain in Aloisville is never-ending, and no one can remember when it started. There’s not much they can remember. With every drop that hits their skin, a bit of memory is washed away. Stay too long in the wet, and you’ll lose everything you used to be.  By the time Laverne begins keeping a journal, the small town she calls home has been irreparably changed. Every drop of water is dangerous, from leaky faucets to the near-constant rainfall, and a careless trip outside can mean a life down the drain. With mysterious forces preventing escape, calls for rebellion seem to be on every resident’s lips. But Laverne has no interest in fighting. She has no interest in rebellion. She just wants to survive.  At the Publisher's request, this title is being sold without Digital Rights Management Software (DRM) applied.",
+  "epub_desc": "<p><i>A sleepy little town discovers its memories have become part of the water cycle in Naomi Salman's debut novella, </i>Nothing but the Rain<i>. </i><br>The rain in Aloisville is never-ending, and no one can remember when it started. There's not much they can remember. With every drop that hits their skin, a bit of memory is washed away. Stay too long in the wet, and you'll lose everything you used to be.<br>By the time Laverne begins keeping a journal, the small town she calls home has been irreparably changed. Every drop of water is dangerous, from leaky faucets to the near-constant rainfall, and a careless trip outside can mean a life down the drain. With mysterious forces preventing escape, calls for rebellion seem to be on every resident's lips. But Laverne has no interest in fighting. She has no interest in rebellion. She just wants to survive.<br>At the Publisher's request, this title is being sold without Digital Rights Management Software (DRM) applied.</p>",
+  "best_sim": 0.993
  },
  {
   "id": "nothing-lasts-forever-jerry-roderick-thorp",
@@ -3328,9 +3340,9 @@
   "title": "One Hundred Names",
   "author": "Cecelia Ahern",
   "decision": "apple right book",
-  "old": "https://covers.openlibrary.org/b/id/8193173-L.jpg",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/13/73/17/13731757-f098-4cc6-e5f6-b1f26d7b54a6/9780062248640.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication6/v4/13/73/17/13731757-f098-4cc6-e5f6-b1f26d7b54a6/9780062248640.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "Internationally bestselling author Cecelia Ahern's One Hundred Names is the story of secrets, second chances, and the hidden connections that unite our lives—a universal tale that will grip you with its emotional power and mesmerize you with its magic.  Scandal has derailed Journalist Kitty Logan's career, a setback that is soon compounded by an even more devastating loss. Constance, the woman who taught Kitty everything she knew, is dying. At her mentor's bedside, Kitty asks her—what is the one story she always wanted to write?  The answer lies in a single sheet of paper buried in Constance's office—a list of 100 names—with no notes or explanation. But before Kitty can talk to her friend, it is too late.  Determined to unlock the mystery and rebuild her own shaky confidence, Kitty throws herself into the investigation, using her skills and savvy to track down each of the names on the list and uncover their connection. Meeting these ordinary people and learning their stories, Kitty begins to piece together an unexpected portrait of Constance's life. . . and starts to understand her own.",
   "epub_desc": "",
   "best_sim": 0.077
@@ -4000,9 +4012,9 @@
   "title": "Six Easy Pieces",
   "author": "Richard Phillips Feynman",
   "decision": "file cover",
-  "old": "https://covers.openlibrary.org/b/id/134755-L.jpg",
+  "old": "covers/1h_1YwEXDnhFjtij6r2caF0ITjYPEsHNW.jpg",
   "new": "covers/1h_1YwEXDnhFjtij6r2caF0ITjYPEsHNW.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "<p>The six easiest chapters from Feynman's landmark work, <I>Lectures on Physics</I>&#8212; specifically designed for the general, non-scientist reader.",
   "best_sim": 0.183
@@ -4704,6 +4716,18 @@
   "best_sim": 0.299
  },
  {
+  "id": "the-country-will-bring-us-no-peace-matthieu-simard",
+  "title": "The Country Will Bring Us No Peace",
+  "author": "Matthieu Simard",
+  "decision": "matched apple (sim 0.999)",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/71/82/b4/7182b46f-927b-c667-29ff-6ae9fc676ddb/9781770566125.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "ONE OF  BOOK RIOT 'S \"20 MUST-READ HORROR BOOKS YOU'VE NEVER HEARD OF\"   Simon and Marie can’t seem to have a baby. And so they flee the city for an idyllic village, where things will certainly be better. But the town is gloomy, even hostile -- things haven’t been the same since the factory closed down and a broadcast antenna was erected. Now there are no birds singing, and people have started disappearing.",
+  "epub_desc": "<p>Simon and Marie can't seem to have a baby. And so they flee the city for an idyllic village, where things will certainly be better. But the town is gloomy, even hostile &#8212; things haven't been the same since the factory closed down and a broadcast antenna was erected. Now there are no birds singing, and people have started disappearing.</p>",
+  "best_sim": 0.999
+ },
+ {
   "id": "the-courage-to-be-disliked-ichiro-kishimi",
   "title": "The Courage to Be Disliked",
   "author": "Ichiro Kishimi",
@@ -4852,9 +4876,9 @@
   "title": "The Eighth Day of Creation",
   "author": "Horace Freeland Judson",
   "decision": "file cover",
-  "old": "https://covers.openlibrary.org/b/id/4433506-L.jpg",
+  "old": "covers/1lExB5a-_wKUOGsN9GfSsT60t7kwmXuM-.jpg",
   "new": "covers/1lExB5a-_wKUOGsN9GfSsT60t7kwmXuM-.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -0.104
@@ -4882,6 +4906,18 @@
   "trusted_desc": "The Elements of Style \nBy William Strunk, Jr.  \nThe Elements of Style (1918) (aka Strunk &amp; White), by William Strunk, Jr., and E.B. White, is an American English writing style guide. It is the best-known, most influential prescriptive treatment of English grammar and usage, and often is required reading and usage in U.S. high school and university composition classes. The original, 1918 edition of The Elements of Style detailed eight elementary rules of usage, ten elementary principles of composition, “a few matters of form”, and a list of commonly misused words and expressions.  \nAsserting that one must first know the rules to break them, this classic reference book is a must-have for any student and conscientious writer. Intended for use in which the practice of composition is combined with the study of literature, it gives in brief space the principal requirements of plain English style and concentrates attention on the rules of usage and principles of composition most commonly violated.  \nTable of Contents: \n~~~~~~~~~~~~~~~~~~ \nI. Introductory  \nII. Elementary Rules of Usage  \n1. Form the possessive singular of nouns with 's  \n2. In a series of three or more terms with a single conjunction, use a comma after each term except the last  \n3. Enclose parenthetic expressions between commas  \n4. Place a comma before and or but introducing an independent clause  \n5. Do not join independent clauses by a comma  \n6. Do not break sentences in two  \n7. A participial phrase at the beginning of a sentence must refer to the grammatical subject  \n8. Divide words at line-ends, in accordance with their formation and pronunciation  \nIII. Elementary Principles of Composition  \n9. Make the paragraph the unit of composition: one paragraph to each topic  \n10. As a rule, begin each paragraph with a topic sentence; end it in conformity with the beginning  \n11. Use the active voice  \n12. Put statements in positive form  \n13. Omit needless words  \n14. Avoid a succession of loose sentences  \n15. Express co-ordinate ideas in similar form  \n16. Keep related words together  \n17. In summaries, keep to one tense  \n18. Place the emphatic words of a sentence at the end  \nIV. A Few Matters of Form  \nV. Words and Expressions Commonly Misued  \nVI. Words Commonly Misspelled",
   "epub_desc": "",
   "best_sim": -1
+ },
+ {
+  "id": "the-employees-olga-ravn",
+  "title": "The Employees",
+  "author": "Olga Ravn",
+  "decision": "matched apple (sim 1.0)",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ef/9b/93/ef9b93a5-982d-3297-912a-929f3b9f8cfa/9780811231367.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Shortlisted for the International Booker prize and the Ursula K. Le Guin Prize,&#xa0;The Employees reshuffles a sci-fi voyage into a riotously original existential nightmare  Longlisted for the 2022 National Book Award \nFunny and doom-drenched, The Employees chronicles the fate of the Six-Thousand Ship. The human and humanoid crew members complain about their daily tasks in a series of staff reports and memos. When the ship takes on a number of strange objects from the planet New Discovery, the crew becomes strangely and deeply attached to them, even as tensions boil toward mutiny, especially among the humanoids.\n Olga Ravn’s prose is chilling, crackling, exhilarating, and foreboding. The Employees probes into what makes us human, while delivering a hilariously stinging critique of life governed by the logic of productivity.&#xa0;It was shortlisted for the the Ursula K. Le Guin Prize.&#xa0;",
+  "epub_desc": "<p><strong><strong>Shortlisted for the International Booker prize and the Ursula K. Le Guin Prize, The Employees reshuffles a sci-fi voyage into a riotously original existential nightmare</strong></strong></p><p><strong>Longlisted for the 2022 National Book Award</strong></p>Funny and doom-drenched, The Employees chronicles the fate of the Six-Thousand Ship. The human and humanoid crew members complain about their daily tasks in a series of staff reports and memos. When the ship takes on a number of strange objects from the planet New Discovery, the crew becomes strangely and deeply attached to them, even as tensions boil toward mutiny, especially among the humanoids.<p>Olga Ravn's prose is chilling, crackling, exhilarating, and foreboding. The Employees probes into what makes us human, while delivering a hilariously stinging critique of life governed by the logic of productivity. It was shortlisted for the the Ursula K. Le Guin Prize. </p>",
+  "best_sim": 1.0
  },
  {
   "id": "the-experience-machine-andy-clark",
@@ -5532,6 +5568,18 @@
   "best_sim": 1.0
  },
  {
+  "id": "the-novices-of-lerna-angel-bonomini",
+  "title": "The Novices of Lerna",
+  "author": "Angel Bonomini",
+  "decision": "matched apple (sim 1.0)",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/45/de/73/45de7366-b1a2-2c5e-3ff9-a52efe381320/9781945492907.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "The Novices of Lerna &#xa0;introduces the enigmatic fictions of Ángel Bonomini to English readers for the first time. Shot through with wry humor and tender absurdity, these meditations on identity, surveillance, and isolation remain eerily prescient.  The collection’s central novella follows Ramón Beltra, an unambitious scholar who&#xa0;receives a mysterious invitation to a lucrative six-month fellowship at the University of Lerna in Switzerland. After he reluctantly complies with the unusual qualifying paperwork requiring several pages of detailed measurements and photographs of his entire body, Beltra soon finds himself in the deserted university town of Lerna, together with twenty-three other “novices” subject to the same undisclosed project—all of them doppelgangers of Beltra himself. At first, Beltra is the only one to bristle at the school’s dizzying array of rules and regulations, but this all changes with the onset of an uncontrollable epidemic, and the fellows begin dying off one by one...  An overlooked master of Argentine fantastic literature, Ángel Bonomini garnered praise among peers and contemporaries like Jorge Luis Borges and Adolfo Bioy Casares, before slipping mysteriously into obscurity. Born in Buenos Aires in 1929, Bonomini was forty-three years old in 1972 when he published&#xa0; The Novices of Lerna , the first of four books of short stories he released before his death at age sixty-four.",
+  "epub_desc": "<p><i>The Novices of Lerna</i> introduces the enigmatic fictions of &#193;ngel Bonomini to English readers for the first time. Shot through with wry humor and tender absurdity, these meditations on identity, surveillance, and isolation remain eerily prescient.</p><p>The collection's central novella follows Ram&#243;n Beltra, an unambitious scholar who receives a mysterious invitation to a lucrative six-month fellowship at the University of Lerna in Switzerland. After he reluctantly complies with the unusual qualifying paperwork requiring several pages of detailed measurements and photographs of his entire body, Beltra soon finds himself in the deserted university town of Lerna, together with twenty-three other \"novices\" subject to the same undisclosed project&#8212;all of them doppelgangers of Beltra himself. At first, Beltra is the only one to bristle at the school's dizzying array of rules and regulations, but this all changes with the onset of an uncontrollable epidemic, and...",
+  "best_sim": 1.0
+ },
+ {
   "id": "ryan-holiday-the-obstacle-is-the-way",
   "title": "The Obstacle Is the Way",
   "author": "Ryan Holiday",
@@ -5584,9 +5632,9 @@
   "title": "The Origin of Species by Means of Natural",
   "author": "Charles Darwin",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/17cQVIUBe2y3XaEQ0XFrvumPGRyFlWuCT.jpg",
   "new": "covers/17cQVIUBe2y3XaEQ0XFrvumPGRyFlWuCT.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "SUMMARY:\nPerhaps the most readable and accessible of the great works of scientific imagination, The Origin of Species sold out on the day it was published in 1859. Theologians quickly labeled Charles Darwin the most dangerous man in England, and, as the Saturday Review noted, the uproar over the book quickly \"passed beyond the bounds of the study and lecture-room into the drawing-room and the public street.\" Yet, after reading it, Darwin's friend and colleague T. H. Huxley had a different reaction: \"How extremely stupid not to have thought of that.\"Based largely on Darwin's experience as a naturalist while on a five-year voyage aboard H.M.S. Beagle, The Origin of Species set forth a theory of evolution and natural selection that challenged contemporary beliefs about divine providence and the immutability of species. A landmark contribution to philosophical and scientific thought, this edition also includes an introductory historical sketch and a glossary Darwin later added to the original text.Charles Darwin grew up considered, by his own account, \"a very ordinary boy, rather below the common standard of intellect.\" A quirk of fate kept him from the career his father had deemed appropriate--that of a country parson--when a botanist recommended Darwin for an appointment as a naturalist aboard H.M.S. Beagle from 1831 to 1836. Darwin is also the author of the five-volume work Zoology of the Voyage of the Beagle (1839) and The Descent of Man (1871).From the Trade Paperback edition.",
   "best_sim": 0.363
@@ -6088,9 +6136,9 @@
   "title": "The Wealth of Nations Books I-III",
   "author": "Adam Smith",
   "decision": "matched apple (sim 0.998)",
-  "old": "",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication/11/02/da/mzi.ljdbcimn.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication/11/02/da/mzi.ljdbcimn.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "Smith's THE WEALTH OF NATIONS was the first comprehensive treatment of political economy.  Originally delivered in the form of lectures at Glasgow, the book's publication in 1776 co-incided with America's Declaration of Independence. These volumes include Smith's assessment of the mercantile system, his advocacy of the freedom of commerce and industry, and his famous prophecy that \"America will be one of the foremost nations of the world\".",
   "epub_desc": "",
   "best_sim": 0.998
@@ -6130,6 +6178,18 @@
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": 0.866
+ },
+ {
+  "id": "the-writing-life-annie-dillard-unknown",
+  "title": "The-Writing-Life-Annie Dillard",
+  "author": "Unknown",
+  "decision": "matched apple (sim 0.907)",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/9f/ae/06/9fae06a7-32df-bf5e-777c-9d1f2437a5e3/9780061863820.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "\"For nonwriters, it is a glimpse into the trials and satisfactions of a life spent with words. For writers, it is a warm, rambling, conversation with a stimulating and extraordinarily talented colleague.\" —  Chicago Tribune     From Pulitzer Prize-winning Annie Dillard, a collection of essays on writing that illuminates the dedication and daring that characterizes a writer's life.   In these short essays, Annie Dillard—the author of  Pilgrim at Tinker Creek  and  An American Childhood —illuminates the dedication, absurdity, and daring that characterize the existence of a writer. A moving account of Dillard’s own experiences with the creative process while writing her works,  The Writing Life  offers deep insight into one of the most mysterious professions.  With profound insight and startling imagery, this essential work of literary nonfiction confronts the paradoxes of a writer’s work.  The Writer’s Discipline:  Dillard explores the daily commitment required to face the blank page, from the practical necessity of a schedule to the metaphysical terror of a single sentence. Artistic Sacrifice:  Learn why the part a writer must often jettison is not only the best-written, but the very passage that was to have been the point. A Philosophy of Writing:  Through unforgettable metaphors—from a stunt pilot carving the air to a typewriter erupting in flames—Dillard builds a powerful case for what it means to live a life in words. Inspiration for Writers:  A profound and deeply honest companion for anyone who has wrestled with the absurd, noble, and necessary task of making art.",
+  "epub_desc": "<P>Annie Dillard has written eleven books, including the memoir of her parents, An American Childhood; the Northwest pioneer epic The Living; and the nonfiction narrative Pilgrim at Tinker Creek. A gregarious recluse, she is a member of the American Academy of Arts and Letters.",
+  "best_sim": 0.907
  },
  {
   "id": "qntm-there-is-no-antimemetics-di-unknown",

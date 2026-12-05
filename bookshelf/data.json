@@ -13117,7 +13117,7 @@
   "author": "Naomi Salman",
   "id": "nothing-but-the-rain-naomi-salman",
   "category": "Fiction & Non-Fiction",
-  "cover_url": "https://covers.openlibrary.org/b/id/13331143-L.jpg",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/d5/02/a5/d502a56b-034f-fab2-5db4-dd36a2002ebc/9781250849816.jpg/1000x1000bb.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -13135,7 +13135,9 @@
    "Fiction & Non-Fiction"
   ],
   "is_fun_pick": true,
-  "enriched": "2026-12-04"
+  "enriched": "2026-12-04",
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "nothing-lasts-forever-jerry-roderick-thorp",
@@ -19405,7 +19407,7 @@
   "author": "Matthieu Simard",
   "id": "the-country-will-bring-us-no-peace-matthieu-simard",
   "category": "Fiction & Non-Fiction",
-  "cover_url": "",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/71/82/b4/7182b46f-927b-c667-29ff-6ae9fc676ddb/9781770566125.jpg/1000x1000bb.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -19423,7 +19425,9 @@
    "Fiction & Non-Fiction"
   ],
   "is_fun_pick": true,
-  "enriched": "2026-12-04"
+  "enriched": "2026-12-04",
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-courage-to-be-disliked-ichiro-kishimi",
@@ -20123,7 +20127,7 @@
   "author": "Olga Ravn",
   "id": "the-employees-olga-ravn",
   "category": "Fiction & Non-Fiction",
-  "cover_url": "",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ef/9b/93/ef9b93a5-982d-3297-912a-929f3b9f8cfa/9780811231367.jpg/1000x1000bb.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -20141,7 +20145,9 @@
    "Fiction & Non-Fiction"
   ],
   "is_fun_pick": true,
-  "enriched": "2026-12-04"
+  "enriched": "2026-12-04",
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "the-experience-machine-andy-clark",
@@ -23015,7 +23021,7 @@
   "author": "Angel Bonomini",
   "id": "the-novices-of-lerna-angel-bonomini",
   "category": "Fiction & Non-Fiction",
-  "cover_url": "",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/45/de/73/45de7366-b1a2-2c5e-3ff9-a52efe381320/9781945492907.jpg/1000x1000bb.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -23033,7 +23039,9 @@
    "Fiction & Non-Fiction"
   ],
   "is_fun_pick": true,
-  "enriched": "2026-12-04"
+  "enriched": "2026-12-04",
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "ryan-holiday-the-obstacle-is-the-way",
@@ -25427,7 +25435,7 @@
   "author": "Unknown",
   "id": "the-writing-life-annie-dillard-unknown",
   "category": "Fiction & Non-Fiction",
-  "cover_url": "",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/9f/ae/06/9fae06a7-32df-bf5e-777c-9d1f2437a5e3/9780061863820.jpg/1000x1000bb.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -25445,7 +25453,9 @@
    "Fiction & Non-Fiction"
   ],
   "is_fun_pick": true,
-  "enriched": "2026-12-04"
+  "enriched": "2026-12-04",
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "qntm-there-is-no-antimemetics-di-unknown",
