@@ -31555,5 +31555,29 @@
     "sim": 1.0
    }
   ]
+ },
+ "1e2ShlvWrz2X2gYxPWA-LkZK8PRTaQBtv": {
+  "id": "the-case-of-literature-arne-hocker",
+  "drive_id": "1e2ShlvWrz2X2gYxPWA-LkZK8PRTaQBtv",
+  "title": "The Case of Literature",
+  "author": "Arne Hocker",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": [
+   {
+    "src": "apple",
+    "title": "The Case of Literature",
+    "author": "Arne Höcker",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/f4/a0/6d/f4a06d94-ef03-3d71-4c36-5d239876571a/9781501749377.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/f4/a0/6d/f4a06d94-ef03-3d71-4c36-5d239876571a/9781501749377.jpg/1000x1000bb.jpg",
+    "desc": "In  The Case of Literature , Arne Höcker offers a radical reassessment of the modern European literary canon. His reinterpretations of Goethe, Schiller, Büchner, Döblin, Musil, and Kafka show how literary and scientific narratives have determined each other over the past three centuries, and he argues that modern literature not only contributed to the development of the human sciences but also established itself as the privileged medium for a modern style of case-based reasoning.   The Case of Literature  deftly traces the role of narrative fiction in relation to the scientific knowledge of the individual from eighteenth-century psychology and pedagogy to nineteenth-century sexology and criminology to twentieth-century psychoanalysis. Höcker demonstrates how modern authors consciously engaged casuistic forms of writing to arrive at new understandings of literary discourse that correspond to major historical transformations in the function of fiction. He argues for the centrality of literature to changes in the conceptions of psychological knowledge production around 1800; legal responsibility and institutionalized forms of decision-making throughout the nineteenth century; and literature's own realist demands in the early twentieth century.",
+    "w": 400,
+    "h": 600,
+    "sim": 0.135
+   }
+  ]
  }
 }
