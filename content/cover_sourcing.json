@@ -2220,6 +2220,18 @@
   "best_sim": 0.947
  },
  {
+  "id": "i-who-have-never-known-men-jacqueline-hapman",
+  "title": "I Who Have Never Known Men",
+  "author": "Jacqueline Hapman",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/1d-ojEdMmg0aQiQ3edhdfXmhZmJVLZ1Rr.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "<p><b>A haunting, heartbreaking post-apocalyptic tale of female friendship and intimacy.</b></p><p><b>'A small miracle' <i>The New York Times</i></b></p><p><i>'For a very long time, the days went by, each just like the day before, then I began to think, and everything changed'</i></p><p>Deep underground, thirty-nine women live imprisoned in a cage. Watched over by guards, the women have no memory of how they got there, no notion of time, and only vague recollection of their lives before. </p><p>As the burn of electric light merges day into night and numberless years pass, a young girl - the fortieth prisoner - sits alone and outcast in the corner. Soon she will show herself to be the key to the others' escape and survival in the strange world that awaits them above ground.</p><p><b>WITH A NEW INTRODUCTION BY SOPHIE MACKINTOSH, MAN BOOKER PRIZE-LONGLISTED AUTHOR OF THE WATER CURE</b></p>",
+  "best_sim": -1
+ },
+ {
   "id": "kara-kennedy-i-will-never-leave-you",
   "title": "I Will Never Leave You",
   "author": "Kara Kennedy",
@@ -3196,9 +3208,9 @@
   "title": "Nothing but the Rain",
   "author": "Naomi Salman",
   "decision": "matched apple (sim 0.993)",
-  "old": "https://covers.openlibrary.org/b/id/13331143-L.jpg",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/d5/02/a5/d502a56b-034f-fab2-5db4-dd36a2002ebc/9781250849816.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication112/v4/d5/02/a5/d502a56b-034f-fab2-5db4-dd36a2002ebc/9781250849816.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "A sleepy little town discovers its memories have become part of the water cycle in Naomi Salman's debut novella,  Nothing but the Rain .    The rain in Aloisville is never-ending, and no one can remember when it started. There’s not much they can remember. With every drop that hits their skin, a bit of memory is washed away. Stay too long in the wet, and you’ll lose everything you used to be.  By the time Laverne begins keeping a journal, the small town she calls home has been irreparably changed. Every drop of water is dangerous, from leaky faucets to the near-constant rainfall, and a careless trip outside can mean a life down the drain. With mysterious forces preventing escape, calls for rebellion seem to be on every resident’s lips. But Laverne has no interest in fighting. She has no interest in rebellion. She just wants to survive.  At the Publisher's request, this title is being sold without Digital Rights Management Software (DRM) applied.",
   "epub_desc": "<p><i>A sleepy little town discovers its memories have become part of the water cycle in Naomi Salman's debut novella, </i>Nothing but the Rain<i>. </i><br>The rain in Aloisville is never-ending, and no one can remember when it started. There's not much they can remember. With every drop that hits their skin, a bit of memory is washed away. Stay too long in the wet, and you'll lose everything you used to be.<br>By the time Laverne begins keeping a journal, the small town she calls home has been irreparably changed. Every drop of water is dangerous, from leaky faucets to the near-constant rainfall, and a careless trip outside can mean a life down the drain. With mysterious forces preventing escape, calls for rebellion seem to be on every resident's lips. But Laverne has no interest in fighting. She has no interest in rebellion. She just wants to survive.<br>At the Publisher's request, this title is being sold without Digital Rights Management Software (DRM) applied.</p>",
   "best_sim": 0.993
@@ -4644,6 +4656,18 @@
   "best_sim": 0.628
  },
  {
+  "id": "the-case-of-literature-arne-hocker",
+  "title": "The Case of Literature",
+  "author": "Arne Hocker",
+  "decision": "apple right book",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/f4/a0/6d/f4a06d94-ef03-3d71-4c36-5d239876571a/9781501749377.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "In  The Case of Literature , Arne Höcker offers a radical reassessment of the modern European literary canon. His reinterpretations of Goethe, Schiller, Büchner, Döblin, Musil, and Kafka show how literary and scientific narratives have determined each other over the past three centuries, and he argues that modern literature not only contributed to the development of the human sciences but also established itself as the privileged medium for a modern style of case-based reasoning.   The Case of Literature  deftly traces the role of narrative fiction in relation to the scientific knowledge of the individual from eighteenth-century psychology and pedagogy to nineteenth-century sexology and criminology to twentieth-century psychoanalysis. Höcker demonstrates how modern authors consciously engaged casuistic forms of writing to arrive at new understandings of literary discourse that correspond to major historical transformations in the function of fiction. He argues for the centrality of literature to changes in the conceptions of psychological knowledge production around 1800; legal responsibility and institutionalized forms of decision-making throughout the nineteenth century; and literature's own realist demands in the early twentieth century.",
+  "epub_desc": "",
+  "best_sim": 0.135
+ },
+ {
   "id": "the-cold-start-problem-andrew-chen",
   "title": "The Cold Start Problem",
   "author": "Andrew Chen",
@@ -4720,9 +4744,9 @@
   "title": "The Country Will Bring Us No Peace",
   "author": "Matthieu Simard",
   "decision": "matched apple (sim 0.999)",
-  "old": "",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/71/82/b4/7182b46f-927b-c667-29ff-6ae9fc676ddb/9781770566125.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/71/82/b4/7182b46f-927b-c667-29ff-6ae9fc676ddb/9781770566125.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "ONE OF  BOOK RIOT 'S \"20 MUST-READ HORROR BOOKS YOU'VE NEVER HEARD OF\"   Simon and Marie can’t seem to have a baby. And so they flee the city for an idyllic village, where things will certainly be better. But the town is gloomy, even hostile -- things haven’t been the same since the factory closed down and a broadcast antenna was erected. Now there are no birds singing, and people have started disappearing.",
   "epub_desc": "<p>Simon and Marie can't seem to have a baby. And so they flee the city for an idyllic village, where things will certainly be better. But the town is gloomy, even hostile &#8212; things haven't been the same since the factory closed down and a broadcast antenna was erected. Now there are no birds singing, and people have started disappearing.</p>",
   "best_sim": 0.999
@@ -4912,12 +4936,36 @@
   "title": "The Employees",
   "author": "Olga Ravn",
   "decision": "matched apple (sim 1.0)",
-  "old": "",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ef/9b/93/ef9b93a5-982d-3297-912a-929f3b9f8cfa/9780811231367.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/ef/9b/93/ef9b93a5-982d-3297-912a-929f3b9f8cfa/9780811231367.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "Shortlisted for the International Booker prize and the Ursula K. Le Guin Prize,&#xa0;The Employees reshuffles a sci-fi voyage into a riotously original existential nightmare  Longlisted for the 2022 National Book Award \nFunny and doom-drenched, The Employees chronicles the fate of the Six-Thousand Ship. The human and humanoid crew members complain about their daily tasks in a series of staff reports and memos. When the ship takes on a number of strange objects from the planet New Discovery, the crew becomes strangely and deeply attached to them, even as tensions boil toward mutiny, especially among the humanoids.\n Olga Ravn’s prose is chilling, crackling, exhilarating, and foreboding. The Employees probes into what makes us human, while delivering a hilariously stinging critique of life governed by the logic of productivity.&#xa0;It was shortlisted for the the Ursula K. Le Guin Prize.&#xa0;",
   "epub_desc": "<p><strong><strong>Shortlisted for the International Booker prize and the Ursula K. Le Guin Prize, The Employees reshuffles a sci-fi voyage into a riotously original existential nightmare</strong></strong></p><p><strong>Longlisted for the 2022 National Book Award</strong></p>Funny and doom-drenched, The Employees chronicles the fate of the Six-Thousand Ship. The human and humanoid crew members complain about their daily tasks in a series of staff reports and memos. When the ship takes on a number of strange objects from the planet New Discovery, the crew becomes strangely and deeply attached to them, even as tensions boil toward mutiny, especially among the humanoids.<p>Olga Ravn's prose is chilling, crackling, exhilarating, and foreboding. The Employees probes into what makes us human, while delivering a hilariously stinging critique of life governed by the logic of productivity. It was shortlisted for the the Ursula K. Le Guin Prize. </p>",
   "best_sim": 1.0
+ },
+ {
+  "id": "the-end-of-everything-m-john-harrison",
+  "title": "The End of Everything",
+  "author": "M John Harrison",
+  "decision": "matched openlibrary-isbn (sim 0.993)",
+  "old": "",
+  "new": "https://covers.openlibrary.org/b/isbn/9781800812949-L.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": 0.993
+ },
+ {
+  "id": "the-essential-goethe-johann-wolfgang-von-goethe",
+  "title": "The Essential Goethe",
+  "author": "Johann Wolfgang von Goethe",
+  "decision": "matched apple (sim 0.999)",
+  "old": "https://covers.openlibrary.org/b/id/8489023-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/f5/40/3d/f5403d59-3157-9e75-9fac-47a363741e81/9781400874255.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "The most comprehensive one-volume collection of Goethe's writings ever published in English    The Essential Goethe  is the most comprehensive and representative one-volume collection of Goethe's writings ever published in English. It provides English-language readers easier access than ever before to the widest range of work by one of the greatest writers in world history. Goethe’s work as playwright, poet, novelist, and autobiographer is fully represented. In addition to the works for which he is most famous, including  Faust Part I  and the lyric poems, the volume features important literary works that are rarely published in English—including the dramas  Egmont ,  Iphigenia in Tauris , and  Torquato Tasso  and the bildungsroman  Wilhelm Meister’s Apprenticeship , a foundational work in the history of the novel. The volume also offers a selection of Goethe’s essays on the arts, philosophy, and science, which give access to the thought of a polymath unrivalled in the modern world. Primarily drawn from Princeton’s authoritative twelve-volume Goethe edition, the translations are highly readable and reliable modern versions by scholars of Goethe. The volume also features an extensive introduction to Goethe’s life and works by volume editor Matthew Bell.  Includes: Selected poemsFour complete dramas:  Faust Part I, Egmont, Iphigenia in Tauris , and  Torquato Tasso The complete novel  Wilhelm Meister’s Apprenticeship A selection from the travel journal  Italian Journey Selected essays on art and literatureSelected essays on philosophy and scienceAn extensive introduction to Goethe’s life and worksA chronology of Goethe’s life and timesA note on the texts and translations",
+  "epub_desc": "",
+  "best_sim": 0.999
  },
  {
   "id": "the-experience-machine-andy-clark",
@@ -5572,9 +5620,9 @@
   "title": "The Novices of Lerna",
   "author": "Angel Bonomini",
   "decision": "matched apple (sim 1.0)",
-  "old": "",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/45/de/73/45de7366-b1a2-2c5e-3ff9-a52efe381320/9781945492907.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication126/v4/45/de/73/45de7366-b1a2-2c5e-3ff9-a52efe381320/9781945492907.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "The Novices of Lerna &#xa0;introduces the enigmatic fictions of Ángel Bonomini to English readers for the first time. Shot through with wry humor and tender absurdity, these meditations on identity, surveillance, and isolation remain eerily prescient.  The collection’s central novella follows Ramón Beltra, an unambitious scholar who&#xa0;receives a mysterious invitation to a lucrative six-month fellowship at the University of Lerna in Switzerland. After he reluctantly complies with the unusual qualifying paperwork requiring several pages of detailed measurements and photographs of his entire body, Beltra soon finds himself in the deserted university town of Lerna, together with twenty-three other “novices” subject to the same undisclosed project—all of them doppelgangers of Beltra himself. At first, Beltra is the only one to bristle at the school’s dizzying array of rules and regulations, but this all changes with the onset of an uncontrollable epidemic, and the fellows begin dying off one by one...  An overlooked master of Argentine fantastic literature, Ángel Bonomini garnered praise among peers and contemporaries like Jorge Luis Borges and Adolfo Bioy Casares, before slipping mysteriously into obscurity. Born in Buenos Aires in 1929, Bonomini was forty-three years old in 1972 when he published&#xa0; The Novices of Lerna , the first of four books of short stories he released before his death at age sixty-four.",
   "epub_desc": "<p><i>The Novices of Lerna</i> introduces the enigmatic fictions of &#193;ngel Bonomini to English readers for the first time. Shot through with wry humor and tender absurdity, these meditations on identity, surveillance, and isolation remain eerily prescient.</p><p>The collection's central novella follows Ram&#243;n Beltra, an unambitious scholar who receives a mysterious invitation to a lucrative six-month fellowship at the University of Lerna in Switzerland. After he reluctantly complies with the unusual qualifying paperwork requiring several pages of detailed measurements and photographs of his entire body, Beltra soon finds himself in the deserted university town of Lerna, together with twenty-three other \"novices\" subject to the same undisclosed project&#8212;all of them doppelgangers of Beltra himself. At first, Beltra is the only one to bristle at the school's dizzying array of rules and regulations, but this all changes with the onset of an uncontrollable epidemic, and...",
   "best_sim": 1.0
@@ -6132,6 +6180,18 @@
   "best_sim": 0.429
  },
  {
+  "id": "the-wax-child-olga-ravn",
+  "title": "The Wax Child",
+  "author": "Olga Ravn",
+  "decision": "matched apple (sim 0.995)",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/90/82/56/9082560f-8d70-f776-3696-9bb43e35551a/9780811238847.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "An astounding, haunting tale of accused witches—a book of sorcery itself—from the celebrated author of The Employees and My Work  LONGLISTED FOR THE INTERNATIONAL BOOKER PRIZE 2026  SHORTLISTED FOR THE NBCC GREGG BARRIOS BOOK IN TRANSLATION PRIZE  In seventeenth-century Denmark, Christenze Kruckow, an unmarried noblewoman, is accused of witchcraft. She and several other women are rumored to be possessed by the Devil, who has come to them in the form of a tall headless man who gives them dark powers: they can steal people's happiness, they have performed unchristian acts, and they can cause pestilence or death. They are all in danger of the stake.  The Wax Child, narrated by a wax doll created by Christenze Kruckow, is an unsettling horror story about brutality and power, nature and witchcraft, set in the fragile communities of premodern Europe.  Deeply researched and steeped in visceral, atmospheric detail, The Wax Child is based on a series of real witchcraft trials that took place in Northern Jutland in the seventeenth century. Full of lush storytelling and alarmingly rich imagination, Olga Ravn also weaves in quotes from original sources such as letters, magical spells and manuals, court documents, and Scandinavian grimoires.",
+  "epub_desc": "<p><strong>An astounding, haunting tale of accused witches&#8212;a book of sorcery itself&#8212;from the celebrated author of The Employees and My Work</strong></p><p>In seventeenth-century Denmark, Christenze Kruckow, an unmarried noblewoman, is accused of witchcraft. She and several other women are rumored to be possessed by the Devil, who has come to them in the form of a tall headless man who gives them dark powers: they can steal people's happiness, they have performed unchristian acts, and they can cause pestilence or death. They are all in danger of the stake.</p><p>The Wax Child, narrated by a wax doll created by Christenze Kruckow, is an unsettling horror story about brutality and power, nature and witchcraft, set in the fragile communities of premodern Europe.</p><p>Deeply researched and steeped in visceral, atmospheric detail, The Wax Child is based on a series of real witchcraft trials that took place in Northern Jutland in the seventeenth century. Full of lush...",
+  "best_sim": 0.995
+ },
+ {
   "id": "the-wealth-of-nations-books-i-iii-adam-smith",
   "title": "The Wealth of Nations Books I-III",
   "author": "Adam Smith",
@@ -6184,9 +6244,9 @@
   "title": "The-Writing-Life-Annie Dillard",
   "author": "Unknown",
   "decision": "matched apple (sim 0.907)",
-  "old": "",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/9f/ae/06/9fae06a7-32df-bf5e-777c-9d1f2437a5e3/9780061863820.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/9f/ae/06/9fae06a7-32df-bf5e-777c-9d1f2437a5e3/9780061863820.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "\"For nonwriters, it is a glimpse into the trials and satisfactions of a life spent with words. For writers, it is a warm, rambling, conversation with a stimulating and extraordinarily talented colleague.\" —  Chicago Tribune     From Pulitzer Prize-winning Annie Dillard, a collection of essays on writing that illuminates the dedication and daring that characterizes a writer's life.   In these short essays, Annie Dillard—the author of  Pilgrim at Tinker Creek  and  An American Childhood —illuminates the dedication, absurdity, and daring that characterize the existence of a writer. A moving account of Dillard’s own experiences with the creative process while writing her works,  The Writing Life  offers deep insight into one of the most mysterious professions.  With profound insight and startling imagery, this essential work of literary nonfiction confronts the paradoxes of a writer’s work.  The Writer’s Discipline:  Dillard explores the daily commitment required to face the blank page, from the practical necessity of a schedule to the metaphysical terror of a single sentence. Artistic Sacrifice:  Learn why the part a writer must often jettison is not only the best-written, but the very passage that was to have been the point. A Philosophy of Writing:  Through unforgettable metaphors—from a stunt pilot carving the air to a typewriter erupting in flames—Dillard builds a powerful case for what it means to live a life in words. Inspiration for Writers:  A profound and deeply honest companion for anyone who has wrestled with the absurd, noble, and necessary task of making art.",
   "epub_desc": "<P>Annie Dillard has written eleven books, including the memoir of her parents, An American Childhood; the Northwest pioneer epic The Living; and the nonfiction narrative Pilgrim at Tinker Creek. A gregarious recluse, she is a member of the American Academy of Arts and Letters.",
   "best_sim": 0.907

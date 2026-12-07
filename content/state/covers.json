@@ -31579,5 +31579,116 @@
     "sim": 0.135
    }
   ]
+ },
+ "1AUK7YZndaAx6lTuDnpvhfhlkSvRYioj_": {
+  "id": "the-end-of-everything-m-john-harrison",
+  "drive_id": "1AUK7YZndaAx6lTuDnpvhfhlkSvRYioj_",
+  "title": "The End of Everything",
+  "author": "M John Harrison",
+  "format": "EPUB",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": "9781800812949",
+  "epub_desc": "",
+  "candidates": [
+   {
+    "src": "apple",
+    "title": "The End of Everything (Booker Prize Winner)",
+    "author": "M. John Harrison",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/00/0c/ac/000caca4-ea69-8b7e-416a-e9951a6ad9c2/9798217438679.d.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/00/0c/ac/000caca4-ea69-8b7e-416a-e9951a6ad9c2/9798217438679.d.jpg/1000x1000bb.jpg",
+    "desc": "WINNER OF THE 2026 BOOKER PRIZE A  NEW YORK TIMES  BESTSELLER A  NEW YORK TIMES  TOP 100 BOOKS OF 2026   NAMED A BEST BOOK OF THE YEAR BY NPR,  FINANCIAL TIMES, THE ECONOMIST,  AND MORE    \"A “thoroughly original, masterly” ( New York Times Book Review ) post-apocalyptic adventure, and a formidable exploration of what it means to be human in a shifting world, from \"one of the very great writers alive today.\" (China Miéville)  \"A masterpiece. One of the most ecstatic experiences of my reading life.\" —Patricia Lockwood  \"A book not just about everything but about now.” —Booker Prize Judge citation  \"I don't think I'll read a better book this year, perhaps decade.\"— Observer  (UK)   Phillip Tennent makes his living at the tideline, collecting artifacts that wash up from the Channel. It's been years since the crisis changed everything, but its exact nature remains obscure. Government barely functions, the seas are full of new creatures, an entire continent has been mislaid. It feels like the end.  Now Phillip has fished out of the water an object he can't keep. A creature that keeps changing. An artifact he must take inland, before it destroys everything he thinks he knows.  The End of Everything  is a slyly satirical and unsettling post-apocalyptic adventure into the limits of human understanding, from the peerless master of contemporary fiction.",
+    "w": 406,
+    "h": 600,
+    "sim": 0.546
+   },
+   {
+    "src": "openlibrary-isbn",
+    "cmp": "https://covers.openlibrary.org/b/isbn/9781800812949-L.jpg?default=false",
+    "url": "https://covers.openlibrary.org/b/isbn/9781800812949-L.jpg",
+    "desc": "",
+    "w": 311,
+    "h": 500,
+    "sim": 0.993
+   }
+  ]
+ },
+ "1YDV12f3mgSIeMgTVnUVe_lSwsLwPL2ys": {
+  "id": "the-essential-goethe-johann-wolfgang-von-goethe",
+  "drive_id": "1YDV12f3mgSIeMgTVnUVe_lSwsLwPL2ys",
+  "title": "The Essential Goethe",
+  "author": "Johann Wolfgang von Goethe",
+  "format": "EPUB",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": "9780691162904",
+  "epub_desc": "",
+  "candidates": [
+   {
+    "src": "apple",
+    "title": "The Essential Goethe",
+    "author": "Johann Wolfgang von Goethe & Matthew Bell",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/f5/40/3d/f5403d59-3157-9e75-9fac-47a363741e81/9781400874255.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/f5/40/3d/f5403d59-3157-9e75-9fac-47a363741e81/9781400874255.jpg/1000x1000bb.jpg",
+    "desc": "The most comprehensive one-volume collection of Goethe's writings ever published in English    The Essential Goethe  is the most comprehensive and representative one-volume collection of Goethe's writings ever published in English. It provides English-language readers easier access than ever before to the widest range of work by one of the greatest writers in world history. Goethe’s work as playwright, poet, novelist, and autobiographer is fully represented. In addition to the works for which he is most famous, including  Faust Part I  and the lyric poems, the volume features important literary works that are rarely published in English—including the dramas  Egmont ,  Iphigenia in Tauris , and  Torquato Tasso  and the bildungsroman  Wilhelm Meister’s Apprenticeship , a foundational work in the history of the novel. The volume also offers a selection of Goethe’s essays on the arts, philosophy, and science, which give access to the thought of a polymath unrivalled in the modern world. Primarily drawn from Princeton’s authoritative twelve-volume Goethe edition, the translations are highly readable and reliable modern versions by scholars of Goethe. The volume also features an extensive introduction to Goethe’s life and works by volume editor Matthew Bell.  Includes: Selected poemsFour complete dramas:  Faust Part I, Egmont, Iphigenia in Tauris , and  Torquato Tasso The complete novel  Wilhelm Meister’s Apprenticeship A selection from the travel journal  Italian Journey Selected essays on art and literatureSelected essays on philosophy and scienceAn extensive introduction to Goethe’s life and worksA chronology of Goethe’s life and timesA note on the texts and translations",
+    "w": 403,
+    "h": 600,
+    "sim": 0.999
+   },
+   {
+    "src": "openlibrary-isbn",
+    "cmp": "https://covers.openlibrary.org/b/isbn/9780691162904-L.jpg?default=false",
+    "url": "https://covers.openlibrary.org/b/isbn/9780691162904-L.jpg",
+    "desc": "",
+    "w": 336,
+    "h": 500,
+    "sim": 0.998
+   },
+   {
+    "src": "current",
+    "cmp": "https://covers.openlibrary.org/b/id/8489023-L.jpg",
+    "url": "https://covers.openlibrary.org/b/id/8489023-L.jpg",
+    "desc": "",
+    "w": 336,
+    "h": 500,
+    "sim": 0.998
+   }
+  ]
+ },
+ "1jPRxvuW6WiczEf15J8xPdLI_lQZxc4WL": {
+  "id": "the-wax-child-olga-ravn",
+  "drive_id": "1jPRxvuW6WiczEf15J8xPdLI_lQZxc4WL",
+  "title": "The Wax Child",
+  "author": "Olga Ravn",
+  "format": "EPUB",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": "9780811238847",
+  "epub_desc": "<p><strong>An astounding, haunting tale of accused witches&#8212;a book of sorcery itself&#8212;from the celebrated author of The Employees and My Work</strong></p><p>In seventeenth-century Denmark, Christenze Kruckow, an unmarried noblewoman, is accused of witchcraft. She and several other women are rumored to be possessed by the Devil, who has come to them in the form of a tall headless man who gives them dark powers: they can steal people's happiness, they have performed unchristian acts, and they can cause pestilence or death. They are all in danger of the stake.</p><p>The Wax Child, narrated by a wax doll created by Christenze Kruckow, is an unsettling horror story about brutality and power, nature and witchcraft, set in the fragile communities of premodern Europe.</p><p>Deeply researched and steeped in visceral, atmospheric detail, The Wax Child is based on a series of real witchcraft trials that took place in Northern Jutland in the seventeenth century. Full of lush...",
+  "candidates": [
+   {
+    "src": "apple",
+    "title": "The Wax Child",
+    "author": "Olga Ravn & Martin Aitken",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/90/82/56/9082560f-8d70-f776-3696-9bb43e35551a/9780811238847.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/90/82/56/9082560f-8d70-f776-3696-9bb43e35551a/9780811238847.jpg/1000x1000bb.jpg",
+    "desc": "An astounding, haunting tale of accused witches—a book of sorcery itself—from the celebrated author of The Employees and My Work  LONGLISTED FOR THE INTERNATIONAL BOOKER PRIZE 2026  SHORTLISTED FOR THE NBCC GREGG BARRIOS BOOK IN TRANSLATION PRIZE  In seventeenth-century Denmark, Christenze Kruckow, an unmarried noblewoman, is accused of witchcraft. She and several other women are rumored to be possessed by the Devil, who has come to them in the form of a tall headless man who gives them dark powers: they can steal people's happiness, they have performed unchristian acts, and they can cause pestilence or death. They are all in danger of the stake.  The Wax Child, narrated by a wax doll created by Christenze Kruckow, is an unsettling horror story about brutality and power, nature and witchcraft, set in the fragile communities of premodern Europe.  Deeply researched and steeped in visceral, atmospheric detail, The Wax Child is based on a series of real witchcraft trials that took place in Northern Jutland in the seventeenth century. Full of lush storytelling and alarmingly rich imagination, Olga Ravn also weaves in quotes from original sources such as letters, magical spells and manuals, court documents, and Scandinavian grimoires.",
+    "w": 378,
+    "h": 600,
+    "sim": 0.995
+   }
+  ]
+ },
+ "1d-ojEdMmg0aQiQ3edhdfXmhZmJVLZ1Rr": {
+  "id": "i-who-have-never-known-men-jacqueline-hapman",
+  "drive_id": "1d-ojEdMmg0aQiQ3edhdfXmhZmJVLZ1Rr",
+  "title": "I Who Have Never Known Men",
+  "author": "Jacqueline Hapman",
+  "format": "EPUB",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": "9781473570801",
+  "epub_desc": "<p><b>A haunting, heartbreaking post-apocalyptic tale of female friendship and intimacy.</b></p><p><b>'A small miracle' <i>The New York Times</i></b></p><p><i>'For a very long time, the days went by, each just like the day before, then I began to think, and everything changed'</i></p><p>Deep underground, thirty-nine women live imprisoned in a cage. Watched over by guards, the women have no memory of how they got there, no notion of time, and only vague recollection of their lives before. </p><p>As the burn of electric light merges day into night and numberless years pass, a young girl - the fortieth prisoner - sits alone and outcast in the corner. Soon she will show herself to be the key to the others' escape and survival in the strange world that awaits them above ground.</p><p><b>WITH A NEW INTRODUCTION BY SOPHIE MACKINTOSH, MAN BOOKER PRIZE-LONGLISTED AUTHOR OF THE WATER CURE</b></p>",
+  "candidates": []
  }
 }
