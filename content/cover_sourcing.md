@@ -1,4 +1,4 @@
-# Cover sourcing — 2026-12-07
+# Cover sourcing — 2026-12-08
 
 Counts: apple right book: 305, file cover: 126, jacket: 30, lookup failed: 10, matched apple: 171, matched current: 36, matched openlibrary-isbn: 19, no file cover: 16
 
@@ -189,7 +189,7 @@ Counts: apple right book: 305, file cover: 126, jacket: 30, lookup failed: 10, m
 | How To Win Friends and Influence People — Dale Carnegie | apple right book | 0.455 |  |
 | Hunger — Choi Jin-young | apple right book | 0.525 |  |
 | I Am Malala — Malala Yousafzai | matched apple (sim 0.947) | 0.947 |  |
-| I Who Have Never Known Men — Jacqueline Hapman | file cover | -1 | yes |
+| I Who Have Never Known Men — Jacqueline Hapman | file cover | -1 |  |
 | I Will Never Leave You — Kara Kennedy | matched apple (sim 1.0) | 1.0 |  |
 | Ikigai: The Japanese Secret to a Long and Happy Life — Héctor García & Francesc Miralles | apple right book | 0.681 |  |
 | Image, Music, Text — Roland Barthes | file cover | 0.065 |  |
@@ -392,7 +392,7 @@ Counts: apple right book: 305, file cover: 126, jacket: 30, lookup failed: 10, m
 | The Burnout Society — Byung-Chul Han | matched apple (sim 0.99) | 0.99 |  |
 | The Bus Driver Who Wanted to Be God — Etgar Keret | matched apple (sim 0.981) | 0.981 |  |
 | The Call of Cthulhu and Other Weird Stories — H. P. Lovecraft | apple right book | 0.628 |  |
-| The Case of Literature — Arne Hocker | apple right book | 0.135 | yes |
+| The Case of Literature — Arne Hocker | apple right book | 0.135 |  |
 | The Cold Start Problem — Andrew Chen | apple right book | 0.738 |  |
 | The Coming Wave — Mustafa Suleyman | matched apple (sim 0.808) | 0.991 |  |
 | The Complete Adventures of Feluda — Satyajit Ray | file cover | -1 |  |
@@ -416,8 +416,8 @@ Counts: apple right book: 305, file cover: 126, jacket: 30, lookup failed: 10, m
 | The Electric Kool-Aid Acid Test — Tom Wolfe | apple right book | -1 |  |
 | The Elements of Style — William Strunk Jr. & E. B. White | apple right book | -1 |  |
 | The Employees — Olga Ravn | matched apple (sim 1.0) | 1.0 |  |
-| The End of Everything — M John Harrison | matched openlibrary-isbn (sim 0.993) | 0.993 | yes |
-| The Essential Goethe — Johann Wolfgang von Goethe | matched apple (sim 0.999) | 0.999 | yes |
+| The End of Everything — M John Harrison | matched openlibrary-isbn (sim 0.993) | 0.993 |  |
+| The Essential Goethe — Johann Wolfgang von Goethe | matched apple (sim 0.999) | 0.999 |  |
 | The Experience Machine — Andy Clark | apple right book | -1 |  |
 | The Facts Behind the Helsinki Roccamatios — Yann Martel | no file cover: kept current (unverified) | -1 |  |
 | The Fifth Science — Exurb1a | no file cover: kept current (unverified) | -1 |  |
@@ -519,7 +519,7 @@ Counts: apple right book: 305, file cover: 126, jacket: 30, lookup failed: 10, m
 | The Trees — Percival Everett | apple right book | 0.212 |  |
 | The Village of Eight Graves — Seishi Yokomizo | matched apple (sim 0.818) | 0.999 |  |
 | The Wandering Earth — Cixin Liu | apple right book | 0.429 |  |
-| The Wax Child — Olga Ravn | matched apple (sim 0.995) | 0.995 | yes |
+| The Wax Child — Olga Ravn | matched apple (sim 0.995) | 0.995 |  |
 | The Wealth of Nations Books I-III — Adam Smith | matched apple (sim 0.998) | 0.998 |  |
 | The Well of Ascension (Mistborn #2) — Brandon Sanderson | apple right book | 0.698 |  |
 | The Wisdom of a Broken Heart — Susan Piver | apple right book | -1 |  |
