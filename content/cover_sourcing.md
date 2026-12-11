@@ -1,6 +1,6 @@
-# Cover sourcing — 2026-12-10
+# Cover sourcing — 2026-12-11
 
-Counts: apple right book: 305, file cover: 126, jacket: 30, lookup failed: 10, matched apple: 171, matched current: 36, matched openlibrary-isbn: 19, no file cover: 16
+Counts: apple right book: 308, file cover: 128, jacket: 30, lookup failed: 10, matched apple: 171, matched current: 36, matched openlibrary-isbn: 19, no file cover: 16
 
 | Book | Decision | best sim | changed |
 |---|---|---|---|
@@ -97,6 +97,7 @@ Counts: apple right book: 305, file cover: 126, jacket: 30, lookup failed: 10, m
 | Cat's Cradle — Kurt Vonnegut | matched apple (sim 0.988) | 0.99 |  |
 | Chaos: Making a New Science — James Gleick | apple right book | -0.116 |  |
 | Chess for Zebras: Thinking Differently About Black and White — Jonathan Rowson | file cover | -0.008 |  |
+| Chocky — John Wyndham | apple right book | 0.126 | yes |
 | Choke — Chuck Palahniuk | apple right book | 0.121 |  |
 | Chronicles of a Liquid Society — Umberto Eco | apple right book | 0.294 |  |
 | Cloud Atlas — David Mitchell | apple right book | 0.063 |  |
@@ -393,6 +394,7 @@ Counts: apple right book: 305, file cover: 126, jacket: 30, lookup failed: 10, m
 | The Bus Driver Who Wanted to Be God — Etgar Keret | matched apple (sim 0.981) | 0.981 |  |
 | The Call of Cthulhu and Other Weird Stories — H. P. Lovecraft | apple right book | 0.628 |  |
 | The Case of Literature — Arne Hocker | apple right book | 0.135 |  |
+| The Chrysalids — John Wyndham | apple right book | 0.298 | yes |
 | The Cold Start Problem — Andrew Chen | apple right book | 0.738 |  |
 | The Coming Wave — Mustafa Suleyman | matched apple (sim 0.808) | 0.991 |  |
 | The Complete Adventures of Feluda — Satyajit Ray | file cover | -1 |  |
@@ -462,6 +464,7 @@ Counts: apple right book: 305, file cover: 126, jacket: 30, lookup failed: 10, m
 | The Master and Margarita — Mikhail Bulgakov | apple right book | 0.113 |  |
 | The Meaning of Hitler — Sebastian Haffner | matched apple (sim 0.913) | 0.913 |  |
 | The Middle Passage: From Misery to Meaning in Midlife — James Hollis | file cover | -0.195 |  |
+| The Midwich Cuckoos — John Wyndham | apple right book | -1 | yes |
 | The Mindfulness Prescription for Adult ADHD — Lidia Zylowska & Daniel Siegel | matched apple (sim 0.954) | 0.954 |  |
 | The Mist — Stephen King | apple right book | 0.229 |  |
 | The Mother — Natalia Ginzburg | no file cover: kept current (unverified) | -1 |  |
@@ -499,6 +502,7 @@ Counts: apple right book: 305, file cover: 126, jacket: 30, lookup failed: 10, m
 | The Satanic Verses — Salman Rushdie | apple right book | -1 |  |
 | The School of Life — Alain de Botton | matched current (sim 0.922) | 0.922 |  |
 | The Science of Logic — G. W. F. Hegel | apple right book | 0.034 |  |
+| The Seeds of Time — John Wyndham | file cover | 0.055 | yes |
 | The Seven Deaths of Evelyn Hardcastle — Stuart Turton | file cover | 0.452 |  |
 | The Seven Good Years — Etgar Keret | apple right book | 0.416 |  |
 | The Seven Principles for Making Marriage Work — John Gottman | matched apple (sim 0.998) | 0.998 |  |
@@ -604,6 +608,7 @@ Counts: apple right book: 305, file cover: 126, jacket: 30, lookup failed: 10, m
 | HBR on Strategic Marketing — Harvard Business Review | no file cover: kept current (unverified) | 0.0 |  |
 | Product-Market Fit — Harvard Innovation Labs | lookup failed: kept current | -1 |  |
 | A Self-Help Guide for Copywriters — Dan Nelken | matched apple (sim 0.984) | 0.984 |  |
+| All Articles into a Marketing Book — Unknown | file cover | -1 | yes |
 | Atomic Design — Brad Frost | file cover | 0.121 |  |
 | Build: An Unorthodox Guide to Making Things Worth Making — Tony Fadell | apple right book | -1 |  |
 | Building a StoryBrand — Donald Miller | apple right book | 0.295 |  |
