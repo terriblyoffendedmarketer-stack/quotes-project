@@ -728,7 +728,7 @@
         delete edits[bookId].cover_source; delete edits[bookId].pitch_source;
         storeEdits(edits);
       }
-      const q = syncQueue(); q[bookId] = Object.assign(q[bookId] || {}, fields); setSyncQueue(q);
+      const q = syncQueue(); q[bookId] = Object.assign(q[bookId] || {}, fields); setSyncQueue(q); updateSyncLinks();
       if (!ghToken()) { showToast(`${label} — saved on this device. Turn on “Save fixes to all devices” to fix it at the source.`); return; }
       showToast(`${label} — saving for all devices…`);
       try { await flushSync(); showToast(`${label} — saved for all devices ✓ (live in ~2 min)`); }
@@ -756,12 +756,19 @@
         Object.keys(arch).forEach(id => { q[id] = Object.assign(q[id] || {}, { archived: !!arch[id] }); }); } catch (e) {}
       setSyncQueue(q);
       showToast("Checking the key…");
-      flushSync().then(n => showToast(n ? `Key works ✓ — sent ${n} earlier fix${n > 1 ? "es" : ""} to all devices.` : "Key saved ✓ — fixes will now show on every device."))
+      flushSync().then(n => { updateSyncLinks(); showToast(n ? `Key works ✓ — sent ${n} earlier fix${n > 1 ? "es" : ""} to all devices.` : "Key saved ✓ — fixes will now show on every device."); })
         .catch(e => showToast(e.message === "key" ? "GitHub refused that key — check repo access + Contents: Read and write." : "Saved the key; couldn't reach GitHub right now, will retry."));
       updateSyncLinks();
     }
+    // Shown on every book page (not only inside the edit screens, where nobody found it). Without a key it
+    // also says how many fixes made on this device are still waiting to reach the other devices.
+    function syncLinkLabel() {
+      if (ghToken()) return "☁️ Fixes save to all devices ✓";
+      const n = Object.keys(syncQueue()).length;
+      return n ? `☁️ Save fixes to all devices (${n} waiting)` : "☁️ Save fixes to all devices";
+    }
     function updateSyncLinks() {
-      document.querySelectorAll(".sync-link").forEach(el => { el.textContent = ghToken() ? "☁️ Fixes save to all devices ✓" : "☁️ Save fixes to all devices"; });
+      document.querySelectorAll(".sync-link").forEach(el => { el.textContent = syncLinkLabel(); });
     }
     window.addEventListener("online", () => flushSync().catch(() => {}));
     setTimeout(() => flushSync().catch(() => {}), 3000);
@@ -1563,6 +1570,7 @@
                 <span>Wrong cover?</span>
               </button>
               ${archiveButtonHtml(b, "px-3.5 py-2 bg-[var(--canvas)] border border-[var(--border)] hover:border-[var(--terracotta)] text-xs font-semibold text-[var(--text-muted)] hover:text-[var(--text-heading)] rounded-xl transition flex items-center gap-1.5")}
+              <button onclick="setupSync()" class="sync-link px-3.5 py-2 bg-[var(--canvas)] border border-[var(--border)] hover:border-[var(--terracotta)] text-xs font-semibold text-[var(--terracotta)] rounded-xl transition">${syncLinkLabel()}</button>
             </div>
           </div>
         </div>
@@ -1728,6 +1736,7 @@
                 <button onclick="openEditModal('${b.id}')" class="py-2 hover:text-[var(--text-heading)] underline-offset-2 hover:underline">✏️ Edit details</button>
                 <button onclick="quickRemoveCover('${b.id}')" class="py-2 hover:text-red-500 underline-offset-2 hover:underline">🖼️ Wrong cover?</button>
                 ${archiveButtonHtml(b, "py-2 hover:text-[var(--text-heading)] underline-offset-2 hover:underline")}
+                <button onclick="setupSync()" class="sync-link py-2 text-[var(--terracotta)] underline-offset-2 hover:underline">${syncLinkLabel()}</button>
               </div>
             </div>
           </div>
