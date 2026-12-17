@@ -642,6 +642,13 @@
     function storeEdits(e) { try { localStorage.setItem(EDITS_KEY, JSON.stringify(e)); } catch (err) {} }
     try {
       let edits = loadEdits();
+      // A device with a GitHub key has already sent every edit that's no longer queued: the published shelf now
+      // carries it (and any later fix to it, e.g. a broken cover link mended at the source), so stop overriding.
+      if (localStorage.getItem("mrc_github_token")) {
+        const queued = JSON.parse(localStorage.getItem("mrc_sync_queue") || "{}");
+        Object.keys(edits).forEach(id => { if (!(id in queued)) delete edits[id]; });
+        storeEdits(edits);
+      }
       if (!localStorage.getItem("exlibris_edits_v3")) {
         // Old saves copied EVERY field (incl. whatever synopsis was showing then, e.g. a wrong one), which would
         // pin stale text over later fixes. Only the cover was ever deliberately changed, so keep just that.
@@ -712,6 +719,7 @@
           if (!put.ok) throw new Error(put.status === 401 || put.status === 403 ? "key" : "net");
           const left = syncQueue(); ids.forEach(id => { if (JSON.stringify(left[id]) === JSON.stringify(queue[id])) delete left[id]; });
           setSyncQueue(left);
+          // Sent: keep the local copy only until the rebuilt shelf (with it) loads; then the load step above drops it.
           return ids.length;
         }
         throw new Error("net");
