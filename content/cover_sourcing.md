@@ -1,6 +1,6 @@
-# Cover sourcing — 2026-12-16
+# Cover sourcing — 2026-12-17
 
-Counts: apple right book: 308, file cover: 128, jacket: 30, lookup failed: 10, matched apple: 171, matched current: 36, matched openlibrary-isbn: 19, no file cover: 16
+Counts: apple right book: 308, file cover: 128, jacket: 30, lookup failed: 10, matched apple: 172, matched current: 36, matched openlibrary-isbn: 19, no file cover: 16
 
 | Book | Decision | best sim | changed |
 |---|---|---|---|
@@ -520,6 +520,7 @@ Counts: apple right book: 308, file cover: 128, jacket: 30, lookup failed: 10, m
 | The Ten Loves of Nishino — Hiromi Kawakami | apple right book | 0.471 |  |
 | The Thought War: Japanese Imperial Propaganda — Barak Kushner | no file cover: kept current (unverified) | -1 |  |
 | The Tipping Point — Malcolm Gladwell | matched openlibrary-isbn (sim 0.998) | 0.998 |  |
+| The Travelling Cat Chronicles — Hiro Arikawa | matched apple (sim 0.999) | 0.999 | yes |
 | The Trees — Percival Everett | apple right book | 0.212 |  |
 | The Village of Eight Graves — Seishi Yokomizo | matched apple (sim 0.818) | 0.999 |  |
 | The Wandering Earth — Cixin Liu | apple right book | 0.429 |  |

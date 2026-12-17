@@ -6192,6 +6192,18 @@
   "best_sim": 0.998
  },
  {
+  "id": "the-travelling-cat-chronicles-hiro-arikawa",
+  "title": "The Travelling Cat Chronicles",
+  "author": "Hiro Arikawa",
+  "decision": "matched apple (sim 0.999)",
+  "old": "https://covers.openlibrary.org/b/id/15473297-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication128/v4/7e/79/9f/7e799fe6-8a79-dafe-ddbb-c0d640789d37/9780451491343.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "A book that “speak[s] volumes about our need for connection—human, feline or otherwise” ( The San Francisco Chronicle ),&#xa0; The Travelling Cat Chronicles  is a &#xa0;life-affirming anthem to kindness and self-sacrifice that&#xa0; shows how the smallest things can provide the greatest joy—the perfect gift for cat lovers and travellers!    We take journeys to explore exotic new places and to return to the comforts of home, to visit old acquaintances and to make new friends. But the most important journey is the one that shows us how to follow our hearts...   An instant international bestseller and indie bestseller,  The Travelling Cat Chronicles  has charmed readers around the world. With simple yet descriptive prose, this novel gives voice to Nana the cat and his owner, Satoru, as they take to the road on a journey with no other purpose than to visit three of Satoru's longtime friends. Or so Nana is led to believe...&#xa0;  With his crooked tail—a sign of good fortune—and adventurous spirit, Nana is the perfect companion for the man who took him in as a stray. And as they travel in a silver van across Japan, with its ever-changing scenery and seasons, they will learn the true meaning of courage and gratitude, of loyalty and love.   On&#xa0; New York Post 's Required Reading List",
+  "epub_desc": "<b>A life-affirming anthem to kindness and self-sacrifice, <i>The Travelling Cat Chronicles </i>shows how the smallest things can provide the greatest joy.</b><br><b>We take journeys to explore exotic new places and to return to the comforts of home, to visit old acquaintances and to make new friends. But the most important journey is the one that shows us how to follow our hearts . . . </b><br>An instant international bestseller, <i>The Travelling Cat Chronicles</i> has charmed readers around the world. With simple yet descriptive prose, this novel gives voice to Nana the cat and his owner, Satoru, as they take to the road on a journey with no other purpose than to visit three of Satoru's longtime friends. Or so Nana is led to believe . . . <br>With his crooked tail&#8212;a sign of good fortune&#8212;and adventurous spirit, Nana is the perfect companion for the man who took him in as a stray. And as they travel in a silver van across Japan, with its ever-changing scenery and...",
+  "best_sim": 0.999
+ },
+ {
   "id": "percival-everett-the-trees",
   "title": "The Trees",
   "author": "Percival Everett",
