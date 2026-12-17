@@ -1,6 +1,6 @@
-# Synopsis check — 2026-11-29
+# Synopsis check — 2026-12-17
 
-681 checked, 102 wrong/unusable. Replaced: 0, blanked: 102.
+719 checked, 132 wrong/unusable. Replaced: 17, blanked: 115.
 
 | Book | Problem | Actually about | New synopsis from |
 |---|---|---|---|
@@ -8,6 +8,7 @@
 | Sculpting in Time — Andrei Tarkovsky | empty |  | — (blank) |
 | The 6 Rules of Fiction — Tiago Amaral | empty |  | — (blank) |
 | The 9 Shots Guide — Tim Runia | empty |  | — (blank) |
+| The Incal — Unknown | empty |  | Open Library |
 | The Book of Ramen — Mike Satinover | empty |  | — (blank) |
 | 99 Ways to Tell a Story: Exercises in Style — Matt Madden | empty |  | — (blank) |
 | A Handmaids Tale — Margaret Atwood | empty |  | — (blank) |
@@ -20,11 +21,15 @@
 | Chess for Zebras: Thinking Differently About Black and White — Jonathan Rowson | empty |  | — (blank) |
 | Confessions of a Conjuror — Derren Brown | empty |  | — (blank) |
 | Dostoevsky: Language, Faith and Fiction — Rowan Williams | empty |  | — (blank) |
+| Dubliners — James Joyce Joyce | empty |  | Apple Books |
+| Dune 1 — Frank Herbert | empty |  | Apple Books |
 | Frogs into Princes — Richard Bandler & John Grinder | empty |  | — (blank) |
 | Fyodor Dostoevsky: Reading Order & Chronological Guide — Fyodor Dostoevsky | empty |  | — (blank) |
 | Good Stories (Future Science Fiction Digest) — Ken Liu | empty |  | — (blank) |
 | Gunahon Ka Devta — Dharmaveer Bharti | empty |  | — (blank) |
 | Hitler's Table Talk, 1941–1944 — Adolf Hitler (trans. Norman Cameron & R. H. Stevens) | empty |  | — (blank) |
+| How to Be a Writer — Ruskin Bond | empty |  | Apple Books |
+| I Who Have Never Known Men — Jacqueline Harpman | empty |  | book file |
 | Indica: A Deep Natural History of the Indian Subcontinent — Pranay Lal | empty |  | — (blank) |
 | Japan's Historical Arc: From Feudalism to War to Rebirth — Anonymous | empty |  | — (blank) |
 | Koyomimonogatari (Part 1) (Monogatari, Vol. 14) — NisiOisin | empty |  | — (blank) |
@@ -33,35 +38,48 @@
 | Memoirs of Robert-Houdin — Jean-Eugène Robert-Houdin | empty |  | — (blank) |
 | Nisemonogatari (Part 1) (Monogatari, Vol. 4) — NisiOisin | empty |  | — (blank) |
 | Nisemonogatari (Part 2) (Monogatari, Vol. 5) — NisiOisin | empty |  | — (blank) |
+| Nothing but the Rain — Naomi Salman | empty |  | Apple Books |
 | Nuts and Bolts: “Thought” Verbs — Chuck Palahniuk | empty |  | — (blank) |
 | Owarimonogatari (Part 3) (Monogatari, Vol. 17) — NisiOisin | empty |  | — (blank) |
 | Second Look: A Magazine of Stories, Essays & Ideas (Issue One) — Various Authors | empty |  | — (blank) |
 | Selected Essays — George Orwell | empty |  | — (blank) |
 | Short Storybaazi — Divya Prakash Dubey | empty |  | — (blank) |
+| Six Easy Pieces — Richard Phillips Feynman | wrong_book | Six Not-So-Easy Pieces by Feynman | book file |
 | Super Power Memory — Harry Lorayne | empty |  | — (blank) |
 | Systemantics: How Systems Work and Especially How They Fail — John Gall | empty |  | — (blank) |
 | The Annotated Critical Laozi (Tao Te Ching) — Laozi | empty |  | — (blank) |
+| The Case of Literature — Arne Höcker | empty |  | Apple Books |
 | The Complete Adventures of Feluda — Satyajit Ray | empty |  | — (blank) |
 | The Complete Sherlock Holmes — Arthur Conan Doyle | empty |  | — (blank) |
+| The Country Will Bring Us No Peace — Matthieu Simard | empty |  | Apple Books |
 | The Development of Personality — Carl Jung | empty |  | — (blank) |
 | The Disappears — Marlon James | empty |  | — (blank) |
+| The Employees — Olga Ravn | empty |  | Apple Books |
+| The End of Everything — M John Harrison | empty |  | — (blank) |
+| The Essential Goethe — Johann Wolfgang von Goethe | empty |  | Apple Books |
 | The Great Business Reformation: How AI Agents Are Rewriting the Rules of Enterprise — Anonymous | empty |  | — (blank) |
 | The Great Indian Novel — Shashi Tharoor | empty |  | — (blank) |
 | The Kubikiri Cycle (Zaregoto, Vol. 1) — NisiOisin | empty |  | — (blank) |
 | The Mother — Natalia Ginzburg | empty |  | — (blank) |
 | The Network State — Balaji Srinivasan | empty |  | — (blank) |
 | The New Control Society — Jon Askonas | empty |  | — (blank) |
+| The Novices of Lerna — Angel Bonomini | empty |  | Apple Books |
+| The Origin of Species by Means of Natural — Charles Darwin | empty |  | book file |
 | The Paradox of Self-Knowledge: Why Consciousness Must Forget to Find Itself — Anonymous | empty |  | — (blank) |
 | The Political Symphony: Why Nations Choose Different Paths — Anonymous | empty |  | — (blank) |
 | The Reading Room: A Short Fiction Mag — Various Authors | empty |  | — (blank) |
 | The Real Osamu Dazai: A Life in Twenty Stories — Osamu Dazai | empty |  | — (blank) |
 | The Sailor Who Fell from Grace with the Se — YUKIO MISHIMA | empty |  | — (blank) |
 | The Stream of Homer: On Story, Heroism, and the River That Runs Underneath Everything — Anonymous | empty |  | — (blank) |
+| The Wax Child — Olga Ravn | empty |  | Apple Books |
+| The Wealth of Nations Books I-III — Adam Smith | empty |  | Apple Books |
 | The Work of Art in the Age of Mechanical Reproduction — Walter Benjamin | empty |  | — (blank) |
+| The-Writing-Life-Annie Dillard — Unknown | empty |  | Apple Books |
 | What Is Dialectical Materialism? A Study Guide — Rob Sewell | empty |  | — (blank) |
 | Writing Craft Essays — Chuck Palahniuk | empty |  | — (blank) |
 | unMind — Siddharth Tripathi | empty |  | — (blank) |
 | Product-Market Fit — Harvard Innovation Labs | empty |  | — (blank) |
+| All Articles into a Marketing Book — Unknown | empty |  | — (blank) |
 | Atomic Design — Brad Frost | empty |  | — (blank) |
 | Product-Led SEO — Eli Schwartz | empty |  | — (blank) |
 | The Content Code — Mark Schaefer | empty |  | — (blank) |
@@ -70,24 +88,36 @@
 | A Byte of Python — Swaroop C H | empty |  | — (blank) |
 | Ann Handley on Newsletters — Ann Handley | empty |  | — (blank) |
 | Aunt Mary's Terrible Secret : A Professional Card Routine — David Williamson | empty |  | — (blank) |
+| Card College — Index | empty |  | — (blank) |
+| Card College 1 — Roberto Giobbi | empty |  | — (blank) |
+| Card College 2 — Roberto Giobbi | empty |  | — (blank) |
+| Card College 3 — Roberto Giobbi | empty |  | — (blank) |
+| Card College 4 — Roberto Giobbi | empty |  | — (blank) |
+| Card College 5 — Roberto Giobbi | empty |  | — (blank) |
 | Cardmagic — Richard Kaufman | empty |  | — (blank) |
-| David Williamson Story — Unknown | empty |  | — (blank) |
+| Carneycopia — Stephen Minch | empty |  | — (blank) |
+| Coin Magic — Richard Kaufman | empty |  | — (blank) |
+| Designing Miracles — Darwin Ortiz | empty |  | — (blank) |
 | DS — Dave Gerhardt | empty |  | — (blank) |
-| How Magic Works — David Williamson | empty |  | — (blank) |
+| Essays — Richard Osterlind | empty |  | — (blank) |
 | Intercom on Jobs-to-be-Done — Intercom | empty |  | — (blank) |
+| Joshua Jay -The Complete Course In Magic — Unknown | empty |  | Apple Books |
+| Magic by Misdirection — Dariel Fitzkee | empty |  | — (blank) |
 | Magic Experiments With The Art : Thoughts On The Artistry — Kostya Kimlat | empty |  | — (blank) |
 | Mnemonica — Juan Tamariz | empty |  | — (blank) |
 | Paul Cummings -Tapalack — Unknown | empty |  | — (blank) |
 | Paul Cummings FASDIU 1 — Unknown | empty |  | — (blank) |
 | Paul Cummings FASDIU 2 — Unknown | empty |  | — (blank) |
 | Revelations — Dai Vernon | empty |  | — (blank) |
-| Scarne On Cards — John Scarne | empty |  | — (blank) |
+| Richard's Almanac — Richard Kaufman | empty |  | — (blank) |
+| Secrets Draun from Underground — Richard Kaufman | empty |  | — (blank) |
+| Strong Magic — Darwin Ortiz | empty |  | — (blank) |
 | The Complete Works of Derek Dingle — Richard Kaufman | empty |  | — (blank) |
 | The Copywriting Sourcebook — Andy Maslen | empty |  | — (blank) |
 | The Death of the Author — Roland Barthes | empty |  | — (blank) |
 | The Neil French Collection — Neil French | empty |  | — (blank) |
 | The Original Course in Magic of Harlan Tarbell — Harlan Tarbell | empty |  | — (blank) |
-| The Secrets of Brother John Hamman: Scan — Richard Kaufman | empty |  | — (blank) |
+| The Secrets of Brother John Hamman — Richard Kauffman | empty |  | — (blank) |
 | Ultimate Guide to Street Photography — Anonymous | empty |  | — (blank) |
 | Ultimate Secrets of Card Magic — Dai Vernon | empty |  | — (blank) |
 | Vintage Newspaper Substack Cover — Unknown | empty |  | — (blank) |

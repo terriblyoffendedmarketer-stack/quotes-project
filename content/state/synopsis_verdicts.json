@@ -3438,5 +3438,145 @@
  "c93f07c8cabf949fc1bf34ca1a3abb100ad24947": {
   "verdict": "right",
   "actually_about": ""
+ },
+ "802cb4597e466d23288a56c23ffcb76fdcf26678": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "7dd7e610f6ca5b80db79f94cf7e167d57627275e": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "b69db968c4f226bea6febe6549d99ecafcd533a7": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "175a07b492c01e72b40805074ddf59dca0a9e82b": {
+  "verdict": "wrong_book",
+  "actually_about": "Six Not-So-Easy Pieces by Feynman"
+ },
+ "fb2711f28659d3274f5a2972223b1cb8f8e3818b": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "8b6daf80b7c945d73f93c9bbb93a04e96ae6b329": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "7cff8f3ab83f32fc2d6c90c56d2f4bb276937440": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "c3182f7e9db47ac9837f4993bc40ff2c6103b8ad": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "5dbb6a120fe2a3b6fdf0188bf6fb95df1033c453": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "fd6eb5cb5709c2fd273f515e7e1f614f19d3a4c0": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "c3242e07adff31541f863c05a4be34bc47dd40bb": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "a96e19d72a9b83a46dbdb942c123e49ed6c932d1": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "fb9b8045de2cfd757d2b009cba0b265dcdca35a9": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "9407a62031c77f4331a6ecdf8494bcad440aa401": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "0d1551c3429f61c2f157668fb12bb32e2d7cd1a1": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "33db8993d7a32da43ad984fc933fbc5c39c8bfe5": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "2b9f4412dfd00aedd500bb95770b18b9857093f2": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "900c9a46cb6a3810a2be635738b6f9a505b0fdbc": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "2175c08711225167610addc962f51c3931b8fd14": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "a8beb90fd03b829a8b7c60208b22829c2a55183b": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "4228a20c9420b5727ff1f8084b1c497efd6cd0d9": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "876dafdebff7966047d1d8029322963167ad189a": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "b4ae73f6328f307a90b03498d363ef2f131ed2b8": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "91e89f0733faac5c7370a7961d8fc2dfe4060eb1": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "a69c3a681f5d82fd64bfe6faa6f94c675c8684ae": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "d85bd09650d2777467cb2b661b6b8e755d1eca25": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "490d5eb1e42737b125a6f70c7cac76e60e10c8c9": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "5a07721683a6dd5d02fb23177a28a5ade8b14c69": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "8b66450b15942c78e963d333663cec41f7c4ac00": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "d786b59fa6956584e657c04c4498bd3f5ca519f6": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "ec969aba1c00578af4191e4c0776f576818fd9e4": {
+  "verdict": "not_a_synopsis",
+  "actually_about": ""
+ },
+ "a3f1b46abc3214e98d50383f2a405a39097f5c2b": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "e6f3ed52c98ca7045cd8219669bdfdc69a286768": {
+  "verdict": "wrong_book",
+  "actually_about": "Showmanship for Magicians by Dariel Fitzkee"
+ },
+ "04372f5af7e7a337c675f299735a47f8dc6ad70c": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "508c469ca5cdfeeaf3d3a6683832b6af53c8cc78": {
+  "verdict": "unsure",
+  "actually_about": ""
  }
 }
