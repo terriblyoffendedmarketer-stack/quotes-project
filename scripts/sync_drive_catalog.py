@@ -9,8 +9,9 @@
 # - rclone `--format pstim` gives path;size;modtime;id;mime. Paths can contain ';'? No — Drive allows it but
 #   none of ours do; we split from the RIGHT so a ';' in a filename still parses.
 # - The top-level folder "Fiction ／ non fiction" uses a full-width slash (U+FF0F), not '/'.
-# - rclone prints a NOTICE about its shared client_id being retired in 2026; when that lands, create your own
-#   client id (https://rclone.org/drive/#making-your-own-client-id) and `rclone config reconnect gdrive:`.
+# - rclone's shared client_id retired in 2026. Since 2026-12-17 `gdrive:` uses its own Desktop OAuth client
+#   (Cloud project able-academy-381016; see ~/Documents/Claude Code/API-KEYS.md). On a new Mac, set it with
+#   `rclone config update gdrive client_id … client_secret …` then `rclone config reconnect gdrive:`.
 # - drive_name_history.json is the safety net for renames: the first time a file id is seen, its original
 #   name is recorded forever; later name changes (ours or made by hand in Drive) are appended, never replaced.
 # - Refuses to overwrite the catalog with an empty/near-empty listing (auth failure would otherwise wipe the shelf).
