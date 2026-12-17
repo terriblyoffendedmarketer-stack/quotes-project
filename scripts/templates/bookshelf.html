@@ -991,24 +991,82 @@
       }
     }
 
-    // Lowercased title/author/pitch/quotes per book, built once (search runs on every keystroke).
-    const SEARCH_TEXT = new Map();
-    function searchText(b) {
-      let t = SEARCH_TEXT.get(b);
-      if (t === undefined) {
-        t = [b.title, b.author, b.pitch, ...(b.quotes || []).map(x => x.quote)]
-          .map(x => (x || "").toLowerCase()).join("\n");
-        SEARCH_TEXT.set(b, t);
+    // ---- Search: ranked, whole words first ----
+    // Each book's text is split into words per field (title, author, categories/tags, blurb, quotes), built once.
+    // A query word scores by WHERE it hits (title 10 > author 6 > category/tag 4 > blurb 2 > quotes 1) and HOW:
+    // whole word or simple plural ("cat"/"cats"/"cat's") = full; start of a word ("cat" → "catcher") = half,
+    // but only in title/author/tags or for words of 5+ letters (else "cat" pulls in every "category"/"catch" in
+    // a blurb); one-letter typo in a title/author word (5+ letters) = a little. Letters inside a word
+    // ("edu-cat-ion") never count. Every query word must hit. Results are ordered by score.
+    // Ending the query with a space ("cat ") means whole words only.
+    const SEARCH_FIELDS = new Map();
+    const normText = s => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[’']/g, "'");
+    const wordsOf = s => normText(s).replace(/'s\b/g, "").match(/[a-z0-9]+/g) || [];
+    function searchFields(b) {
+      let f = SEARCH_FIELDS.get(b);
+      if (!f) {
+        f = [
+          { w: 10, words: new Set(wordsOf(b.title)) },
+          { w: 6, words: new Set(wordsOf(b.author)) },
+          { w: 4, words: new Set(wordsOf([...(b.categories || [b.category]), ...(b.tags || [])].join(" "))) },
+          { w: 2, words: new Set(wordsOf(b.pitch)) },
+          { w: 1, words: new Set(wordsOf((b.quotes || []).map(x => x.quote).join(" "))) },
+        ];
+        f.titleText = wordsOf(b.title).join(" ");
+        SEARCH_FIELDS.set(b, f);
       }
-      return t;
+      return f;
+    }
+    function within1(a, b) {  // edit distance <= 1
+      if (Math.abs(a.length - b.length) > 1) return false;
+      let i = 0, j = 0, edits = 0;
+      while (i < a.length && j < b.length) {
+        if (a[i] === b[j]) { i++; j++; continue; }
+        if (++edits > 1) return false;
+        if (a.length > b.length) i++; else if (b.length > a.length) j++; else { i++; j++; }
+      }
+      return edits + (a.length - i) + (b.length - j) <= 1;
+    }
+    function wordScore(q, field, wholeOnly) {
+      const forms = [q, q + "s", q + "es", q.endsWith("s") ? q.slice(0, -1) : null];
+      if (forms.some(x => x && field.words.has(x))) return 1;
+      if (wholeOnly) return 0;
+      const strong = field.w >= 4;  // title, author, category/tags
+      if (q.length >= 2 && (strong || q.length >= 5)) {
+        for (const w of field.words) if (w.startsWith(q)) return 0.5;
+      }
+      if (field.w >= 6 && q.length >= 5) {
+        for (const w of field.words) if (within1(q, w)) return 0.35;
+      }
+      return 0;
+    }
+    // Returns a score (0 = no match) for the query against one book.
+    function searchScore(b, qWords, wholeOnly, phrase) {
+      const fields = searchFields(b);
+      let total = 0;
+      for (const q of qWords) {
+        let best = 0;
+        for (const f of fields) {
+          const s = wordScore(q, f, wholeOnly) * f.w;
+          if (s > best) best = s;
+          if (best === 10) break;
+        }
+        if (!best) return 0;
+        total += best;
+      }
+      if (phrase && fields.titleText.includes(phrase)) total += 5;  // "save the cat" as typed, in the title
+      return total;
     }
 
     function getFilteredBooks() {
       const dInput = document.getElementById("searchInput");
       const mInput = document.getElementById("mobileSearchInput");
-      const q = ((dInput ? dInput.value : "") || (mInput ? mInput.value : "")).toLowerCase().trim();
+      const raw = (dInput ? dInput.value : "") || (mInput ? mInput.value : "");
+      const wholeOnly = /\s$/.test(raw) && raw.trim() !== "";
+      const qWords = wordsOf(raw);
+      const phrase = qWords.length > 1 ? qWords.join(" ") : "";
       const quotesOnly = document.getElementById("filterQuotesOnly").checked;
-      const words = q ? q.split(/\s+/) : [];
+      const scores = new Map();
 
       let list = SHELF_DATA.filter(b => {
         if (activeCategory === "Archived") {
@@ -1020,14 +1078,17 @@
           if (!cats.includes(activeCategory) && b.category !== activeCategory) return false;
         }
         if (quotesOnly && !b.has_quote_bank) return false;
-        if (words.length) {  // every word must appear somewhere (title, author, pitch or quotes)
-          const t = searchText(b);
-          if (!words.every(w => t.includes(w))) return false;
+        if (qWords.length) {
+          const s = searchScore(b, qWords, wholeOnly, phrase);
+          if (!s) return false;
+          scores.set(b, s);
         }
         return true;
       });
 
-      return applyShelfSorting(list, activeSortMode);
+      list = applyShelfSorting(list, activeSortMode);
+      if (qWords.length) list.sort((a, b) => scores.get(b) - scores.get(a));  // stable: ties keep the chosen order
+      return list;
     }
 
     function openDirectReadingNook() {
@@ -1115,8 +1176,9 @@
       if (clearBtn) clearBtn.classList.toggle("hidden", !raw);
 
       clearTimeout(searchTimer);
-      const q = raw.trim().toLowerCase();
-      if (q === lastSearch) return;  // e.g. only a trailing space added: nothing to redo
+      // A trailing space means "whole words only", so it is part of the key; extra spaces are not.
+      const q = raw.toLowerCase().replace(/\s+/g, " ").replace(/^ /, "");
+      if (q === lastSearch) return;
       searchTimer = setTimeout(() => {
         lastSearch = q;
         renderCurrentView();

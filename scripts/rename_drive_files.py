@@ -16,6 +16,9 @@
 #   3. Quote bank — the book's quotes were attributed to the same title and author.
 #   4. Embedded metadata — for EPUBs still unverified, the file's own dc:title / dc:creator (downloaded to a
 #      temp dir, small files only).
+#      If that metadata names the same person with the surname spelled one letter differently (the download's
+#      filename had "Jacqueline Hapman", the EPUB says "Jacqueline Harpman"), --apply adopts the EPUB's spelling
+#      in content/book_names.json and renames with it (a dry run only reports it).
 #   5. Hand-checked — content/name_confirmed.json, only while the title + author are unchanged.
 #   Anything unproven is HELD: not renamed, written to content/drive_rename_review.md with the reason.
 #
@@ -88,6 +91,27 @@ def surnames(author):
         if toks:
             out.add(toks[-1])
     return out
+
+
+def one_edit_apart(a, b):
+    if a == b or abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    if len(a) > len(b):
+        a, b = b, a
+    return any(a == b[:i] + b[i + 1:] for i in range(len(b)))
+
+
+def respelled_author(proposed, embedded):
+    """The EPUB's author when it is the proposed single author with the surname off by one letter, else None."""
+    embedded = re.sub(r"\s+", " ", embedded).strip()
+    if not embedded or re.search(r"[,&;]| and ", embedded) or re.search(r"[,&;]| and ", proposed):
+        return None
+    p, e = norm(proposed).split(), norm(embedded).split()
+    if len(p) < 2 or len(p) != len(e) or p[:-1] != e[:-1] or len(p[-1]) < 4:
+        return None
+    return embedded if one_edit_apart(p[-1], e[-1]) else None
 
 
 def plan():
@@ -237,6 +261,8 @@ def verify(moves, use_network=True):
                     author_ok = True
                 if title_ok and author_ok:
                     ev.append("embedded metadata")
+                elif title_ok and not author_ok and respelled_author(m["author"], ma):
+                    m["fix_author"] = respelled_author(m["author"], ma)
         c = confirmed.get(m["id"])
         if not (title_ok and author_ok) and c and c.get("title") == m["title"] and c.get("author") == m["author"]:
             title_ok = author_ok = True
@@ -288,6 +314,15 @@ def main():
     if "--apply" in args:
         resync()                             # never plan renames from a stale catalog
     moves = verify(plan())
+    fixes = {m["id"]: m for m in moves if m.get("fix_author")}
+    for m in fixes.values():
+        print(f"  author spelling from the EPUB: {m['author']} -> {m['fix_author']}  ({m['title']})")
+    if fixes and "--apply" in args:
+        names = load_json(NAMES_PATH, {})
+        for i, m in fixes.items():
+            names[i]["author"] = m["fix_author"]
+        save_json(NAMES_PATH, names)
+        moves = verify(plan())               # re-plan: the new name may collide with another file
     include_held = "--include-held" in args
     todo = [m for m in moves if m["verified"] or include_held]
     held = [m for m in moves if not m["verified"]]

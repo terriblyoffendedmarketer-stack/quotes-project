@@ -4,6 +4,7 @@
 > **Current**: Covers re-sourced against each book file's own cover (`scripts/source_covers.py`, 564 changed); wrong-book synopses fixed by Claude check (`scripts/check_synopses.py`, 148 replaced / 81 blanked). App: "Wrong cover?" picker + "Save fixes to all devices" (per-device GitHub key → commits `content/book_overrides.json`; Pages workflow rebuilds). All Drive names done (last 43 hand-checked, `content/name_confirmed.json`). Daily refresh waits for network after wake.  
 > **Watermarks (2026-11-21)**: all 54 OceanofPDF-watermarked EPUBs cleaned on Drive (0 of 500 left); 42 EPUBs had junk hidden titles/"Unknown" authors fixed (`scripts/fix_epub_metadata.py`); Dead Souls got its mimetype; Boogiepop vol 4+5 (unreadable) moved to Drive trash. Daily refresh cleans new EPUBs and PDFs.  
 > **PDFs**: only 1 of 167 had it (A Cup of Zen) — cleaned with `scripts/clean_pdf_watermarks.py` (pypdf in throwaway `.cache/pdfenv`); rescan 0.  
+> **2026-12-17**: shelf search is now ranked and whole-word ("cat" → the 7 cat books first, not 155 substring hits; trailing space = whole words only). Last 2 OceanofPDF names on Drive fixed (were held: author typo / not on Open Library); renamer now takes an EPUB's own author spelling when 1 letter off. Daily synopsis check fails: Anthropic key in `.env` is invalid (401) — needs a new key.  
 > **Next**: User hasn't pasted a GitHub key yet (phone fixes still local). rclone shared client_id retires in 2026 (own client_id needed).  
 > **Keys**: Google Drive API key (browser key, referrer-restricted) is NOT in the repo — macOS Keychain "Reading Corner", `~/Documents/Claude Code/API-KEYS.md`, project `.env` (`GOOGLE_DRIVE_API_KEY`). Users paste it once per device ("Turn on tap-to-read").  
 > **Incident (2026-11-11)**: a rename trashed one identical duplicate ("One Plus One Equals Three - Dave Trott .epub", in Drive trash); tool fixed.
@@ -75,6 +76,7 @@
   - `scripts/scan_pdf_watermarks.py` / `scripts/clean_pdf_watermarks.py`: find / remove OceanofPDF in PDFs (clean needs pypdf: `uv venv .cache/pdfenv && uv pip install --python .cache/pdfenv/bin/python pypdf`).
   - `scripts/inspect_comic_archives.py`: reports how each .cbr/.cbz on Drive is packed (ZIP / RAR4 / solid / compression) — the Nook streams only ZIP and non-solid RAR4.
   - `scripts/test_parse_filename.py`: test cases for messy download filenames.
+  - `scripts/test_shelf_search.js`: runs the shelf's search code against data.json and prints ranked results (`node scripts/test_shelf_search.js "cat"`).
   - `content/state/`: what the daily run already checked (EPUB/PDF watermarks, covers, synopsis verdicts), keyed by Drive id; committed every run so a new Mac skips done work. See its README.
   - `content/name_confirmed.json`: hand-checked Drive names (trusted only while title+author unchanged).
   - `scripts/audit_covers.py`: (older) OCR-verifies every cover via local vision server (localhost:9090); `--fix` swaps in verified covers.
