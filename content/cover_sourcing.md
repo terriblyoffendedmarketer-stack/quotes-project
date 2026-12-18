@@ -1,6 +1,6 @@
-# Cover sourcing — 2026-12-17
+# Cover sourcing — 2026-12-18
 
-Counts: apple right book: 308, file cover: 128, jacket: 30, lookup failed: 10, matched apple: 172, matched current: 36, matched openlibrary-isbn: 19, no file cover: 16
+Counts: apple right book: 303, file cover: 128, jacket: 30, lookup failed: 10, matched apple: 172, matched current: 35, matched openlibrary-isbn: 19, no file cover: 16, user-set: 7
 
 | Book | Decision | best sim | changed |
 |---|---|---|---|
@@ -141,13 +141,13 @@ Counts: apple right book: 308, file cover: 128, jacket: 30, lookup failed: 10, m
 | Five Dialogues — Plato | apple right book | 0.193 |  |
 | Flow — Mihaly Csikszentmihalyi | file cover | 0.166 |  |
 | Foundation — Isaac Asimov | apple right book | 0.133 |  |
-| Four Thousand Weeks: Time Management for Mortals — Oliver Burkeman | apple right book | 0.104 |  |
+| Four Thousand Weeks: Time Management for Mortals — Oliver Burkeman | user-set (kept) | 0.104 |  |
 | Fourteen Days — John Grisham | file cover | -0.093 |  |
 | Frankenstein — Mary Shelley | apple right book | 0.42 |  |
 | Freakonomics — Steven D. Levitt & Stephen J. Dubner | apple right book | -0.045 |  |
 | Frogs into Princes — Richard Bandler & John Grinder | file cover | -0.039 |  |
 | Fyodor Dostoevsky: Reading Order & Chronological Guide — Fyodor Dostoevsky | apple right book | -1 |  |
-| Geometry for Ocelots — Exurb1a | matched current (sim 0.986) | 0.986 |  |
+| Geometry for Ocelots — Exurb1a | user-set (kept) | 0.986 |  |
 | Giovanni's Room — James Baldwin | matched apple (sim 1.0) | 1.0 |  |
 | Goddess of the Market: Ayn Rand and the American Right — Jennifer Burns | matched current (sim 0.992) | 0.992 |  |
 | Gods and Godmen of India — Khushwant Singh | matched apple (sim 0.999) | 0.999 |  |
@@ -190,7 +190,7 @@ Counts: apple right book: 308, file cover: 128, jacket: 30, lookup failed: 10, m
 | How To Win Friends and Influence People — Dale Carnegie | apple right book | 0.455 |  |
 | Hunger — Choi Jin-young | apple right book | 0.525 |  |
 | I Am Malala — Malala Yousafzai | matched apple (sim 0.947) | 0.947 |  |
-| I Who Have Never Known Men — Jacqueline Hapman | file cover | -1 |  |
+| I Who Have Never Known Men — Jacqueline Harpman | file cover | -1 |  |
 | I Will Never Leave You — Kara Kennedy | matched apple (sim 1.0) | 1.0 |  |
 | Ikigai: The Japanese Secret to a Long and Happy Life — Héctor García & Francesc Miralles | apple right book | 0.681 |  |
 | Image, Music, Text — Roland Barthes | file cover | 0.065 |  |
@@ -393,7 +393,7 @@ Counts: apple right book: 308, file cover: 128, jacket: 30, lookup failed: 10, m
 | The Burnout Society — Byung-Chul Han | matched apple (sim 0.99) | 0.99 |  |
 | The Bus Driver Who Wanted to Be God — Etgar Keret | matched apple (sim 0.981) | 0.981 |  |
 | The Call of Cthulhu and Other Weird Stories — H. P. Lovecraft | apple right book | 0.628 |  |
-| The Case of Literature — Arne Hocker | apple right book | 0.135 |  |
+| The Case of Literature — Arne Höcker | apple right book | 0.135 |  |
 | The Chrysalids — John Wyndham | apple right book | 0.298 |  |
 | The Cold Start Problem — Andrew Chen | apple right book | 0.738 |  |
 | The Coming Wave — Mustafa Suleyman | matched apple (sim 0.808) | 0.991 |  |
@@ -511,7 +511,7 @@ Counts: apple right book: 308, file cover: 128, jacket: 30, lookup failed: 10, m
 | The Silk Roads: A New History of the World — Peter Frankopan | matched current (sim 0.999) | 0.999 |  |
 | The Sirens of Titan — Kurt Vonnegut | apple right book | 0.273 |  |
 | The Sound and the Fury — William Faulkner | apple right book | 0.245 |  |
-| The Stand — Stephen King | apple right book | 0.208 |  |
+| The Stand — Stephen King | user-set (kept) | 0.208 |  |
 | The State of Affairs — Esther Perel | apple right book | 0.505 |  |
 | The Status Game: On Social Position and How We Use It — Will Storr | apple right book | 0.045 |  |
 | The Stream of Homer: On Story, Heroism, and the River That Runs Underneath Everything — Anonymous | file cover | -1 |  |
@@ -520,7 +520,7 @@ Counts: apple right book: 308, file cover: 128, jacket: 30, lookup failed: 10, m
 | The Ten Loves of Nishino — Hiromi Kawakami | apple right book | 0.471 |  |
 | The Thought War: Japanese Imperial Propaganda — Barak Kushner | no file cover: kept current (unverified) | -1 |  |
 | The Tipping Point — Malcolm Gladwell | matched openlibrary-isbn (sim 0.998) | 0.998 |  |
-| The Travelling Cat Chronicles — Hiro Arikawa | matched apple (sim 0.999) | 0.999 | yes |
+| The Travelling Cat Chronicles — Hiro Arikawa | matched apple (sim 0.999) | 0.999 |  |
 | The Trees — Percival Everett | apple right book | 0.212 |  |
 | The Village of Eight Graves — Seishi Yokomizo | matched apple (sim 0.818) | 0.999 |  |
 | The Wandering Earth — Cixin Liu | apple right book | 0.429 |  |
@@ -556,8 +556,8 @@ Counts: apple right book: 308, file cover: 128, jacket: 30, lookup failed: 10, m
 | Verissimus: The Stoic Philosophy of Marcus Aurelius — Donald J. Robertson & Zé Nuno Fraga | matched apple (sim 1.0) | 1.0 |  |
 | Victorian Psycho — Virginia Feito | matched apple (sim 0.875) | 0.875 |  |
 | Vikalang Shraddha Ka Daur — Harishankar Parsai | file cover | -1 |  |
-| War and Peace — Leo Tolstoy | apple right book | -1 |  |
-| Watchers — Dean Koontz | apple right book | -1 |  |
+| War and Peace — Leo Tolstoy | user-set (kept) | -1 |  |
+| Watchers — Dean Koontz | user-set (kept) | -1 |  |
 | Watership Down — Richard Adams | apple right book | 0.668 |  |
 | We Are Legion (We Are Bob) — Dennis E. Taylor | file cover | 0.218 |  |
 | We Used to Live Here: A Novel — Marcus Kliewer | matched apple (sim 1.0) | 1.0 |  |
@@ -570,7 +570,7 @@ Counts: apple right book: 308, file cover: 128, jacket: 30, lookup failed: 10, m
 | What We Owe to Each Other — T. M. Scanlon | apple right book | -0.017 |  |
 | When Languages Die — K. David Harrison | apple right book | 0.784 |  |
 | Where Are You Going, Where Have You Been? — Joyce Carol Oates | file cover | -0.246 |  |
-| White Nights — Fyodor Dostoevsky | matched apple (sim 0.998) | 0.998 |  |
+| White Nights — Fyodor Dostoevsky | user-set (kept) | 0.998 |  |
 | Why I Am a Hindu — Shashi Tharoor | apple right book | 0.757 |  |
 | Why I Am an Atheist — Bhagat Singh | matched apple (sim 0.887) | 0.887 |  |
 | Why Nations Fail — Daron Acemoglu & James A. Robinson | apple right book | 0.748 |  |
@@ -611,6 +611,7 @@ Counts: apple right book: 308, file cover: 128, jacket: 30, lookup failed: 10, m
 | A Self-Help Guide for Copywriters — Dan Nelken | matched apple (sim 0.984) | 0.984 |  |
 | All Articles into a Marketing Book — Unknown | file cover | -1 |  |
 | Atomic Design — Brad Frost | file cover | 0.121 |  |
+| Build Your Community — Richard Millington | matched apple (sim 0.999) | 0.999 | yes |
 | Build: An Unorthodox Guide to Making Things Worth Making — Tony Fadell | apple right book | -1 |  |
 | Building a StoryBrand — Donald Miller | apple right book | 0.295 |  |
 | Buyer Personas — Adele Revella | file cover | -0.026 |  |
@@ -628,7 +629,7 @@ Counts: apple right book: 308, file cover: 128, jacket: 30, lookup failed: 10, m
 | Permission Marketing — Seth Godin | apple right book | 0.031 |  |
 | Principles: Life and Work — Ray Dalio | apple right book | 0.709 |  |
 | Product-Led SEO — Eli Schwartz | file cover | 0.155 |  |
-| Shoe Dog: A Memoir by the Creator of Nike — Phil Knight | apple right book | 0.596 |  |
+| Shoe Dog: A Memoir by the Creator of Nike — Phil Knight | user-set (kept) | 0.596 |  |
 | Sprint — Jake Knapp | matched apple (sim 0.923) | 0.923 |  |
 | Switch — Chip Heath & Dan Heath | apple right book | -0.112 |  |
 | The 1-Page Marketing Plan — Allan Dib | file cover | -0.12 |  |

@@ -3578,5 +3578,13 @@
  "508c469ca5cdfeeaf3d3a6683832b6af53c8cc78": {
   "verdict": "unsure",
   "actually_about": ""
+ },
+ "9ae6c428012dbe430495c07e82f5a2ecd2e6a083": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "062f694753a0d4176e1b8ad3b51c9c1718faf5a2": {
+  "verdict": "not_a_synopsis",
+  "actually_about": "author bio of Richard Millington"
  }
 }

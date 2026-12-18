@@ -1,4 +1,5 @@
-# OceanofPDF watermark scan — 2026-12-17
+# OceanofPDF watermark scan — 2026-12-18
 
-550 EPUBs scanned: 0 have the watermark, 0 couldn't be read.
+551 EPUBs scanned: 1 have the watermark, 0 couldn't be read.
 
+- Build Your Community - Richard Millington.epub — 48x
