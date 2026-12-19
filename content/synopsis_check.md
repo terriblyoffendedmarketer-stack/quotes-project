@@ -1,6 +1,6 @@
-# Synopsis check — 2026-12-18
+# Synopsis check — 2026-12-19
 
-720 checked, 116 wrong/unusable. Replaced: 1, blanked: 115.
+721 checked, 116 wrong/unusable. Replaced: 0, blanked: 116.
 
 | Book | Problem | Actually about | New synopsis from |
 |---|---|---|---|
@@ -60,12 +60,12 @@
 | The Stream of Homer: On Story, Heroism, and the River That Runs Underneath Everything — Anonymous | empty |  | — (blank) |
 | The Work of Art in the Age of Mechanical Reproduction — Walter Benjamin | empty |  | — (blank) |
 | What Is Dialectical Materialism? A Study Guide — Rob Sewell | empty |  | — (blank) |
+| Writers and Writings — essays on the craft from master storytellers | empty |  | — (blank) |
 | Writing Craft Essays — Chuck Palahniuk | empty |  | — (blank) |
 | unMind — Siddharth Tripathi | empty |  | — (blank) |
 | Product-Market Fit — Harvard Innovation Labs | empty |  | — (blank) |
 | All Articles into a Marketing Book — Unknown | empty |  | — (blank) |
 | Atomic Design — Brad Frost | empty |  | — (blank) |
-| Build Your Community — Richard Millington | empty |  | Apple Books |
 | Product-Led SEO — Eli Schwartz | empty |  | — (blank) |
 | The Content Code — Mark Schaefer | empty |  | — (blank) |
 | 5 Dead Copywriters to Bring Your Copy Back to Life — Anonymous | empty |  | — (blank) |

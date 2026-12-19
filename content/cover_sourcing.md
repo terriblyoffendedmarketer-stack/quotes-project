@@ -1,6 +1,6 @@
-# Cover sourcing — 2026-12-18
+# Cover sourcing — 2026-12-19
 
-Counts: apple right book: 303, file cover: 128, jacket: 30, lookup failed: 10, matched apple: 172, matched current: 35, matched openlibrary-isbn: 19, no file cover: 16, user-set: 7
+Counts: apple right book: 303, file cover: 129, jacket: 30, lookup failed: 10, matched apple: 172, matched current: 35, matched openlibrary-isbn: 19, no file cover: 16, user-set: 7
 
 | Book | Decision | best sim | changed |
 |---|---|---|---|
@@ -577,6 +577,7 @@ Counts: apple right book: 303, file cover: 128, jacket: 30, lookup failed: 10, m
 | Why We Sleep: Unlocking the Power of Sleep and Dreams — Matthew Walker | apple right book | 0.258 |  |
 | Woman at Point Zero — Nawal El Saadawi | apple right book | 0.337 |  |
 | World War Z — Max Brooks | matched openlibrary-isbn (sim 1.0) | 1.0 |  |
+| Writers and Writings — essays on the craft from master storytellers | file cover | -1 | yes |
 | Writing Craft Essays — Chuck Palahniuk | lookup failed: kept current | -1 |  |
 | You Are Not So Smart — David McRaney | apple right book | -0.063 |  |
 | You Can Have an Amazing Memory — Dominic O'Brien | apple right book | -0.027 |  |
@@ -611,7 +612,7 @@ Counts: apple right book: 303, file cover: 128, jacket: 30, lookup failed: 10, m
 | A Self-Help Guide for Copywriters — Dan Nelken | matched apple (sim 0.984) | 0.984 |  |
 | All Articles into a Marketing Book — Unknown | file cover | -1 |  |
 | Atomic Design — Brad Frost | file cover | 0.121 |  |
-| Build Your Community — Richard Millington | matched apple (sim 0.999) | 0.999 | yes |
+| Build Your Community — Richard Millington | matched apple (sim 0.999) | 0.999 |  |
 | Build: An Unorthodox Guide to Making Things Worth Making — Tony Fadell | apple right book | -1 |  |
 | Building a StoryBrand — Donald Miller | apple right book | 0.295 |  |
 | Buyer Personas — Adele Revella | file cover | -0.026 |  |
