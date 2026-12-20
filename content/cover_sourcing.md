@@ -1,4 +1,4 @@
-# Cover sourcing — 2026-12-19
+# Cover sourcing — 2026-12-20
 
 Counts: apple right book: 303, file cover: 129, jacket: 30, lookup failed: 10, matched apple: 172, matched current: 35, matched openlibrary-isbn: 19, no file cover: 16, user-set: 7
 
@@ -577,7 +577,7 @@ Counts: apple right book: 303, file cover: 129, jacket: 30, lookup failed: 10, m
 | Why We Sleep: Unlocking the Power of Sleep and Dreams — Matthew Walker | apple right book | 0.258 |  |
 | Woman at Point Zero — Nawal El Saadawi | apple right book | 0.337 |  |
 | World War Z — Max Brooks | matched openlibrary-isbn (sim 1.0) | 1.0 |  |
-| Writers and Writings — essays on the craft from master storytellers | file cover | -1 | yes |
+| Writers and Writings — essays on the craft from master storytellers | file cover | -1 |  |
 | Writing Craft Essays — Chuck Palahniuk | lookup failed: kept current | -1 |  |
 | You Are Not So Smart — David McRaney | apple right book | -0.063 |  |
 | You Can Have an Amazing Memory — Dominic O'Brien | apple right book | -0.027 |  |

@@ -1,4 +1,4 @@
-# Synopsis check — 2026-12-19
+# Synopsis check — 2026-12-20
 
 721 checked, 116 wrong/unusable. Replaced: 0, blanked: 116.
 
