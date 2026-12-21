@@ -1094,7 +1094,7 @@
   "author": "Osho",
   "id": "202-jokes-of-mulla-nasrudin-osho",
   "category": "Fiction & Non-Fiction",
-  "cover_url": null,
+  "cover_url": "covers/user-1XhQzwn7nBSlURODqIXR0DXcnaSpZmDow.jpg",
   "pitch": "The Mulla Nasrudin jokes Osho told in his discourses, gathered in one place. It opens with his talk on the Akshya Upanishad about why only humans laugh: laughter, he says, is the other side of boredom, and only an intelligent animal can be bored. A short, light companion to the talks.",
   "why_love": "",
   "quotes": [],
@@ -1113,9 +1113,9 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "cover_source": "hand-checked",
+  "cover_source": "user",
   "pitch_source": "from the book",
-  "no_cover": true
+  "no_cover": false
  },
  {
   "id": "joe-hill-20th-century-ghosts",
