@@ -996,7 +996,7 @@
   "categories": [
    "Fiction & Non-Fiction"
   ],
-  "added": "2026-12-17",
+  "added": "2026-12-21",
   "first_seen": "",
   "cover_source": "verified",
   "no_cover": false
@@ -1087,6 +1087,34 @@
   "added": "2026-05-18",
   "first_seen": "",
   "cover_source": "verified",
+  "no_cover": false
+ },
+ {
+  "title": "202 Jokes of Mulla Nasrudin",
+  "author": "Osho",
+  "id": "202-jokes-of-mulla-nasrudin-osho",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "covers/1XhQzwn7nBSlURODqIXR0DXcnaSpZmDow.jpg",
+  "pitch": "",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1XhQzwn7nBSlURODqIXR0DXcnaSpZmDow",
+  "drive_url": "https://drive.google.com/file/d/1XhQzwn7nBSlURODqIXR0DXcnaSpZmDow/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1XhQzwn7nBSlURODqIXR0DXcnaSpZmDow&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "pitch_source": "blanked (no verified synopsis found)",
   "no_cover": false
  },
  {
@@ -1322,6 +1350,33 @@
   "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "verified (Open Library)"
+ },
+ {
+  "title": "A Field Guide to Getting Lost",
+  "author": "Rebecca Solnit",
+  "id": "a-field-guide-to-getting-lost-rebecca-solnit",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8e/20/72/8e2072f2-2783-a989-d568-0573aacd3a0e/9781101118719.d.jpg/1000x1000bb.jpg",
+  "pitch": "Whether she is contemplating the history of walking as a cultural and political experience over the past two hundred years (Wanderlust), or using the life of photographer Eadweard Muybridge as a lens to discuss the transformations of space and time in late nineteenth-century America (River of Shadows), Rebecca Solnit has emerged as an inventive and original writer whose mind is daring in the connections it makes. A Field Guide to Getting Lost draws on emblematic moments and relationships in Solnit's own life to explore the issues of wandering, being lost, and the uses of the unknown. The result is a distinctive, stimulating, and poignant voyage of discovery.\nBACKCOVER:\n\"A meditation on the pleasures and terrors of getting lost\"—The New Yorker\n\"This indispensable California writer's most personal book yet.\"—San Francisco Chronicle ...",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1qyEpeBy8xPgrY3BIVXdBaGilFpIAGskS",
+  "drive_url": "https://drive.google.com/file/d/1qyEpeBy8xPgrY3BIVXdBaGilFpIAGskS/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1qyEpeBy8xPgrY3BIVXdBaGilFpIAGskS&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "title": "A Handmaids Tale",
@@ -4593,6 +4648,33 @@
   "no_cover": false
  },
  {
+  "title": "Chip War",
+  "author": "Chris Miller",
+  "id": "chip-war-chris-miller",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://covers.openlibrary.org/b/isbn/9781982172022-L.jpg",
+  "pitch": "An epic account of the decades-long battle to control what has emerged as the world's most critical resource—microchip technology—with the United States and China increasingly in conflict.\nYou may be surprised to learn that microchips are the new oil—the scarce resource on which the modern world depends. Today, military, economic, and geopolitical power are built on a foundation of computer chips. Virtually everything— from missiles to microwaves, smartphones to the stock market — runs on chips. Until recently, America designed and built the fastest chips and maintained its lead as the #1 superpower. Now, America's edge is slipping, undermined by competitors in Taiwan, Korea, Europe, and, above all, China.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1fsIDt0SQ2SAPcoe5owkeERX5jKmU_U7J",
+  "drive_url": "https://drive.google.com/file/d/1fsIDt0SQ2SAPcoe5owkeERX5jKmU_U7J/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1fsIDt0SQ2SAPcoe5owkeERX5jKmU_U7J&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
   "title": "Chocky",
   "author": "John Wyndham",
   "id": "chocky-john-wyndham",
@@ -5996,6 +6078,34 @@
   "pitch_source": "verified (Apple Books)"
  },
  {
+  "title": "Dune 03: Children of Dune",
+  "author": "Frank Herbert",
+  "id": "dune-03-children-of-dune-frank-herbert",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/1000x1000bb.jpg",
+  "pitch": "",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1utltYpgJiiftffmmwWPDIbypZqKfBFlb",
+  "drive_url": "https://drive.google.com/file/d/1utltYpgJiiftffmmwWPDIbypZqKfBFlb/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1utltYpgJiiftffmmwWPDIbypZqKfBFlb&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
+ },
+ {
   "title": "Dune 1",
   "author": "Frank Herbert",
   "id": "dune-1-frank-herbert",
@@ -6022,6 +6132,33 @@
   "cover_source": "verified",
   "no_cover": false,
   "pitch_source": "verified (Apple Books)"
+ },
+ {
+  "title": "Dune Messiah",
+  "author": "Frank Herbert",
+  "id": "dune-messiah-frank-herbert",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1c/22/c1/1c22c1a6-5be1-2ce9-3ee3-d2e0ebba1ed3/9781101157879.d.jpg/1000x1000bb.jpg",
+  "pitch": "**Book Two in the Magnificent Dune Chronicles—the Bestselling Science Fiction Adventure of All Time**\nDune Messiah continues the story of Paul Atreides, better known—and feared—as the man christened Muad’Dib. As Emperor of the known universe, he possesses more power than a single man was ever meant to wield. Worshipped as a religious icon by the fanatical Fremen, Paul faces the enmity of the political houses he displaced when he assumed the throne—and a conspiracy conducted within his own sphere of influence.\nAnd even as House Atreides begins to crumble around him from the machinations of his enemies, the true threat to Paul comes to his lover, Chani, and the unborn heir to his family’s dynasty...",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1wARSVuHv9587W5AhOrL17zkKhhgnTal2",
+  "drive_url": "https://drive.google.com/file/d/1wARSVuHv9587W5AhOrL17zkKhhgnTal2/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1wARSVuHv9587W5AhOrL17zkKhhgnTal2&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "dungeon-crawler-carl-matt-dinniman",
@@ -6489,6 +6626,34 @@
   "no_cover": false
  },
  {
+  "title": "Everyday Osho",
+  "author": "Osho",
+  "id": "everyday-osho-osho",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/13/05/dd/1305dda5-01ba-9891-cdf9-65f9be7b27ca/9781250782274.jpg/1000x1000bb.jpg",
+  "pitch": "The Everyday Osho provides brief daily meditations to build a life-changing year of practice. Everyday Osho features 365 short meditations that offer insights into living fully in the here and now. Each brief text is thoughtful and inspiring and the perfect length for starting a daily meditation practice. With topics that range from gratitude to nature to philosophy to love, Everyday Osho contains a full year of meditation and inspiration. For decades, the insights of Osho have delighted and challenged spiritual seekers. Everyday Osho offers readers daily encouragement to live fully, integrating body, mind, and spirit.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "13dwT39uQjLFTV7SfG3qGFHIxpUZC-D5x",
+  "drive_url": "https://drive.google.com/file/d/13dwT39uQjLFTV7SfG3qGFHIxpUZC-D5x/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=13dwT39uQjLFTV7SfG3qGFHIxpUZC-D5x&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
+ },
+ {
   "id": "fahrenheit-451-ray-bradbury",
   "title": "Fahrenheit 451",
   "author": "Ray Bradbury",
@@ -6912,6 +7077,34 @@
   "added": "2021-07-27",
   "first_seen": "",
   "cover_source": "verified",
+  "no_cover": false
+ },
+ {
+  "title": "Forgiveness The Strength Lies in Anger",
+  "author": "Osho",
+  "id": "forgiveness-the-strength-lies-in-anger-osho",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/ca/6a/b7/ca6ab769-8101-ac33-c10c-9ff89ae17ac5/9781250786357.jpg/1000x1000bb.jpg",
+  "pitch": "\"Forgiveness simply means you accept the person as he is, you still love him the way he is.\" - Osho Forgiveness is the thirteenth title in the Osho bestselling Insights for a New Way of Living series. The popular Insights for a New Way of Living challenges readers to examine and break free of the conditioned belief systems and the prejudices that limit their capacity to live life in all its richness. The books shine light on beliefs and attitudes that prevent individuals from being their true selves. The text is an artful mix of compassion and humor, and readers are encouraged to confront what they would most like to avoid, which in turn provides the key to true insight and power.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "15PsytfBPt0XvU3PwpcBlACRNdWAfKWxE",
+  "drive_url": "https://drive.google.com/file/d/15PsytfBPt0XvU3PwpcBlACRNdWAfKWxE/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=15PsytfBPt0XvU3PwpcBlACRNdWAfKWxE&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "pitch_source": "verified (Apple Books)",
   "no_cover": false
  },
  {
@@ -10710,6 +10903,32 @@
   "no_cover": false
  },
  {
+  "title": "Learning to Silence the Mind",
+  "author": "Osho International Foundation",
+  "id": "learning-to-silence-the-mind-osho",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://covers.openlibrary.org/b/id/13908129-L.jpg",
+  "pitch": "",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1WWSkDVSCtkniXoMeVw2NImQnA4BYvdU4",
+  "drive_url": "https://drive.google.com/file/d/1WWSkDVSCtkniXoMeVw2NImQnA4BYvdU4/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1WWSkDVSCtkniXoMeVw2NImQnA4BYvdU4&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "pitch_source": "blanked (no verified synopsis found)"
+ },
+ {
   "id": "lessons-in-stoicism-john-sellers-john-sellars",
   "title": "Lessons in Stoicism",
   "author": "John Sellars",
@@ -11337,6 +11556,34 @@
   "no_cover": false
  },
  {
+  "title": "LSD: Shortcut To False Samadhi",
+  "author": "Osho",
+  "id": "lsd-shortcut-to-false-samadhi-osho",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "covers/1QrWTzrjrZo8rZi4e463m5AorainJvwdn.jpg",
+  "pitch": "",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1QrWTzrjrZo8rZi4e463m5AorainJvwdn",
+  "drive_url": "https://drive.google.com/file/d/1QrWTzrjrZo8rZi4e463m5AorainJvwdn/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1QrWTzrjrZo8rZi4e463m5AorainJvwdn&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
+ },
+ {
   "id": "maangchi-s-real-korean-cooking-unknown",
   "title": "Maangchi's Real Korean Cooking",
   "author": "Maangchi",
@@ -11487,6 +11734,32 @@
   "is_fun_pick": true,
   "enriched": "2026-11-27",
   "pitch_source": "verified (book file)"
+ },
+ {
+  "title": "Main Mrityu Sikhata Hun",
+  "author": "Bhagwan Rajneesh",
+  "id": "osho-rajneesh-main-mrityu-sikhata-hun-unknown",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://covers.openlibrary.org/b/id/5468142-L.jpg",
+  "pitch": "",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1M1RcBtqVBidEHIb_614d4LDuyO1Zhw_X",
+  "drive_url": "https://drive.google.com/file/d/1M1RcBtqVBidEHIb_614d4LDuyO1Zhw_X/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1M1RcBtqVBidEHIb_614d4LDuyO1Zhw_X&export=download",
+  "format": "PDF",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "pitch_source": "blanked (no verified synopsis found)"
  },
  {
   "id": "make-time-jake-knapp-john-zeratsky",
@@ -16856,6 +17129,34 @@
   "added": "2026-06-12",
   "first_seen": "",
   "cover_source": "verified",
+  "no_cover": false
+ },
+ {
+  "title": "Socrates Poisoned Again After 25 Centuries",
+  "author": "Osho",
+  "id": "socrates-poisoned-again-after-25-centuries-osho",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "covers/18LeVRGvE5zZ0lxN5jA4nVHq5wE6BtTME.jpg",
+  "pitch": "",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "18LeVRGvE5zZ0lxN5jA4nVHq5wE6BtTME",
+  "drive_url": "https://drive.google.com/file/d/18LeVRGvE5zZ0lxN5jA4nVHq5wE6BtTME/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=18LeVRGvE5zZ0lxN5jA4nVHq5wE6BtTME&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "pitch_source": "blanked (no verified synopsis found)",
   "no_cover": false
  },
  {
@@ -22398,6 +22699,34 @@
   "no_cover": false
  },
  {
+  "title": "The Magic of Self-Respect: Awakening to Yo",
+  "author": "Osho",
+  "id": "the-magic-of-self-respect-awakening-to-yo-osho",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication/9a/3d/a2/mzi.uoofqmye.jpg/1000x1000bb.jpg",
+  "pitch": "So much of the experience of everyday life, says Osho in this insightful guide, is shaped by religious and social conditioning — and we are not even aware of the fact. We are constantly being pulled away from the unique nature that is our birthright. In place of that original and unique self, a false self called the “ego” is constructed that eventually gains control of our creativity, our ideas about what it means to be successful, our relationships, and our very experience of who we are. At the same time, he argues, the collection of egos known as “society” shapes our political, educational, and religious institutions, which in turn combine to force the same old patterns onto new generations. In this book, Osho shows how to discard these old patterns in favor of a new and nurturing trinity of watchfulness, awareness, and alertness. The bundled DVD lets readers directly experience the insights of this important modern mystic.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1oSupP9yRJbgyrxfY7T1zOfm2hUDFYS55",
+  "drive_url": "https://drive.google.com/file/d/1oSupP9yRJbgyrxfY7T1zOfm2hUDFYS55/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1oSupP9yRJbgyrxfY7T1zOfm2hUDFYS55&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
+ },
+ {
   "id": "the-making-of-a-manager-julie-zhuo",
   "title": "The Making of a Manager",
   "author": "Julie Zhuo",
@@ -26700,6 +27029,34 @@
   ],
   "added": "2026-10-16",
   "first_seen": ""
+ },
+ {
+  "title": "Trust",
+  "author": "Osho",
+  "id": "trust-osho",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/4c/d4/7e/4cd47e7f-6033-1a7f-dd86-f959d7bca9c0/9781250110473.jpg/1000x1000bb.jpg",
+  "pitch": "Discover the power of authentic trust and break free from the limitations of belief systems in this transformative book by renowned spiritual teacher Osho. In Trust : Living Spontaneously and Embracing Life, Osho, one of the greatest spiritual teachers of the twentieth century, discusses the importance of believing in our own ideals and truths rather than succumbing to powerful societal influences. He argues that the traditional institutions of religion, ideology, politics, and family are no longer relevant or trustworthy. Osho distinguishes between authentic trust, which comes from within, and the false substitutes of \"belief\" and \"faith\" imposed by external institutions as mechanisms of control. He encourages readers to rediscover and reclaim the innate trust born within each individual, honoring questions and doubts as pathways to unique, authentic truth. Challenging readers to examine and break free from conditioned belief systems and prejudices, Osho invites us to enjoy life in all its richness. Described by the Sunday Times of London as one of the \"1000 Makers of the 20th Century\" and by Sunday Mid-Day (India) as one of the ten people—along with Gandhi, Nehru, and Buddha—who have changed the destiny of India, Osho's influence continues to grow, reaching seekers of all ages worldwide.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1BA6CdHil254_6uCZ69N3t8ORLYTJpaKo",
+  "drive_url": "https://drive.google.com/file/d/1BA6CdHil254_6uCZ69N3t8ORLYTJpaKo/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1BA6CdHil254_6uCZ69N3t8ORLYTJpaKo&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
  },
  {
   "id": "monogatari-series-volume-13-tsukimonogatari",
@@ -32877,7 +33234,7 @@
   "id": "a-few-good-men-1992-unknown",
   "category": "Screenplays",
   "cover_url": "https://m.media-amazon.com/images/M/MV5BOGVhMTUwYzEtZGQ1ZC00Nzg1LTk0OGUtMDk0NDM0ZmZlN2E0XkEyXkFqcGc@._V1_SX600.jpg",
-  "pitch": "",
+  "pitch": "A few good men is a court-martial thriller in which two marines stationed in Guantanamo Bay, are accused of the death of a weaker marine in their unit. Dan Kaffee, a dispassionate attorney in the U.S. Navy is goaded on by a righteous-minded female co-counsel, Lieutenant Jo Gallaway, to make an argument rather than plea bargain. The play unfolds revealing the practice of unsanctioned hazing activity at the base and a cover-up authorized from the top Commanding Officer Colonel Roy Jessup.",
   "why_love": "",
   "quotes": [],
   "has_quote_bank": false,
@@ -32895,7 +33252,7 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)",
+  "pitch_source": "verified (Open Library)",
   "cover_source": "poster",
   "no_cover": false
  },
@@ -33073,7 +33430,7 @@
   "id": "baby-driver-2017-unknown",
   "category": "Screenplays",
   "cover_url": "https://m.media-amazon.com/images/M/MV5BMjM3MjQ1MzkxNl5BMl5BanBnXkFtZTgwODk1ODgyMjI@._V1_SX600.jpg",
-  "pitch": "",
+  "pitch": "When a getaway driver is persuaded into working for a crime boss, he finds himself partaking in an operation that is doomed to fail.",
   "why_love": "",
   "quotes": [],
   "has_quote_bank": false,
@@ -33091,7 +33448,7 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)",
+  "pitch_source": "verified (Open Library)",
   "cover_source": "poster",
   "no_cover": false
  },
@@ -33186,7 +33543,7 @@
   "id": "django-unchained-2012-unknown",
   "category": "Screenplays",
   "cover_url": "https://m.media-amazon.com/images/M/MV5BMjIyNTQ5NjQ1OV5BMl5BanBnXkFtZTcwODg1MDU4OA@@._V1_SX600.jpg",
-  "pitch": "",
+  "pitch": "For the first time in print, the Academy Award-winning screenplay of the blockbuster film DJANGO UNCHAINED, with scenes that didn't make the final cut, an introduction by a film scholar, and a foreword written by Quentin Tarantino. \n\nIn Tarantino's most recent film, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner with the help of a German bounty hunter-a role that won Christoph Waltz an Academy Award. With new cover art envisioned by Tarantino himself, DJANGO UNCHAINED, along with Kill Bill and Pulp Fiction, will be designed to look great as a stand-alone, but also to coordinate as a complete collector's set for the Tarantino fan.",
   "why_love": "",
   "quotes": [],
   "has_quote_bank": false,
@@ -33204,7 +33561,7 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)",
+  "pitch_source": "verified (Open Library)",
   "cover_source": "poster",
   "no_cover": false
  },
@@ -34092,7 +34449,7 @@
   "id": "the-breakfast-club-1985-unknown",
   "category": "Screenplays",
   "cover_url": "https://m.media-amazon.com/images/M/MV5BZTZiMGU1MWMtNjk0Yi00ZjNjLTljMDEtMDhkNGE2OWY3YzZiXkEyXkFqcGc@._V1_SX600.jpg",
-  "pitch": "",
+  "pitch": "Five teenagers with nothing in common spend a Saturday detention in the school library.",
   "why_love": "",
   "quotes": [],
   "has_quote_bank": false,
@@ -34110,7 +34467,7 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)",
+  "pitch_source": "verified (Open Library)",
   "cover_source": "poster",
   "no_cover": false
  },

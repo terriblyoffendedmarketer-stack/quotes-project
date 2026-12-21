@@ -1,6 +1,6 @@
 # Synopsis check — 2026-12-21
 
-743 checked, 138 wrong/unusable. Replaced: 0, blanked: 138.
+755 checked, 147 wrong/unusable. Replaced: 8, blanked: 139.
 
 | Book | Problem | Actually about | New synopsis from |
 |---|---|---|---|
@@ -9,6 +9,7 @@
 | The 6 Rules of Fiction — Tiago Amaral | empty |  | — (blank) |
 | The 9 Shots Guide — Tim Runia | empty |  | — (blank) |
 | The Book of Ramen — Mike Satinover | empty |  | — (blank) |
+| 202 Jokes of Mulla Nasrudin — Osho | empty |  | — (blank) |
 | 99 Ways to Tell a Story: Exercises in Style — Matt Madden | empty |  | — (blank) |
 | A Handmaids Tale — Margaret Atwood | empty |  | — (blank) |
 | A Man of Means — P. G. Wodehouse | empty |  | — (blank) |
@@ -20,6 +21,9 @@
 | Chess for Zebras: Thinking Differently About Black and White — Jonathan Rowson | empty |  | — (blank) |
 | Confessions of a Conjuror — Derren Brown | empty |  | — (blank) |
 | Dostoevsky: Language, Faith and Fiction — Rowan Williams | empty |  | — (blank) |
+| Dune 03: Children of Dune — Frank Herbert | empty |  | — (blank) |
+| Everyday Osho — Osho | empty |  | Apple Books |
+| Forgiveness The Strength Lies in Anger — Osho | empty |  | Apple Books |
 | Frogs into Princes — Richard Bandler & John Grinder | empty |  | — (blank) |
 | Fyodor Dostoevsky: Reading Order & Chronological Guide — Fyodor Dostoevsky | empty |  | — (blank) |
 | Good Stories (Future Science Fiction Digest) — Ken Liu | empty |  | — (blank) |
@@ -30,6 +34,9 @@
 | Koyomimonogatari (Part 1) (Monogatari, Vol. 14) — NisiOisin | empty |  | — (blank) |
 | Kubitsuri High School (Zaregoto, Vol. 3) — NisiOisin | empty |  | — (blank) |
 | Language and Symbolic Systems — Yuen Ren Chao | empty |  | — (blank) |
+| Learning to Silence the Mind — Osho International Foundation | empty |  | — (blank) |
+| LSD: Shortcut To False Samadhi — Osho | empty |  | — (blank) |
+| Main Mrityu Sikhata Hun — Bhagwan Rajneesh | empty |  | — (blank) |
 | Memoirs of Robert-Houdin — Jean-Eugène Robert-Houdin | empty |  | — (blank) |
 | Nisemonogatari (Part 1) (Monogatari, Vol. 4) — NisiOisin | empty |  | — (blank) |
 | Nisemonogatari (Part 2) (Monogatari, Vol. 5) — NisiOisin | empty |  | — (blank) |
@@ -38,6 +45,7 @@
 | Second Look: A Magazine of Stories, Essays & Ideas (Issue One) — Various Authors | empty |  | — (blank) |
 | Selected Essays — George Orwell | empty |  | — (blank) |
 | Short Storybaazi — Divya Prakash Dubey | empty |  | — (blank) |
+| Socrates Poisoned Again After 25 Centuries — Osho | empty |  | — (blank) |
 | Super Power Memory — Harry Lorayne | empty |  | — (blank) |
 | Systemantics: How Systems Work and Especially How They Fail — John Gall | empty |  | — (blank) |
 | The Annotated Critical Laozi (Tao Te Ching) — Laozi | empty |  | — (blank) |
@@ -49,6 +57,7 @@
 | The Great Business Reformation: How AI Agents Are Rewriting the Rules of Enterprise — Anonymous | empty |  | — (blank) |
 | The Great Indian Novel — Shashi Tharoor | empty |  | — (blank) |
 | The Kubikiri Cycle (Zaregoto, Vol. 1) — NisiOisin | empty |  | — (blank) |
+| The Magic of Self-Respect: Awakening to Yo — Osho | empty |  | Apple Books |
 | The Mother — Natalia Ginzburg | empty |  | — (blank) |
 | The Network State — Balaji Srinivasan | empty |  | — (blank) |
 | The New Control Society — Jon Askonas | empty |  | — (blank) |
@@ -59,6 +68,7 @@
 | The Sailor Who Fell from Grace with the Se — YUKIO MISHIMA | empty |  | — (blank) |
 | The Stream of Homer: On Story, Heroism, and the River That Runs Underneath Everything — Anonymous | empty |  | — (blank) |
 | The Work of Art in the Age of Mechanical Reproduction — Walter Benjamin | empty |  | — (blank) |
+| Trust — Osho | empty |  | Apple Books |
 | What Is Dialectical Materialism? A Study Guide — Rob Sewell | empty |  | — (blank) |
 | Writers and Writings — essays on the craft from master storytellers | empty |  | — (blank) |
 | Writing Craft Essays — Chuck Palahniuk | empty |  | — (blank) |
@@ -106,41 +116,40 @@
 | Ultimate Secrets of Card Magic — Dai Vernon | empty |  | — (blank) |
 | Vintage Newspaper Substack Cover — Unknown | empty |  | — (blank) |
 | Williamsons Wonders — Richard Kaufman | empty |  | — (blank) |
-| A Few Good Men 1992 — Unknown | empty |  | — (blank) |
-| Adolescence 103 Episode 3 2025 — Unknown | empty |  | — (blank) |
+| A Few Good Men (Screenplay) — Aaron Sorkin | empty |  | Open Library |
+| Adolescence: Episode 3 (Teleplay) — Stephen Graham & Jack Thorne | empty |  | — (blank) |
 | American Fiction (Screenplay) — Cord Jefferson | empty |  | — (blank) |
-| Anora-2024 — Unknown | empty |  | — (blank) |
+| Anora (Screenplay) — Sean Baker | empty |  | — (blank) |
 | Arrival (Screenplay) — Eric Heisserer (based on Ted Chiang) | empty |  | — (blank) |
-| Baby Driver 2017 — Unknown | empty |  | — (blank) |
-| Django Unchained 2012 — Unknown | empty |  | — (blank) |
+| Baby Driver (Screenplay) — Edgar Wright | empty |  | Open Library |
+| Django Unchained (Screenplay) — Quentin Tarantino | empty |  | Open Library |
 | Everything Everywhere All at Once (Screenplay) — Daniel Kwan & Daniel Scheinert (Daniels) | empty |  | — (blank) |
-| Everything Everywhere All at Once 2022 — Unknown | empty |  | — (blank) |
-| Fight Club 1999 — Unknown | empty |  | — (blank) |
+| Fight Club (Screenplay) — Jim Uhls (based on Chuck Palahniuk) | empty |  | — (blank) |
 | Gangs of Wasseypur: Part 1 (Screenplay) — Anurag Kashyap, Zeishan Quadri, Akhilesh Jaiswal & Sachin Ladia | empty |  | — (blank) |
 | Groundhog Day (Screenplay) — Danny Rubin & Harold Ramis | empty |  | — (blank) |
-| Hot Fuzz 2007 — Unknown | empty |  | — (blank) |
+| Hot Fuzz (Screenplay) — Simon Pegg & Edgar Wright | empty |  | — (blank) |
 | Jojo Rabbit (Screenplay) — Taika Waititi | empty |  | — (blank) |
 | Logan (Screenplay) — James Mangold, Scott Frank & Michael Green | empty |  | — (blank) |
 | Mard Ko Dard Nahi Hota (Screenplay) — Vasan Bala | empty |  | — (blank) |
 | Masaan (Screenplay) — Varun Grover (dir. Neeraj Ghaywan) | empty |  | — (blank) |
-| Obsession-2026 — Unknown | empty |  | — (blank) |
+| Obsession (Screenplay) — Curry Barker | empty |  | — (blank) |
 | Oldboy (올드보이 Screenplay) — Park Chan-wook, Hwang Jo-yun & Lim Joon-hyung | empty |  | — (blank) |
 | Parasite (기생충 Screenplay) — Bong Joon-ho & Han Jin-won | empty |  | — (blank) |
-| Past Lives 2023 — Unknown | empty |  | — (blank) |
-| Poor Things 2023 — Unknown | empty |  | — (blank) |
-| Project Hail Mary 2026 — Unknown | empty |  | — (blank) |
-| Pulp Fiction 1994 — Unknown | empty |  | — (blank) |
-| Reservoir Dogs 1992 — Unknown | empty |  | — (blank) |
-| Scrubs 101 My First Day 2001 — Unknown | empty |  | — (blank) |
-| Severance 210 Cold Harbor 2025 — Unknown | empty |  | — (blank) |
-| Shaun of the Dead 2004 — Unknown | empty |  | — (blank) |
-| Social Network the May 28 09 — Unknown | empty |  | — (blank) |
-| Ted Lasso 101 Pilot 2020 — Unknown | empty |  | — (blank) |
-| Ted Lasso 205 Rainbow 2021 — Unknown | empty |  | — (blank) |
-| The Breakfast Club 1985 — Unknown | empty |  | — (blank) |
-| The Interview 2014 — Unknown | empty |  | — (blank) |
+| Past Lives (Screenplay) — Celine Song | empty |  | — (blank) |
+| Poor Things (Screenplay) — Tony McNamara (based on Alasdair Gray) | empty |  | — (blank) |
+| Project Hail Mary (Screenplay) — Drew Goddard (based on Andy Weir) | empty |  | — (blank) |
+| Pulp Fiction (Screenplay) — Quentin Tarantino & Roger Avary | empty |  | — (blank) |
+| Reservoir Dogs (Screenplay) — Quentin Tarantino | empty |  | — (blank) |
+| Scrubs: My First Day (Teleplay) — Bill Lawrence | empty |  | — (blank) |
+| Severance: Cold Harbor (Teleplay) — Dan Erickson | empty |  | — (blank) |
+| Shaun of the Dead (Screenplay) — Simon Pegg & Edgar Wright | empty |  | — (blank) |
+| Ted Lasso: Pilot (Teleplay) — Jason Sudeikis & Bill Lawrence | empty |  | — (blank) |
+| Ted Lasso: Rainbow (Teleplay) — Bill Wrubel | empty |  | — (blank) |
+| The Breakfast Club (Screenplay) — John Hughes | empty |  | Open Library |
+| The Interview (Screenplay) — Dan Sterling | empty |  | — (blank) |
 | The Lunchbox (Screenplay) — Ritesh Batra | empty |  | — (blank) |
 | The Martian (Screenplay) — Drew Goddard (dir. Ridley Scott) | empty |  | — (blank) |
+| The Social Network (Screenplay) — Aaron Sorkin | empty |  | — (blank) |
 | Tumbbad (Screenplay) — Mitesh Shah, Adesh Prasad, Rahi Anil Barve & Anand Gandhi | empty |  | — (blank) |
 
 Unsure (left as is): Awara Bheed Ke Khatare; Best Of Satyajit Ray; Boom: Bubbles and the End of Stagnation; Burn It Down! Feminist Manifestos for the Revolution; Can't Hurt Me; Chronicles of a Liquid Society; Did Somebody Say Totalitarianism?; Everybody Lies: Big Data, New Data, and What the Internet Can Tell Us About Who We Really Are; Feline Philosophy: Cats and the Meaning of Life; Four Thousand Weeks: Time Management for Mortals; Gods and Godmen of India; Greenlights; Lessons in Stoicism; Local Woman Missing; Meditations (trans. Gregory Hays); Mirror Maker Simplified; Nithalle Ki Diary; Nothing Lasts Forever; On Animals; Only Dull People Are Brilliant at Breakfast; Playing Big; Poonachi; Scene 75; Skeleton Creek; Strange Pictures; The Art of Choosing; The Consolations of Philosophy; The Hard Thing About Hard Things; The School of Life; The Seven Principles for Making Marriage Work; Vikalang Shraddha Ka Daur; We Used to Live Here: A Novel; What Moves the Dead; Your Ad Ignored Here; A Self-Help Guide for Copywriters; How to Research Anything: Smart Research Habits for Curious Adults

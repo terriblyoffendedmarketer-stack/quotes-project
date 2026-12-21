@@ -3586,5 +3586,57 @@
  "062f694753a0d4176e1b8ad3b51c9c1718faf5a2": {
   "verdict": "not_a_synopsis",
   "actually_about": "author bio of Richard Millington"
+ },
+ "3be23faa03d2bc0fe9d0b60a9e58f89476a172d6": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "f1f8434e3c6074d54a6a68da54cbf6b439e20317": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "755b58387ae13c38cdc537e4e489b654a2a57f99": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "551859faec47fc2ab9668edf6e26bc3266205327": {
+  "verdict": "wrong_book",
+  "actually_about": "Dune by Frank Herbert"
+ },
+ "125b97381001b0c164f2c049c16b1143a0df943c": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "6fb4ce54db7a94036910695e394ba84d5d961b2c": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "414add79f21afada6f2b0f2278913172b2400879": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "2e9c590f28aa5d6f7a0b820f7797974e1010e896": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "a5bbfacb503ab3363cd16514983a8cca182ff938": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "c272b108172303e6a7d6eb0da8beaf72c686ebd9": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "d459eca4b469e97b596d1bb1504eb06d38f133ac": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "74382cae0d1de33f0154ca587e544eca9c49ee29": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "737b2fb2a7bed9ad263af876b793063d235eda61": {
+  "verdict": "right",
+  "actually_about": ""
  }
 }

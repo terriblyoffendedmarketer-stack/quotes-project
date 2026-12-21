@@ -3888,8 +3888,8 @@
    "pitch_source": "blanked (no verified synopsis found)"
   },
   "a-few-good-men-1992-unknown": {
-   "pitch": "",
-   "pitch_source": "blanked (no verified synopsis found)",
+   "pitch": "A few good men is a court-martial thriller in which two marines stationed in Guantanamo Bay, are accused of the death of a weaker marine in their unit. Dan Kaffee, a dispassionate attorney in the U.S. Navy is goaded on by a righteous-minded female co-counsel, Lieutenant Jo Gallaway, to make an argument rather than plea bargain. The play unfolds revealing the practice of unsanctioned hazing activity at the base and a cover-up authorized from the top Commanding Officer Colonel Roy Jessup.",
+   "pitch_source": "verified (Open Library)",
    "cover_url": "https://m.media-amazon.com/images/M/MV5BOGVhMTUwYzEtZGQ1ZC00Nzg1LTk0OGUtMDk0NDM0ZmZlN2E0XkEyXkFqcGc@._V1_SX600.jpg",
    "cover_source": "poster"
   },
@@ -3906,14 +3906,14 @@
    "cover_source": "poster"
   },
   "baby-driver-2017-unknown": {
-   "pitch": "",
-   "pitch_source": "blanked (no verified synopsis found)",
+   "pitch": "When a getaway driver is persuaded into working for a crime boss, he finds himself partaking in an operation that is doomed to fail.",
+   "pitch_source": "verified (Open Library)",
    "cover_url": "https://m.media-amazon.com/images/M/MV5BMjM3MjQ1MzkxNl5BMl5BanBnXkFtZTgwODk1ODgyMjI@._V1_SX600.jpg",
    "cover_source": "poster"
   },
   "django-unchained-2012-unknown": {
-   "pitch": "",
-   "pitch_source": "blanked (no verified synopsis found)",
+   "pitch": "For the first time in print, the Academy Award-winning screenplay of the blockbuster film DJANGO UNCHAINED, with scenes that didn't make the final cut, an introduction by a film scholar, and a foreword written by Quentin Tarantino. \n\nIn Tarantino's most recent film, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner with the help of a German bounty hunter-a role that won Christoph Waltz an Academy Award. With new cover art envisioned by Tarantino himself, DJANGO UNCHAINED, along with Kill Bill and Pulp Fiction, will be designed to look great as a stand-alone, but also to coordinate as a complete collector's set for the Tarantino fan.",
+   "pitch_source": "verified (Open Library)",
    "cover_url": "https://m.media-amazon.com/images/M/MV5BMjIyNTQ5NjQ1OV5BMl5BanBnXkFtZTcwODg1MDU4OA@@._V1_SX600.jpg",
    "cover_source": "poster"
   },
@@ -4006,8 +4006,8 @@
    "cover_source": "poster"
   },
   "the-breakfast-club-1985-unknown": {
-   "pitch": "",
-   "pitch_source": "blanked (no verified synopsis found)",
+   "pitch": "Five teenagers with nothing in common spend a Saturday detention in the school library.",
+   "pitch_source": "verified (Open Library)",
    "cover_url": "https://m.media-amazon.com/images/M/MV5BZTZiMGU1MWMtNjk0Yi00ZjNjLTljMDEtMDhkNGE2OWY3YzZiXkEyXkFqcGc@._V1_SX600.jpg",
    "cover_source": "poster"
   },
@@ -4032,6 +4032,74 @@
   "snowpiercer-screenplay-bong-joon-ho-kelly-masterson": {
    "cover_url": "https://m.media-amazon.com/images/M/MV5BMTQ3NzA1MTY3MV5BMl5BanBnXkFtZTgwNzE2Mzg5MTE@._V1_SX600.jpg",
    "cover_source": "poster"
+  },
+  "202-jokes-of-mulla-nasrudin-osho": {
+   "cover_url": "covers/1XhQzwn7nBSlURODqIXR0DXcnaSpZmDow.jpg",
+   "cover_source": "verified",
+   "pitch": "",
+   "pitch_source": "blanked (no verified synopsis found)"
+  },
+  "a-field-guide-to-getting-lost-rebecca-solnit": {
+   "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/8e/20/72/8e2072f2-2783-a989-d568-0573aacd3a0e/9781101118719.d.jpg/1000x1000bb.jpg",
+   "cover_source": "verified"
+  },
+  "chip-war-chris-miller": {
+   "cover_url": "https://covers.openlibrary.org/b/isbn/9781982172022-L.jpg",
+   "cover_source": "verified"
+  },
+  "dune-03-children-of-dune-frank-herbert": {
+   "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/1000x1000bb.jpg",
+   "cover_source": "verified",
+   "pitch": "",
+   "pitch_source": "blanked (no verified synopsis found)"
+  },
+  "dune-messiah-frank-herbert": {
+   "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1c/22/c1/1c22c1a6-5be1-2ce9-3ee3-d2e0ebba1ed3/9781101157879.d.jpg/1000x1000bb.jpg",
+   "cover_source": "verified"
+  },
+  "everyday-osho-osho": {
+   "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/13/05/dd/1305dda5-01ba-9891-cdf9-65f9be7b27ca/9781250782274.jpg/1000x1000bb.jpg",
+   "cover_source": "verified",
+   "pitch": "The Everyday Osho provides brief daily meditations to build a life-changing year of practice. Everyday Osho features 365 short meditations that offer insights into living fully in the here and now. Each brief text is thoughtful and inspiring and the perfect length for starting a daily meditation practice. With topics that range from gratitude to nature to philosophy to love, Everyday Osho contains a full year of meditation and inspiration. For decades, the insights of Osho have delighted and challenged spiritual seekers. Everyday Osho offers readers daily encouragement to live fully, integrating body, mind, and spirit.",
+   "pitch_source": "verified (Apple Books)"
+  },
+  "forgiveness-the-strength-lies-in-anger-osho": {
+   "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/ca/6a/b7/ca6ab769-8101-ac33-c10c-9ff89ae17ac5/9781250786357.jpg/1000x1000bb.jpg",
+   "cover_source": "verified",
+   "pitch": "\"Forgiveness simply means you accept the person as he is, you still love him the way he is.\" - Osho Forgiveness is the thirteenth title in the Osho bestselling Insights for a New Way of Living series. The popular Insights for a New Way of Living challenges readers to examine and break free of the conditioned belief systems and the prejudices that limit their capacity to live life in all its richness. The books shine light on beliefs and attitudes that prevent individuals from being their true selves. The text is an artful mix of compassion and humor, and readers are encouraged to confront what they would most like to avoid, which in turn provides the key to true insight and power.",
+   "pitch_source": "verified (Apple Books)"
+  },
+  "lsd-shortcut-to-false-samadhi-osho": {
+   "cover_url": "covers/1QrWTzrjrZo8rZi4e463m5AorainJvwdn.jpg",
+   "cover_source": "verified",
+   "pitch": "",
+   "pitch_source": "blanked (no verified synopsis found)"
+  },
+  "socrates-poisoned-again-after-25-centuries-osho": {
+   "cover_url": "covers/18LeVRGvE5zZ0lxN5jA4nVHq5wE6BtTME.jpg",
+   "cover_source": "verified",
+   "pitch": "",
+   "pitch_source": "blanked (no verified synopsis found)"
+  },
+  "the-magic-of-self-respect-awakening-to-yo-osho": {
+   "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication/9a/3d/a2/mzi.uoofqmye.jpg/1000x1000bb.jpg",
+   "cover_source": "verified",
+   "pitch": "So much of the experience of everyday life, says Osho in this insightful guide, is shaped by religious and social conditioning — and we are not even aware of the fact. We are constantly being pulled away from the unique nature that is our birthright. In place of that original and unique self, a false self called the “ego” is constructed that eventually gains control of our creativity, our ideas about what it means to be successful, our relationships, and our very experience of who we are. At the same time, he argues, the collection of egos known as “society” shapes our political, educational, and religious institutions, which in turn combine to force the same old patterns onto new generations. In this book, Osho shows how to discard these old patterns in favor of a new and nurturing trinity of watchfulness, awareness, and alertness. The bundled DVD lets readers directly experience the insights of this important modern mystic.",
+   "pitch_source": "verified (Apple Books)"
+  },
+  "trust-osho": {
+   "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/4c/d4/7e/4cd47e7f-6033-1a7f-dd86-f959d7bca9c0/9781250110473.jpg/1000x1000bb.jpg",
+   "cover_source": "verified",
+   "pitch": "Discover the power of authentic trust and break free from the limitations of belief systems in this transformative book by renowned spiritual teacher Osho. In Trust : Living Spontaneously and Embracing Life, Osho, one of the greatest spiritual teachers of the twentieth century, discusses the importance of believing in our own ideals and truths rather than succumbing to powerful societal influences. He argues that the traditional institutions of religion, ideology, politics, and family are no longer relevant or trustworthy. Osho distinguishes between authentic trust, which comes from within, and the false substitutes of \"belief\" and \"faith\" imposed by external institutions as mechanisms of control. He encourages readers to rediscover and reclaim the innate trust born within each individual, honoring questions and doubts as pathways to unique, authentic truth. Challenging readers to examine and break free from conditioned belief systems and prejudices, Osho invites us to enjoy life in all its richness. Described by the Sunday Times of London as one of the \"1000 Makers of the 20th Century\" and by Sunday Mid-Day (India) as one of the ten people—along with Gandhi, Nehru, and Buddha—who have changed the destiny of India, Osho's influence continues to grow, reaching seekers of all ages worldwide.",
+   "pitch_source": "verified (Apple Books)"
+  },
+  "learning-to-silence-the-mind-osho": {
+   "pitch": "",
+   "pitch_source": "blanked (no verified synopsis found)"
+  },
+  "osho-rajneesh-main-mrityu-sikhata-hun-unknown": {
+   "pitch": "",
+   "pitch_source": "blanked (no verified synopsis found)"
   }
  }
 }

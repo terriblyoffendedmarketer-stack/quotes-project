@@ -690,16 +690,6 @@
   "modified": "2021-02-07T12:13:34"
  },
  {
-  "id": "1gu2DBry4elI-YJbbwF6mTT3vvrAF6JhQ",
-  "path": "Fiction ／ non fiction/'Salem's Lot - Stephen King.epub",
-  "filename": "'Salem's Lot - Stephen King.epub",
-  "folder": "Fiction ／ non fiction",
-  "ext": "epub",
-  "mime": "application/epub+zip",
-  "size_bytes": 1931361,
-  "modified": "2026-12-17T15:54:29"
- },
- {
   "id": "1a2-6nlS8wbiO2RZtptan6a3MZl4kZCeR",
   "path": "Fiction ／ non fiction/1984 - George Orwell.epub",
   "filename": "1984 - George Orwell.epub",
@@ -3590,6 +3580,16 @@
   "modified": "2026-11-22T23:53:50"
  },
  {
+  "id": "1M1RcBtqVBidEHIb_614d4LDuyO1Zhw_X",
+  "path": "Fiction ／ non fiction/Osho_Rajneesh_Main_Mrityu_Sikhata_Hun.pdf",
+  "filename": "Osho_Rajneesh_Main_Mrityu_Sikhata_Hun.pdf",
+  "folder": "Fiction ／ non fiction",
+  "ext": "pdf",
+  "mime": "application/pdf",
+  "size_bytes": 2799620,
+  "modified": "2026-12-21T21:03:41"
+ },
+ {
   "id": "1Pa-WGDQ5KVxUaGvrTSAAsR1TSC7SxYIw",
   "path": "Fiction ／ non fiction/Othello - William Shakespeare.epub",
   "filename": "Othello - William Shakespeare.epub",
@@ -4058,6 +4058,16 @@
   "mime": "application/epub+zip",
   "size_bytes": 177410,
   "modified": "2026-09-28T17:32:15"
+ },
+ {
+  "id": "1gu2DBry4elI-YJbbwF6mTT3vvrAF6JhQ",
+  "path": "Fiction ／ non fiction/Salem's Lot - Stephen King.epub",
+  "filename": "Salem's Lot - Stephen King.epub",
+  "folder": "Fiction ／ non fiction",
+  "ext": "epub",
+  "mime": "application/epub+zip",
+  "size_bytes": 1931361,
+  "modified": "2026-12-21T17:17:09"
  },
  {
   "id": "1hJvzeb6BKP6ICs-IlgBpdKN89nw1Z7Vc",
@@ -6578,6 +6588,126 @@
   "mime": "application/epub+zip",
   "size_bytes": 385385,
   "modified": "2026-11-06T00:09:11"
+ },
+ {
+  "id": "1XhQzwn7nBSlURODqIXR0DXcnaSpZmDow",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_202_Jokes_of_Mulla_Nasrudin_-_Osho.epub",
+  "filename": "_OceanofPDF.com_202_Jokes_of_Mulla_Nasrudin_-_Osho.epub",
+  "folder": "Fiction ／ non fiction",
+  "ext": "epub",
+  "mime": "application/epub+zip",
+  "size_bytes": 62795,
+  "modified": "2026-12-21T21:03:40"
+ },
+ {
+  "id": "1qyEpeBy8xPgrY3BIVXdBaGilFpIAGskS",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_A_Field_Guide_to_Getting_Lost_-_Rebecca_Solnit.epub",
+  "filename": "_OceanofPDF.com_A_Field_Guide_to_Getting_Lost_-_Rebecca_Solnit.epub",
+  "folder": "Fiction ／ non fiction",
+  "ext": "epub",
+  "mime": "application/epub+zip",
+  "size_bytes": 161921,
+  "modified": "2026-12-21T21:03:41"
+ },
+ {
+  "id": "1fsIDt0SQ2SAPcoe5owkeERX5jKmU_U7J",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_Chip_War_-_Chris_Miller.epub",
+  "filename": "_OceanofPDF.com_Chip_War_-_Chris_Miller.epub",
+  "folder": "Fiction ／ non fiction",
+  "ext": "epub",
+  "mime": "application/epub+zip",
+  "size_bytes": 21470465,
+  "modified": "2026-12-21T21:03:40"
+ },
+ {
+  "id": "1utltYpgJiiftffmmwWPDIbypZqKfBFlb",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_Dune_03_-_Children_of_Dune_-_Frank_Herbert.epub",
+  "filename": "_OceanofPDF.com_Dune_03_-_Children_of_Dune_-_Frank_Herbert.epub",
+  "folder": "Fiction ／ non fiction",
+  "ext": "epub",
+  "mime": "application/epub+zip",
+  "size_bytes": 359083,
+  "modified": "2026-12-21T17:15:30"
+ },
+ {
+  "id": "13dwT39uQjLFTV7SfG3qGFHIxpUZC-D5x",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_Everyday_Osho_-_Osho.epub",
+  "filename": "_OceanofPDF.com_Everyday_Osho_-_Osho.epub",
+  "folder": "Fiction ／ non fiction",
+  "ext": "epub",
+  "mime": "application/epub+zip",
+  "size_bytes": 6972730,
+  "modified": "2026-12-21T21:03:41"
+ },
+ {
+  "id": "15PsytfBPt0XvU3PwpcBlACRNdWAfKWxE",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_Forgiveness_The_Strength_Lies_in_Anger_-_Osho.epub",
+  "filename": "_OceanofPDF.com_Forgiveness_The_Strength_Lies_in_Anger_-_Osho.epub",
+  "folder": "Fiction ／ non fiction",
+  "ext": "epub",
+  "mime": "application/epub+zip",
+  "size_bytes": 1375109,
+  "modified": "2026-12-21T21:03:41"
+ },
+ {
+  "id": "1QrWTzrjrZo8rZi4e463m5AorainJvwdn",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_LSD__Shortcut_To_False_Samadhi_-_Osho.epub",
+  "filename": "_OceanofPDF.com_LSD__Shortcut_To_False_Samadhi_-_Osho.epub",
+  "folder": "Fiction ／ non fiction",
+  "ext": "epub",
+  "mime": "application/epub+zip",
+  "size_bytes": 35615,
+  "modified": "2026-12-21T21:03:40"
+ },
+ {
+  "id": "1WWSkDVSCtkniXoMeVw2NImQnA4BYvdU4",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_Learning_to_silence_the_mind_-_Osho.epub",
+  "filename": "_OceanofPDF.com_Learning_to_silence_the_mind_-_Osho.epub",
+  "folder": "Fiction ／ non fiction",
+  "ext": "epub",
+  "mime": "application/epub+zip",
+  "size_bytes": 626758,
+  "modified": "2026-12-21T21:03:40"
+ },
+ {
+  "id": "18LeVRGvE5zZ0lxN5jA4nVHq5wE6BtTME",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_Socrates_Poisoned_Again_After_25_Centuries_-_Osho.epub",
+  "filename": "_OceanofPDF.com_Socrates_Poisoned_Again_After_25_Centuries_-_Osho.epub",
+  "folder": "Fiction ／ non fiction",
+  "ext": "epub",
+  "mime": "application/epub+zip",
+  "size_bytes": 409727,
+  "modified": "2026-12-21T21:03:40"
+ },
+ {
+  "id": "1oSupP9yRJbgyrxfY7T1zOfm2hUDFYS55",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_The_Magic_of_Self-Respect__Awakening_to_yo_-_Osho.epub",
+  "filename": "_OceanofPDF.com_The_Magic_of_Self-Respect__Awakening_to_yo_-_Osho.epub",
+  "folder": "Fiction ／ non fiction",
+  "ext": "epub",
+  "mime": "application/epub+zip",
+  "size_bytes": 294028,
+  "modified": "2026-12-21T21:03:40"
+ },
+ {
+  "id": "1BA6CdHil254_6uCZ69N3t8ORLYTJpaKo",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_Trust_-_Osho.epub",
+  "filename": "_OceanofPDF.com_Trust_-_Osho.epub",
+  "folder": "Fiction ／ non fiction",
+  "ext": "epub",
+  "mime": "application/epub+zip",
+  "size_bytes": 2560448,
+  "modified": "2026-12-21T21:03:40"
+ },
+ {
+  "id": "1wARSVuHv9587W5AhOrL17zkKhhgnTal2",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_dune_messiah_-_frank_herbert.epub",
+  "filename": "_OceanofPDF.com_dune_messiah_-_frank_herbert.epub",
+  "folder": "Fiction ／ non fiction",
+  "ext": "epub",
+  "mime": "application/epub+zip",
+  "size_bytes": 1794297,
+  "modified": "2026-12-21T17:15:30"
  },
  {
   "id": "11UhbAkf0aU0_VcacmC2RXb3vEL7bq3UE",
