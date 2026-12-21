@@ -120,3 +120,4 @@ Screenplay covers were missing/blurry | Apple iTunes Search no longer returns fi
 'Salem's Lot renamed every few weeks | the user removed the filename's leading apostrophe by hand (looks like a typo), and the renamer put it back (3 times) | clean_filename() never starts a filename with a quote; the shelf title keeps it
 Children of Dune got Dune's movie tie-in cover | cover finder matched "Dune 03" to Dune | set by hand (cover_source "hand-checked", now protected in source_covers.py); check series covers by eye
 Osho talks had no synopsis anywhere | not listed on Apple/Open Library | wrote short factual ones from the book's opening pages, pitch_source "from the book" (protected in check_synopses.py)
+Osho files read 'Title - Osho', user wants Osho first | Osho is what they look for | AUTHOR_FIRST in rename_drive_files.py → 'Osho - Title.ext' on Drive; shelf title unchanged

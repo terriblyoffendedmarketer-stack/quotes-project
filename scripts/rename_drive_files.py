@@ -1,4 +1,5 @@
-# scripts/rename_drive_files.py — Renames book files on Google Drive to "Title - Author.ext", but only after verifying the name
+# scripts/rename_drive_files.py — Renames book files on Google Drive to "Title - Author.ext" ("Osho - Title.ext" for
+# Osho: AUTHOR_FIRST), but only after verifying the name
 # Usage: python3 scripts/rename_drive_files.py              # DRY RUN: verify + print plan, change nothing
 #        python3 scripts/rename_drive_files.py --apply      # rename VERIFIED files only; held ones are listed for review
 #        python3 scripts/rename_drive_files.py --apply --limit 1   # rename just one (smoke test)
@@ -65,12 +66,20 @@ JUNK = {"trans", "ed", "dir", "vol", "part", "complete", "series", "edition", "s
 MAX_EPUB_BYTES = 25_000_000
 
 
+# Authors whose name is what people look for, so their files read "Author - Title" (user's choice, 2026-12-21:
+# "for Osho books, Osho is the main attractor"). Everyone else stays "Title - Author".
+AUTHOR_FIRST = {"Osho"}
+
+
 def clean_filename(title, author, ext):
     def fix(s):
         s = s.replace(": ", " – ").replace(":", " – ").replace("/", "-")
         s = re.sub(r'[\\*?"<>|]', "", s)
         return re.sub(r"\s+", " ", s).strip(" .")
-    name = fix(title) if author in NO_AUTHOR else f"{fix(title)} - {fix(author)}"
+    if author in AUTHOR_FIRST:
+        name = f"{fix(author)} - {fix(title)}"
+    else:
+        name = fix(title) if author in NO_AUTHOR else f"{fix(title)} - {fix(author)}"
     # A leading apostrophe ("'Salem's Lot") looks like a typo in a filename: the user removed it by hand on Drive
     # (3 times, 2026-11..12) and every run put it back. Filenames never start with a quote; the shelf title keeps it.
     name = name.lstrip("'‘’\"")

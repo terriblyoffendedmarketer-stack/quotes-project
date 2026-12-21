@@ -10,9 +10,9 @@ from shelf_common import load_json, save_json  # noqa: E402
 
 NAMES = {  # Drive id: (title, author, how it was checked)
     "13dwT39uQjLFTV7SfG3qGFHIxpUZC-D5x": ("Everyday Osho", "Osho", "EPUB metadata + Apple Books"),
-    "15PsytfBPt0XvU3PwpcBlACRNdWAfKWxE": ("Forgiveness", "Osho", "EPUB metadata + Apple Books (St. Martin's)"),
+    "15PsytfBPt0XvU3PwpcBlACRNdWAfKWxE": ("Forgiveness: The Strength Lies in Anger", "Osho", "full title from the user"),
     "18LeVRGvE5zZ0lxN5jA4nVHq5wE6BtTME": ("Socrates Poisoned Again After 25 Centuries", "Osho", "EPUB metadata"),
-    "1BA6CdHil254_6uCZ69N3t8ORLYTJpaKo": ("Trust", "Osho", "EPUB metadata + Apple Books (St. Martin's)"),
+    "1BA6CdHil254_6uCZ69N3t8ORLYTJpaKo": ("Trust: Living Spontaneously and Embracing Life", "Osho", "full title from the user"),
     "1QrWTzrjrZo8rZi4e463m5AorainJvwdn": ("LSD: Shortcut to False Samadhi", "Osho", "EPUB metadata (short talk)"),
     "1WWSkDVSCtkniXoMeVw2NImQnA4BYvdU4": ("Learning to Silence the Mind: Wellness Through Meditation", "Osho",
                                           "EPUB metadata (St. Martin's)"),
