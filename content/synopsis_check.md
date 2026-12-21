@@ -1,6 +1,6 @@
 # Synopsis check — 2026-12-21
 
-755 checked, 139 wrong/unusable. Replaced: 0, blanked: 139.
+759 checked, 139 wrong/unusable. Replaced: 6, blanked: 133.
 
 | Book | Problem | Actually about | New synopsis from |
 |---|---|---|---|
@@ -9,11 +9,11 @@
 | The 6 Rules of Fiction — Tiago Amaral | empty |  | — (blank) |
 | The 9 Shots Guide — Tim Runia | empty |  | — (blank) |
 | The Book of Ramen — Mike Satinover | empty |  | — (blank) |
-| 202 Jokes of Mulla Nasrudin — Osho | empty |  | — (blank) |
 | 99 Ways to Tell a Story: Exercises in Style — Matt Madden | empty |  | — (blank) |
 | A Handmaids Tale — Margaret Atwood | empty |  | — (blank) |
 | A Man of Means — P. G. Wodehouse | empty |  | — (blank) |
 | A Reader's Companion to Infinite Jest — William Dowling & Robert Bell | empty |  | — (blank) |
+| A Thousand Years of Good Prayers — Yiyun Li | empty |  | Apple Books |
 | All Tomorrows: A Billion Year Chronicle of the Myriad Species and Mixed Fortunes of Man — C.M. Kösemen | empty |  | — (blank) |
 | Bahut Door Kitni Door Hota Hai — Manav Kaul | empty |  | — (blank) |
 | Boogiepop at Dawn (Boogiepop, Vol. 6) — Kouhei Kadono | empty |  | — (blank) |
@@ -21,7 +21,6 @@
 | Chess for Zebras: Thinking Differently About Black and White — Jonathan Rowson | empty |  | — (blank) |
 | Confessions of a Conjuror — Derren Brown | empty |  | — (blank) |
 | Dostoevsky: Language, Faith and Fiction — Rowan Williams | empty |  | — (blank) |
-| Dune 03: Children of Dune — Frank Herbert | empty |  | — (blank) |
 | Frogs into Princes — Richard Bandler & John Grinder | empty |  | — (blank) |
 | Fyodor Dostoevsky: Reading Order & Chronological Guide — Fyodor Dostoevsky | empty |  | — (blank) |
 | Good Stories (Future Science Fiction Digest) — Ken Liu | empty |  | — (blank) |
@@ -32,9 +31,7 @@
 | Koyomimonogatari (Part 1) (Monogatari, Vol. 14) — NisiOisin | empty |  | — (blank) |
 | Kubitsuri High School (Zaregoto, Vol. 3) — NisiOisin | empty |  | — (blank) |
 | Language and Symbolic Systems — Yuen Ren Chao | empty |  | — (blank) |
-| Learning to Silence the Mind — Osho International Foundation | empty |  | — (blank) |
-| LSD: Shortcut To False Samadhi — Osho | empty |  | — (blank) |
-| Main Mrityu Sikhata Hun — Bhagwan Rajneesh | empty |  | — (blank) |
+| Marina Tsvetaeva: The Essential Poetry : The Essential Poetry — Marina Tsvetaeva | empty |  | Apple Books |
 | Memoirs of Robert-Houdin — Jean-Eugène Robert-Houdin | empty |  | — (blank) |
 | Nisemonogatari (Part 1) (Monogatari, Vol. 4) — NisiOisin | empty |  | — (blank) |
 | Nisemonogatari (Part 2) (Monogatari, Vol. 5) — NisiOisin | empty |  | — (blank) |
@@ -43,10 +40,10 @@
 | Second Look: A Magazine of Stories, Essays & Ideas (Issue One) — Various Authors | empty |  | — (blank) |
 | Selected Essays — George Orwell | empty |  | — (blank) |
 | Short Storybaazi — Divya Prakash Dubey | empty |  | — (blank) |
-| Socrates Poisoned Again After 25 Centuries — Osho | empty |  | — (blank) |
 | Super Power Memory — Harry Lorayne | empty |  | — (blank) |
 | Systemantics: How Systems Work and Especially How They Fail — John Gall | empty |  | — (blank) |
 | The Annotated Critical Laozi (Tao Te Ching) — Laozi | empty |  | — (blank) |
+| The Book of Goose — Yiyun Li | empty |  | Apple Books |
 | The Complete Adventures of Feluda — Satyajit Ray | empty |  | — (blank) |
 | The Complete Sherlock Holmes — Arthur Conan Doyle | empty |  | — (blank) |
 | The Development of Personality — Carl Jung | empty |  | — (blank) |
@@ -58,13 +55,16 @@
 | The Mother — Natalia Ginzburg | empty |  | — (blank) |
 | The Network State — Balaji Srinivasan | empty |  | — (blank) |
 | The New Control Society — Jon Askonas | empty |  | — (blank) |
+| The Opposite of Loneliness: Ess — Marina Keegan | empty |  | Apple Books |
 | The Paradox of Self-Knowledge: Why Consciousness Must Forget to Find Itself — Anonymous | empty |  | — (blank) |
 | The Political Symphony: Why Nations Choose Different Paths — Anonymous | empty |  | — (blank) |
 | The Reading Room: A Short Fiction Mag — Various Authors | empty |  | — (blank) |
 | The Real Osamu Dazai: A Life in Twenty Stories — Osamu Dazai | empty |  | — (blank) |
 | The Sailor Who Fell from Grace with the Se — YUKIO MISHIMA | empty |  | — (blank) |
 | The Stream of Homer: On Story, Heroism, and the River That Runs Underneath Everything — Anonymous | empty |  | — (blank) |
+| The Truth About Keeping Secrets — Brown, Savannah | empty |  | Apple Books |
 | The Work of Art in the Age of Mechanical Reproduction — Walter Benjamin | empty |  | — (blank) |
+| Things in Nature Merely Grow Yiy — Unknown | empty |  | book file |
 | What Is Dialectical Materialism? A Study Guide — Rob Sewell | empty |  | — (blank) |
 | Writers and Writings — essays on the craft from master storytellers | empty |  | — (blank) |
 | Writing Craft Essays — Chuck Palahniuk | empty |  | — (blank) |

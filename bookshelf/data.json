@@ -931,7 +931,7 @@
   "category": "Cooking & Food",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1xHOO_EDgX3tv8LUmCCMQuhS_W72ghkqL/view",
-  "cover_url": "https://covers.openlibrary.org/b/id/2083227-L.jpg",
+  "cover_url": null,
   "pitch": "",
   "why_love": "I came to this one the way I come to most things worth keeping: sideways, through a cookbook shelf and a hunch. The Book of Ramen sits in the Cooking & Food category, and I'll admit the subject is what first drew me in. But a book about broth and noodles earns its place in a personal reading corner for reasons beyond the recipes, and I'd rather say plainly what I can and cannot vouch for than dress up a guess as a verdict. The author is listed as Unknown, which in a curated library is itself worth noticing: it asks the reader to meet the work on its own terms, without a famous name to lean on. Before adding it to a shelf of favorites, read the opening pages and judge the prose rhythm for yourself. If the sentences make you hungry and the instructions make you feel invited into a kitchen, you have found a companion worth keeping.",
   "tags": [
@@ -947,7 +947,9 @@
   ],
   "added": "2022-01-29",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": true,
+  "cover_source": "hand-checked"
  },
  {
   "id": "stephen-king-salem-s-lot",
@@ -1084,7 +1086,7 @@
   "categories": [
    "Fiction & Non-Fiction"
   ],
-  "added": "2026-05-18",
+  "added": "2026-12-21",
   "first_seen": "",
   "cover_source": "verified",
   "no_cover": false
@@ -1763,6 +1765,34 @@
   "enriched": "2026-11-11",
   "first_seen": "2026-11-11",
   "cover_source": "verified",
+  "no_cover": false
+ },
+ {
+  "title": "A Thousand Years of Good Prayers",
+  "author": "Yiyun Li",
+  "id": "a-thousand-years-of-good-prayers-yiyun-li",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/22/9f/82/229f8227-3411-3b2e-a79c-6532e21d968e/9780307430519.d.jpg/1000x1000bb.jpg",
+  "pitch": "Brilliant and original, A Thousand Years of Good Prayers introduces a remarkable new writer whose breathtaking stories are set in China and among Chinese Americans in the United States. In this rich, astonishing collection, Yiyun Li illuminates how mythology, politics, history, and culture intersect with personality to create fate. From the bustling heart of Beijing, to a fast-food restaurant in Chicago, to the barren expanse of Inner Mongolia, A Thousand Years of Good Prayers reveals worlds both foreign and familiar, with heartbreaking honesty and in beautiful prose. “Immortality,” winner of The Paris Review’s Plimpton Prize for new writers, tells the story of a young man who bears a striking resemblance to a dictator and so finds a calling to immortality. In “The Princess of Nebraska,” a man and a woman who were both in love with a young actor in China meet again in America and try to reconcile the lost love with their new lives. “After a Life” illuminates the vagaries of marriage, parenthood, and gender, unfolding the story of a couple who keep a daughter hidden from the world.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "17xpskny5CT6jTcT1TgPQPwQ3Kztqa9Wo",
+  "drive_url": "https://drive.google.com/file/d/17xpskny5CT6jTcT1TgPQPwQ3Kztqa9Wo/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=17xpskny5CT6jTcT1TgPQPwQ3Kztqa9Wo&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "pitch_source": "verified (Apple Books)",
   "no_cover": false
  },
  {
@@ -2790,7 +2820,7 @@
    "Fiction & Non-Fiction",
    "Short Stories"
   ],
-  "added": "2026-07-30",
+  "added": "2026-12-21",
   "first_seen": ""
  },
  {
@@ -5089,7 +5119,7 @@
    "Fiction & Non-Fiction",
    "Literary Non-Fiction"
   ],
-  "added": "2018-01-17",
+  "added": "2026-12-21",
   "first_seen": "",
   "pitch_source": "blanked (no verified synopsis found)"
  },
@@ -7224,7 +7254,7 @@
    "Fiction & Non-Fiction",
    "Literary Non-Fiction"
   ],
-  "added": "2026-07-10",
+  "added": "2026-12-21",
   "first_seen": "",
   "cover_source": "user",
   "no_cover": false
@@ -7463,7 +7493,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1MBtcg6ZPYUYzYK6xy6KgsMJE4R8nR1uM/view",
-  "cover_url": "https://covers.openlibrary.org/b/id/7902054-L.jpg",
+  "cover_url": "https://covers.openlibrary.org/b/id/14841535-L.jpg",
   "pitch": "It is the end of history and all is known, or will be soon. Humanity long ago transitioned to the era of holy technology. Now humans present as saintly animals, spending their days in meditation and drug-induced euphoria, far from the dark secrets their paradise is founded upon. But when an ancient prophet allegedly returns in the form of a troubled young girl, galactic peace can only last so long. \n\nGeometry for Ocelots is the story of two monarch siblings gone to war at the end of time—a holy empress, and an alcoholic university dean. With galactic resources dwindling, both believe they hold the answer to the crisis; be it spiritual salvation or technological nirvana. Both will be gravely mistaken.",
   "why_love": "Holds 4 featured entries in the master Quote Bank, noted for unforgettable rhythm and scene clarity.\n\nWidely cited for its singular narrative perspective, exploring the sharp edges of human vulnerability and craft.\n\nIt grips you through sheer precision of voice—unsparing, sharp, and impossible to forget once read.",
   "tags": [
@@ -7504,11 +7534,11 @@
   "categories": [
    "Fiction & Non-Fiction"
   ],
-  "added": "2025-10-29",
+  "added": "2026-12-21",
   "first_seen": "",
   "pitch_source": "verified (Open Library)",
   "no_cover": false,
-  "cover_source": "user"
+  "cover_source": "hand-checked"
  },
  {
   "title": "Giovanni's Room",
@@ -9137,6 +9167,33 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
+  "title": "How to Read a Book",
+  "author": "Mortimer J. Adler",
+  "id": "adler-mortimer-how-to-read-a-book-unknown",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication49/v4/2c/14/01/2c140198-85ce-34fc-95b1-cc8bb29a946f/9781439144831.jpg/1000x1000bb.jpg",
+  "pitch": "*How to Read a Book* is a classic text on how to develop the skill of reading for understanding. American philosopher Mortimer J. Adler argues through his experience teaching university students to read classics that the educational system has failed to teach most college graduates how to read critically, and introduces different manners of reading, such as analytical and syntopical reading.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1P7H68FthtHJDrue0PP29kbB9fQFEiM0N",
+  "drive_url": "https://drive.google.com/file/d/1P7H68FthtHJDrue0PP29kbB9fQFEiM0N/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1P7H68FthtHJDrue0PP29kbB9fQFEiM0N&export=download",
+  "format": "PDF",
+  "added": "2021-01-26",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
   "cover_source": "verified",
   "no_cover": false
  },
@@ -11947,6 +12004,34 @@
   "no_cover": false
  },
  {
+  "title": "Marina Tsvetaeva: The Essential Poetry : The Essential Poetry",
+  "author": "Marina Tsvetaeva",
+  "id": "marina-tsvetaeva-the-essential-poetry-the-essential-poetry-marina-tsvetaeva",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/a9/8f/ce/a98fced3-5af7-6e66-a670-49ecd6f55d86/9781784379605.jpg/1000x1000bb.jpg",
+  "pitch": "Marina Tsvetaeva: The Essential Poetry includes translations by Michael M. Naydan and Slava I. Yastremski of lyric poetry from all of great Modernist Russian poet Marina Tsvetaeva’s published collections and from all periods of her life. It also includes a translation of two of Tsvetaeva’s masterpieces in the genre of the long poem, “Poem of the End” and “Poem of the Mountain.” The collection strives to present the best of Tsvetaeva’s poetry in a small single volume and to give a representative overview of Tsvetaeva’s high art and development of different poetic styles over the course of her creative lifetime. Also included in the volume are a guest introduction by eminent American poet Tess Gallagher, a translator’s introduction and extensive endnotes. Naydan and Yastremski have previously published a well-received annotated translation of Tsvetaeva’s collection After Russia with Ardis Publishers. The fourteen previously published translations from the After Russia collection have been revised for this volume.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1xptQQD5bCqjuLwwAbiMlzNWpQLsLQlsq",
+  "drive_url": "https://drive.google.com/file/d/1xptQQD5bCqjuLwwAbiMlzNWpQLsLQlsq/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1xptQQD5bCqjuLwwAbiMlzNWpQLsLQlsq&export=download",
+  "format": "EPUB",
+  "added": "2024-11-25",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
+ },
+ {
   "id": "maus-a-survivor-s-tale",
   "title": "Maus: A Survivor's Tale",
   "author": "Art Spiegelman",
@@ -12836,6 +12921,33 @@
   ],
   "added": "2026-11-21",
   "first_seen": "",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
+  "title": "My Bright Abyss",
+  "author": "Christian Wiman",
+  "id": "my-bright-abyss-christian-wiman",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6b/b7/de/6bb7de1b-f626-f953-ace0-9be91429961a/9781466836747.jpg/1000x1000bb.jpg",
+  "pitch": "\"Composed in the difficult years since [having written a now-famous essay about having faith in the face of death] and completed in the wake of a bone marrow transplant, [this book] is a ... meditation on what a viable contemporary faith--responsive not only to modern thought and science but also to religious tradition--might feel like\"--Dust jacket flap.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1il1NMBM4LlE9LveVSALB1N34rfhJonDS",
+  "drive_url": "https://drive.google.com/file/d/1il1NMBM4LlE9LveVSALB1N34rfhJonDS/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1il1NMBM4LlE9LveVSALB1N34rfhJonDS&export=download",
+  "format": "EPUB",
+  "added": "2024-11-25",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
   "cover_source": "verified",
   "no_cover": false
  },
@@ -19002,6 +19114,34 @@
   "no_cover": false
  },
  {
+  "title": "The Book of Goose",
+  "author": "Yiyun Li",
+  "id": "the-book-of-goose-yiyun-li",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/b7/e6/0a/b7e60a94-78d5-bf5d-4d79-e329247ed661/9780374606350.jpg/1000x1000bb.jpg",
+  "pitch": "Winner of the 2023 PEN/Faulkner Award for Fiction Long-listed for the 2023 Andrew Carnegie Medal for Excellence in Fiction A New York Times Book Review Editors’ Choice A Slate Top Ten Book of the Year A TIME Best Fiction Book of 2022 Named a Best Book of the Year by The New Yorker , NPR, Los Angeles Times , The Guardian , Los Angeles Review of Books , Financial Times , San Francisco Chronicle , LitHub , Buzzfeed , and more. A magnificent, beguiling tale winding from the postwar rural provinces to Paris, from an English boarding school to the quiet Pennsylvania home where a woman can live without her past, The Book of Goose is a story of disturbing intimacy and obsession, of exploitation and strength of will, by the celebrated author Yiyun Li. Fabienne is dead. Her childhood best friend, Agnès, receives the news in America, far from the French countryside where the two girls were raised—the place that Fabienne helped Agnès escape ten years ago. Now Agnès is free to tell her story. As children in a war-ravaged backwater town, they’d built a private world, invisible to everyone but themselves—until Fabienne hatched the plan that would change everything, launching Agnès on an epic trajectory through fame, fortune, and terrible loss.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1HUHuSef6gr5rTroZWwFUjFgInfuaNb9D",
+  "drive_url": "https://drive.google.com/file/d/1HUHuSef6gr5rTroZWwFUjFgInfuaNb9D/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1HUHuSef6gr5rTroZWwFUjFgInfuaNb9D&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
+ },
+ {
   "title": "The Book of Laughter and Forgetting",
   "author": "Milan Kundera",
   "id": "the-book-of-laughter-and-forgetting-milan-kundera",
@@ -20733,7 +20873,7 @@
    "Fiction & Non-Fiction",
    "Short Stories"
   ],
-  "added": "2026-08-13",
+  "added": "2026-12-21",
   "first_seen": ""
  },
  {
@@ -20743,7 +20883,7 @@
   "category": "Fiction & Non-Fiction",
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1P5OeXaJI6BUROJ67EcoUxbp1yU7BoGHS/view",
-  "cover_url": "https://covers.openlibrary.org/b/id/7902054-L.jpg",
+  "cover_url": "https://covers.openlibrary.org/b/id/9246028-L.jpg",
   "pitch": "The Galactic Human Empire was built atop four sciences: logic, physics, psychology, and sociology. Standing on those pillars, humans spent 100,000 years spreading out into the galaxy: warring, exploring, partying — the usual. Then there was the fifth science. And that killed the empire stone dead. \n\nThe Fifth Science is a collection of 12 stories, beginning at the start of the Galactic Human Empire and following right through to its final days. We’ll see some untypical things along the way, meet some untypical folk: galactic lighthouses from the distant future, alien tombs from the distant past, murderers, emperors, archaeologists and drunks; mad mathematicians attempting to wake the universe itself up.And when humans have fallen back into savagery, when the secrets of space folding and perfect wisdom are forgotten, we’ll attend the empire’s deathbed, hold its hand as it goes. Unfortunately that may well only be the beginning.",
   "why_love": "Holds 4 featured entries in the master Quote Bank, noted for unforgettable rhythm and scene clarity.\n\nWidely cited for its singular narrative perspective, exploring the sharp edges of human vulnerability and craft.\n\nIt grips you through sheer precision of voice—unsparing, sharp, and impossible to forget once read.",
   "tags": [
@@ -20787,9 +20927,11 @@
    "Fiction & Non-Fiction",
    "Short Stories"
   ],
-  "added": "2025-10-29",
+  "added": "2026-12-21",
   "first_seen": "",
-  "pitch_source": "verified (Open Library)"
+  "pitch_source": "verified (Open Library)",
+  "cover_source": "hand-checked",
+  "no_cover": false
  },
  {
   "id": "the-fifth-season-nk-jemisin-n-k-jemisin",
@@ -20891,7 +21033,7 @@
   "categories": [
    "Fiction & Non-Fiction"
   ],
-  "added": "2023-03-08",
+  "added": "2026-12-21",
   "first_seen": ""
  },
  {
@@ -23751,6 +23893,34 @@
   "no_cover": false
  },
  {
+  "title": "The Opposite of Loneliness: Ess",
+  "author": "Marina Keegan",
+  "id": "the-opposite-of-loneliness-ess-marina-keegan",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a8/e6/74/a8e67487-d36e-b75a-a69f-2dbc45452bec/9781476753621.jpg/1000x1000bb.jpg",
+  "pitch": "Now with more of Marina’s writing and a new foreword by #1 bestselling author R.F. Kuang. The instant New York Times bestseller and publishing phenomenon: Marina Keegan’s posthumous collection of award-winning essays and short stories about coming of age, human connection, and finding purpose “sparkles with talent, humanity, and youth” ( Oprah Daily ). Marina Keegan’s star was on the rise when she graduated magna cum laude from Yale in May 2012. She had a play that was to be produced at the New York Fringe Festival and a job waiting for her at The New Yorker . Tragically, five days after graduation, Marina died in a car crash. Marina left behind a rich, deeply expansive trove of writing that, like her title essay, captures the hope, uncertainty, and possibility of her generation. Her short story “Cold Pastoral” was published on NewYorker.com. Her essay “Even Artichokes Have Doubts” was excerpted in the Financial Times, and her book was the focus of a Nicholas Kristof column in The New York Times . Millions of her contemporaries have responded to her work on social media. As Marina wrote: “We can still do anything. We can change our minds. We can start over…We’re so young.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1Gl7xzIfRSq5JNWhkIvN0L6iywZ4-W_YZ",
+  "drive_url": "https://drive.google.com/file/d/1Gl7xzIfRSq5JNWhkIvN0L6iywZ4-W_YZ/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1Gl7xzIfRSq5JNWhkIvN0L6iywZ4-W_YZ&export=download",
+  "format": "EPUB",
+  "added": "2019-04-28",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
+ },
+ {
   "id": "the-origin-of-others-toni-morrison",
   "title": "The Origin of Others",
   "author": "Toni Morrison",
@@ -25278,7 +25448,7 @@
   "categories": [
    "Fiction & Non-Fiction"
   ],
-  "added": "2026-07-20",
+  "added": "2026-12-21",
   "first_seen": "",
   "cover_source": "user",
   "no_cover": false
@@ -25745,6 +25915,34 @@
   "no_cover": false
  },
  {
+  "title": "The Truth About Keeping Secrets",
+  "author": "Brown, Savannah",
+  "id": "the-truth-about-keeping-secrets-brown-savannah",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/8b/17/d8/8b17d89a-6367-4afe-bd7e-8358b1e4c632/9781728209685_cover.jpg/1000x1000bb.jpg",
+  "pitch": "From beloved poet and YouTuber Savannah Brown comes this riveting young adult LGBTQ suspense debut, hailed as “Both ominous and deliciously twisted” ( Booklist ) and \"Visceral, pitch-perfect...A captivatingly moody, introspective drama.\" ( Kirkus Reviews ) Sometimes it's safer for the truth to stay a secret. Sydney's dad is the only psychiatrist for miles in their small Ohio town. He knows everybody's secrets. Which is why it's so shocking when he's killed in an accident. Grief-stricken Sydney can't understand why the police have no explanation for what happened the night of her dad's car crash. And when June Copeland, the homecoming queen whose life seems perfect, shows up at the funeral, Sydney's confusion grows. Sydney and June grow closer in the wake of the accident, but it's clear that not everyone is happy about their new friendship. What is picture-perfect June hiding? And does Sydney even want to know? This winding mystery of complex grief, imperfect friendships, and burning secrets is perfect for fans of Sadie and Natasha Preston.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1FgOU6UoKdLP760MpNM_3n85bCKPiCHsl",
+  "drive_url": "https://drive.google.com/file/d/1FgOU6UoKdLP760MpNM_3n85bCKPiCHsl/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1FgOU6UoKdLP760MpNM_3n85bCKPiCHsl&export=download",
+  "format": "EPUB",
+  "added": "2022-07-25",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
+ },
+ {
   "id": "the-village-of-eight-graves-seishi-yokomizo",
   "title": "The Village of Eight Graves",
   "author": "Seishi Yokomizo",
@@ -26110,6 +26308,34 @@
   "first_seen": "",
   "cover_source": "verified",
   "pitch_source": "verified (Apple Books)",
+  "no_cover": false
+ },
+ {
+  "title": "Things in Nature Merely Grow Yiy",
+  "author": "Unknown",
+  "id": "things-in-nature-merely-grow-yiy-unknown",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "covers/11Cu1Bpki8010u8goKypkbsL6_r8LG99e.jpg",
+  "pitch": "Yiyun Li's remarkable, defiant work of radical acceptance as she considers the loss of her son James. \"There is no good way to say this,\" Yiyun Li writes at the beginning of this book. \"There is no good way to state these facts, which must be acknowledged. My husband and I had two children and lost them both: Vincent in 2017, at sixteen, James in 2024, at nineteen. Both chose suicide, and both died not far from home.\" There is no good way to say this—because words fall short. It takes only an instant for death to become fact, \"a single point in a timeline.\" Living now on this single point, Li turns to thinking and reasoning and searching for words that might hold a place for James. Li does what she can: \"doing the things that work,\" including not just writing but gardening, reading Camus and Wittgenstein, learning the piano, and living thinkingly alongside death. This is a book for James, but it is not a book about grieving or mourning. As Li writes,...",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "11Cu1Bpki8010u8goKypkbsL6_r8LG99e",
+  "drive_url": "https://drive.google.com/file/d/11Cu1Bpki8010u8goKypkbsL6_r8LG99e/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=11Cu1Bpki8010u8goKypkbsL6_r8LG99e&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "verified",
+  "pitch_source": "verified (book file)",
   "no_cover": false
  },
  {
@@ -27673,7 +27899,7 @@
   "categories": [
    "Fiction & Non-Fiction"
   ],
-  "added": "2026-06-03",
+  "added": "2026-12-21",
   "first_seen": "",
   "cover_source": "user",
   "pitch_source": "verified (Apple Books)",
@@ -28352,7 +28578,7 @@
    "Fiction & Non-Fiction",
    "Short Stories"
   ],
-  "added": "2026-11-21",
+  "added": "2026-12-21",
   "first_seen": "",
   "no_cover": false,
   "cover_source": "user"
@@ -30752,7 +30978,7 @@
    "Marketing & Strategy",
    "Literary Non-Fiction"
   ],
-  "added": "2022-06-17",
+  "added": "2026-12-21",
   "first_seen": "",
   "cover_source": "user",
   "no_cover": false

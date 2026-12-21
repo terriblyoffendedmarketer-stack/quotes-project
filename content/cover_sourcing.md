@@ -1,6 +1,6 @@
 # Cover sourcing — 2026-12-21
 
-Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, matched apple: 174, matched current: 36, matched openlibrary-isbn: 20, no file cover: 16, user-set: 48
+Counts: apple right book: 311, file cover: 132, jacket: 16, lookup failed: 5, matched apple: 177, matched current: 36, matched openlibrary-isbn: 20, no file cover: 14, user-set: 52
 
 | Book | Decision | best sim | changed |
 |---|---|---|---|
@@ -26,10 +26,10 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | The Sandman (Complete) — Neil Gaiman | apple right book | -1 |  |
 | Understanding Comics: The Invisible Art — Scott McCloud | no file cover: kept current (unverified) | -1 |  |
 | Watchmen (The Complete Series) — Alan Moore & Dave Gibbons | apple right book | -1 |  |
-| The Book of Ramen — Mike Satinover | no file cover: kept current (unverified) | -1 |  |
+| The Book of Ramen — Mike Satinover | user-set (kept) | -1 |  |
 | 'Salem's Lot — Stephen King | apple right book | 0.329 |  |
 | 1984 — George Orwell | apple right book | 0.332 |  |
-| 202 Jokes of Mulla Nasrudin — Osho | file cover | -1 |  |
+| 202 Jokes of Mulla Nasrudin — Osho | user-set (kept) | -1 |  |
 | 20th Century Ghosts — Joe Hill | matched apple (sim 0.999) | 0.999 |  |
 | 99 Ways to Tell a Story: Exercises in Style — Matt Madden | no file cover: kept current (unverified) | -1 |  |
 | A Brief History of Seven Killings — Marlon James | apple right book | -0.118 |  |
@@ -44,6 +44,7 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | A Reader's Companion to Infinite Jest — William Dowling & Robert Bell | file cover | 0.123 |  |
 | A Short Stay in Hell — Steven L. Peck | matched apple (sim 0.999) | 0.999 |  |
 | A Simple Plan — Scott Smith | apple right book | 0.182 |  |
+| A Thousand Years of Good Prayers — Yiyun Li | apple right book | 0.06 | yes |
 | A Wrinkle in Time — Madeleine L'Engle | apple right book | 0.19 |  |
 | Absence: On the Culture and Philosophy of the Far East — Byung-Chul Han | matched apple (sim 0.999) | 0.999 |  |
 | Abstraction and Empathy: A Contribution to the Psychology of Style — Wilhelm Worringer | apple right book | -0.115 |  |
@@ -99,7 +100,8 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | Cat's Cradle — Kurt Vonnegut | matched apple (sim 0.988) | 0.99 |  |
 | Chaos: Making a New Science — James Gleick | apple right book | -0.116 |  |
 | Chess for Zebras: Thinking Differently About Black and White — Jonathan Rowson | file cover | -0.008 |  |
-| Chip War — Chris Miller | matched openlibrary-isbn (sim 0.997) | 0.998 |  |
+| Children of Dune (Dune 3) — Frank Herbert | user-set (kept) | 0.317 |  |
+| Chip War: The Fight for the World's Most Critical Technology — Chris Miller | matched openlibrary-isbn (sim 0.997) | 0.998 |  |
 | Chocky — John Wyndham | apple right book | 0.126 |  |
 | Choke — Chuck Palahniuk | apple right book | 0.121 |  |
 | Chronicles of a Liquid Society — Umberto Eco | apple right book | 0.294 |  |
@@ -127,9 +129,8 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | Do Androids Dream of Electric Sheep? — Philip K. Dick | apple right book | 0.122 |  |
 | Dostoevsky: Language, Faith and Fiction — Rowan Williams | file cover | 0.126 |  |
 | Dubliners — James Joyce Joyce | apple right book | 0.407 |  |
-| Dune 03: Children of Dune — Frank Herbert | apple right book | 0.317 |  |
 | Dune 1 — Frank Herbert | apple right book | 0.064 |  |
-| Dune Messiah — Frank Herbert | apple right book | 0.174 |  |
+| Dune Messiah (Dune 2) — Frank Herbert | apple right book | 0.174 |  |
 | Dungeon Crawler Carl — Matt Dinniman | file cover | 0.73 |  |
 | East of Eden — John Steinbeck | apple right book | 0.247 |  |
 | Eichmann in Jerusalem: A Report on the Banality of Evil — Hannah Arendt | apple right book | 0.47 |  |
@@ -146,7 +147,7 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | Fight Club — Chuck Palahniuk | file cover | 0.049 |  |
 | Five Dialogues — Plato | apple right book | 0.193 |  |
 | Flow — Mihaly Csikszentmihalyi | file cover | 0.166 |  |
-| Forgiveness The Strength Lies in Anger — Osho | matched apple (sim 0.991) | 0.991 |  |
+| Forgiveness: The Strength Lies in Anger — Osho | matched apple (sim 0.991) | 0.991 |  |
 | Foundation — Isaac Asimov | apple right book | 0.133 |  |
 | Four Thousand Weeks: Time Management for Mortals — Oliver Burkeman | user-set (kept) | 0.104 |  |
 | Fourteen Days — John Grisham | file cover | -0.093 |  |
@@ -190,6 +191,7 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | How to Be a Writer — Ruskin Bond | apple right book | 0.6 |  |
 | How to Be Miserable — Randy J. Paterson | matched apple (sim 0.998) | 0.998 |  |
 | How to Not Die Alone — Logan Ury | matched apple (sim 0.981) | 0.995 |  |
+| How to Read a Book — Mortimer J. Adler | apple right book | 0.627 | yes |
 | How to Solve Your Own Murder — Kristen Perrin | apple right book | -0.061 |  |
 | How to Travel with a Salmon & Other Essays — Umberto Eco | matched apple (sim 0.999) | 0.999 |  |
 | How to Win at Chess 2: Next Level — Levy Rozman (GothamChess) | matched current (sim 0.99) | 0.99 |  |
@@ -228,7 +230,7 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | Kubitsuri High School (Zaregoto, Vol. 3) — NisiOisin | file cover | -1 |  |
 | Kurukshetra — Ramdhari Singh Dinkar | file cover | -1 |  |
 | Language and Symbolic Systems — Yuen Ren Chao | file cover | -0.235 |  |
-| Learning to Silence the Mind — Osho International Foundation | matched current (sim 0.985) | 0.985 |  |
+| Learning to Silence the Mind: Wellness Through Meditation — Osho | matched current (sim 0.985) | 0.985 |  |
 | Lessons in Stoicism — John Sellars | file cover | -1 |  |
 | Letters on Ethics (Letters from a Stoic) — Seneca | matched apple (sim 0.8) | 0.967 |  |
 | Letters to a Young Poet — Rainer Maria Rilke | apple right book | -1 |  |
@@ -241,15 +243,16 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | Lost and Founder — Rand Fishkin | matched apple (sim 0.975) | 0.975 |  |
 | Love Is a Dog from Hell — Charles Bukowski | apple right book | 0.063 |  |
 | Love Letters: Vita and Virginia — Virginia Woolf & Vita Sackville-West | apple right book | 0.253 |  |
-| LSD: Shortcut To False Samadhi — Osho | file cover | -1 |  |
+| LSD: Shortcut to False Samadhi — Osho | file cover | -1 |  |
 | Maangchi's Real Korean Cooking — Maangchi | matched apple (sim 0.999) | 0.999 |  |
 | Macbeth (Norton Critical Edition) — William Shakespeare | apple right book | 0.085 |  |
 | Made to Stick — Chip Heath & Dan Heath | apple right book | 0.059 |  |
 | Magic Is Dead — Ian Frisch | matched current (sim 0.949) | 0.949 |  |
-| Main Mrityu Sikhata Hun — Bhagwan Rajneesh | no file cover: kept current (unverified) | -0.282 |  |
+| Main Mrityu Sikhata Hoon — Osho | no file cover: kept current (unverified) | -0.282 |  |
 | Make Time — Jake Knapp & John Zeratsky | matched apple (sim 0.891) | 0.991 |  |
 | Man and His Symbols — Carl Jung | apple right book | 0.169 |  |
 | Man's Search for Meaning — Viktor E. Frankl | matched apple (sim 0.851) | 0.851 |  |
+| Marina Tsvetaeva: The Essential Poetry : The Essential Poetry — Marina Tsvetaeva | matched apple (sim 1.0) | 1.0 | yes |
 | Maus: A Survivor's Tale — Art Spiegelman | file cover | 0.612 |  |
 | Maybe You Should Talk to Someone — Lori Gottlieb | apple right book | -1 |  |
 | Media Control — Noam Chomsky | apple right book | -1 |  |
@@ -268,6 +271,7 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | Money — Martin Amis | matched current (sim 0.918) | 0.918 |  |
 | Monkey: A Folk Novel of China (Journey to the West, abridged) — Wu Cheng'en (trans. Arthur Waley) | file cover | -1 |  |
 | Moonwalking with Einstein: The Art and Science of Remembering Everything — Joshua Foer | apple right book | 0.049 |  |
+| My Bright Abyss — Christian Wiman | matched apple (sim 0.964) | 0.964 | yes |
 | Nehru: An Invention of India — Shashi Tharoor | matched apple (sim 0.968) | 0.968 |  |
 | Nekomonogatari (Kuro) (Monogatari, Vol. 6) — NisiOisin | matched apple (sim 0.996) | 0.996 |  |
 | Nekomonogatari (Shiro) (Monogatari, Vol. 7) — NisiOisin | matched apple (sim 0.999) | 0.999 |  |
@@ -395,6 +399,7 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | The Blade Itself — Joe Abercrombie | matched current (sim 0.848) | 0.848 |  |
 | The Blind Assassin — Margaret Atwood | apple right book | 0.715 |  |
 | The Body Keeps the Score — Bessel van der Kolk | apple right book | 0.095 |  |
+| The Book of Goose — Yiyun Li | apple right book | -0.205 | yes |
 | The Book of Laughter and Forgetting — Milan Kundera | apple right book | 0.268 |  |
 | The Book Thief — Markus Zusak | apple right book | 0.164 |  |
 | The Brand Book — Daryl Fielding | apple right book | -0.128 |  |
@@ -433,7 +438,7 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | The Essential Goethe — Johann Wolfgang von Goethe | matched apple (sim 0.999) | 0.999 |  |
 | The Experience Machine — Andy Clark | apple right book | -1 |  |
 | The Facts Behind the Helsinki Roccamatios — Yann Martel | no file cover: kept current (unverified) | -1 |  |
-| The Fifth Science — Exurb1a | no file cover: kept current (unverified) | -1 |  |
+| The Fifth Science — Exurb1a | user-set (kept) | -1 |  |
 | The Fifth Season (The Broken Earth #1) — N. K. Jemisin | apple right book | -1 |  |
 | The Final Empire (Mistborn #1) — Brandon Sanderson | no file cover: kept current (unverified) | -1 |  |
 | The Fire Next Time — James Baldwin | apple right book | -1 |  |
@@ -471,7 +476,7 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | The Little Prince (어린왕자, Korean edition) — Antoine de Saint-Exupéry | apple right book | -1 |  |
 | The Love Letters of Abelard and Heloise — Peter Abelard & Héloïse | apple right book | 0.353 |  |
 | The Machine Stops — E. M. Forster | apple right book | 0.094 |  |
-| The Magic of Self-Respect: Awakening to Yo — Osho | apple right book | 0.511 |  |
+| The Magic of Self-Respect: Awakening to Your Own Awareness — Osho | apple right book | 0.511 |  |
 | The Making of a Manager — Julie Zhuo | apple right book | 0.271 |  |
 | The Master and Margarita — Mikhail Bulgakov | apple right book | 0.113 |  |
 | The Meaning of Hitler — Sebastian Haffner | matched apple (sim 0.913) | 0.913 |  |
@@ -491,6 +496,7 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | The Obstacle Is the Way — Ryan Holiday | matched current (sim 0.898) | 0.898 |  |
 | The Old Man and the Sea — Ernest Hemingway | apple right book | 0.139 |  |
 | The Ones Who Walk Away from Omelas — Ursula K. Le Guin | apple right book | -1 |  |
+| The Opposite of Loneliness: Ess — Marina Keegan | matched apple (sim 0.935) | 0.935 | yes |
 | The Origin of Others — Toni Morrison | apple right book | -1 |  |
 | The Origin of Species by Means of Natural — Charles Darwin | file cover | 0.363 |  |
 | The Paper Menagerie and Other Stories — Ken Liu | matched current (sim 0.959) | 0.959 |  |
@@ -534,6 +540,7 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | The Tipping Point — Malcolm Gladwell | matched openlibrary-isbn (sim 0.998) | 0.998 |  |
 | The Travelling Cat Chronicles — Hiro Arikawa | matched apple (sim 0.999) | 0.999 |  |
 | The Trees — Percival Everett | apple right book | 0.212 |  |
+| The Truth About Keeping Secrets — Brown, Savannah | apple right book | 0.207 | yes |
 | The Village of Eight Graves — Seishi Yokomizo | matched apple (sim 0.818) | 0.999 |  |
 | The Wandering Earth — Cixin Liu | apple right book | 0.429 |  |
 | The Wax Child — Olga Ravn | matched apple (sim 0.995) | 0.995 |  |
@@ -543,6 +550,7 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | The Work of Art in the Age of Mechanical Reproduction — Walter Benjamin | matched current (sim 0.866) | 0.866 |  |
 | The-Writing-Life-Annie Dillard — Unknown | matched apple (sim 0.907) | 0.907 |  |
 | There Is No Antimemetics Division — qntm | apple right book | 0.047 |  |
+| Things in Nature Merely Grow Yiy — Unknown | file cover | -1 | yes |
 | Thinking in Systems: A Primer — Donella H. Meadows | matched openlibrary-isbn (sim 0.851) | 0.851 |  |
 | Thinking, Fast and Slow — Daniel Kahneman | apple right book | 0.038 |  |
 | This Is Marketing — Seth Godin | matched apple (sim 0.998) | 0.999 |  |
@@ -558,7 +566,7 @@ Counts: apple right book: 308, file cover: 132, jacket: 16, lookup failed: 5, ma
 | Train to Pakistan — Khushwant Singh | apple right book | -0.036 |  |
 | Tribes — Seth Godin | matched apple (sim 0.998) | 0.998 |  |
 | Trick Mirror — Jia Tolentino | matched current (sim 0.884) | 0.884 |  |
-| Trust — Osho | matched apple (sim 0.998) | 0.998 |  |
+| Trust: Living Spontaneously and Embracing Life — Osho | matched apple (sim 0.998) | 0.998 |  |
 | Tsukimonogatari (Monogatari, Vol. 13) — NisiOisin | matched apple (sim 0.997) | 0.997 |  |
 | Tuesdays with Morrie — Mitch Albom | apple right book | 0.68 |  |
 | Understanding Media: The Extensions of Man — Marshall McLuhan | file cover | -1 |  |

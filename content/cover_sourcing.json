@@ -267,9 +267,9 @@
   "id": "the-book-of-ramen-unknown",
   "title": "The Book of Ramen",
   "author": "Mike Satinover",
-  "decision": "no file cover: kept current (unverified)",
-  "old": "https://covers.openlibrary.org/b/id/2083227-L.jpg",
-  "new": "https://covers.openlibrary.org/b/id/2083227-L.jpg",
+  "decision": "user-set (kept)",
+  "old": null,
+  "new": null,
   "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
@@ -303,9 +303,9 @@
   "id": "202-jokes-of-mulla-nasrudin-osho",
   "title": "202 Jokes of Mulla Nasrudin",
   "author": "Osho",
-  "decision": "file cover",
-  "old": "covers/1XhQzwn7nBSlURODqIXR0DXcnaSpZmDow.jpg",
-  "new": "covers/1XhQzwn7nBSlURODqIXR0DXcnaSpZmDow.jpg",
+  "decision": "user-set (kept)",
+  "old": "covers/user-1XhQzwn7nBSlURODqIXR0DXcnaSpZmDow.jpg",
+  "new": "covers/user-1XhQzwn7nBSlURODqIXR0DXcnaSpZmDow.jpg",
   "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
@@ -478,6 +478,18 @@
   "trusted_desc": "“Spectacular.  . . . Ten shades blacker and several corpses grimmer than the novels of  John Grisham. . . . Do yourself a favor. Read this book.” — Entertainment Weekly   Two brothers and their friend stumble upon the wreckage of a plane–the pilot is dead  and his duffle bag contains four million dollars in cash. In order to hide, keep,  and share the fortune, these ordinary men all agree to a simple plan.",
   "epub_desc": "<p>\"Spectacular. . . . Ten shades blacker and several corpses grimmer than the novels of John Grisham. . . . Do yourself a favor. Read this book.\" &#8212;<i>Entertainment Weekly</i></p><p>Two brothers and their friend stumble upon the wreckage of a plane&#8211;the pilot is dead and his duffle bag contains four million dollars in cash. In order to hide, keep, and share the fortune, these ordinary men all agree to a simple plan.</p>",
   "best_sim": 0.182
+ },
+ {
+  "id": "a-thousand-years-of-good-prayers-yiyun-li",
+  "title": "A Thousand Years of Good Prayers",
+  "author": "Yiyun Li",
+  "decision": "apple right book",
+  "old": "https://covers.openlibrary.org/b/id/746447-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/22/9f/82/229f8227-3411-3b2e-a79c-6532e21d968e/9780307430519.d.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Brilliant and original,  A Thousand Years of Good Prayers  introduces a remarkable new writer whose breathtaking stories are set in China and among Chinese Americans in the United States. In this rich, astonishing collection, Yiyun Li illuminates how mythology, politics, history, and culture intersect with personality to create fate. From the bustling heart of Beijing, to a fast-food restaurant in Chicago, to the barren expanse of Inner Mongolia,  A Thousand Years of Good Prayers  reveals worlds both foreign and familiar, with heartbreaking honesty and in beautiful prose.  “Immortality,” winner of The Paris Review’s Plimpton Prize for new writers, tells the story of a young man who bears a striking resemblance to a dictator and so finds a calling to immortality. In “The Princess of Nebraska,” a man and a woman who were both in love with a young actor in China meet again in America and try to reconcile the lost love with their new lives.   “After a Life” illuminates the vagaries of marriage, parenthood, and gender, unfolding the story of a couple who keep a daughter hidden from the world. And in “A Thousand Years of Good Prayers,” in which a man visits America for the first time to see his recently divorced daughter, only to discover that all is not as it seems, Li boldly explores the effects of communism on language, faith, and an entire people, underlining transformation in its many meanings and incarnations.  These and other daring stories form a mesmerizing tapestry of revelatory fiction by an unforgettable writer.",
+  "epub_desc": "",
+  "best_sim": 0.06
  },
  {
   "id": "a-wrinkle-in-time-unknown",
@@ -1140,8 +1152,20 @@
   "best_sim": -0.008
  },
  {
+  "id": "dune-03-children-of-dune-frank-herbert",
+  "title": "Children of Dune (Dune 3)",
+  "author": "Frank Herbert",
+  "decision": "user-set (kept)",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/79/16/03/79160306-d90a-5179-b17c-298fd1ddb58e/9781440630514.jpg/600x900bb.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/79/16/03/79160306-d90a-5179-b17c-298fd1ddb58e/9781440630514.jpg/600x900bb.jpg",
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "<font class=\"Apple-style-span\" face=\"'MS Shell Dlg 2', sans-serif\"><span class=\"Apple-style-span\" style=\"font-size: 12px;\">Dune 03</span></font>",
+  "best_sim": 0.317
+ },
+ {
   "id": "chip-war-chris-miller",
-  "title": "Chip War",
+  "title": "Chip War: The Fight for the World's Most Critical Technology",
   "author": "Chris Miller",
   "decision": "matched openlibrary-isbn (sim 0.997)",
   "old": "https://covers.openlibrary.org/b/isbn/9781982172022-L.jpg",
@@ -1476,18 +1500,6 @@
   "best_sim": 0.407
  },
  {
-  "id": "dune-03-children-of-dune-frank-herbert",
-  "title": "Dune 03: Children of Dune",
-  "author": "Frank Herbert",
-  "decision": "apple right book",
-  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/1000x1000bb.jpg",
-  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/1000x1000bb.jpg",
-  "changed": false,
-  "trusted_desc": "Frank Herbert’s classic masterpiece—a triumph of the imagination and one of the bestselling science fiction novels of all time.    Set on the desert planet Arrakis,  Dune  is the story of Paul Atreides—who would become known as Muad'Dib—and of a great family's ambition to bring to fruition mankind's most ancient and unattainable dream.  A stunning blend of adventure and mysticism, environmentalism and politics,  Dune  won the first Nebula Award, shared the Hugo Award, and formed the basis of what is undoubtedly the grandest epic in science fiction.",
-  "epub_desc": "<font class=\"Apple-style-span\" face=\"'MS Shell Dlg 2', sans-serif\"><span class=\"Apple-style-span\" style=\"font-size: 12px;\">Dune 03</span></font>",
-  "best_sim": 0.317
- },
- {
   "id": "dune-1-frank-herbert",
   "title": "Dune 1",
   "author": "Frank Herbert",
@@ -1501,7 +1513,7 @@
  },
  {
   "id": "dune-messiah-frank-herbert",
-  "title": "Dune Messiah",
+  "title": "Dune Messiah (Dune 2)",
   "author": "Frank Herbert",
   "decision": "apple right book",
   "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/1c/22/c1/1c22c1a6-5be1-2ce9-3ee3-d2e0ebba1ed3/9781101157879.d.jpg/1000x1000bb.jpg",
@@ -1705,7 +1717,7 @@
  },
  {
   "id": "forgiveness-the-strength-lies-in-anger-osho",
-  "title": "Forgiveness The Strength Lies in Anger",
+  "title": "Forgiveness: The Strength Lies in Anger",
   "author": "Osho",
   "decision": "matched apple (sim 0.991)",
   "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/ca/6a/b7/ca6ab769-8101-ac33-c10c-9ff89ae17ac5/9781250786357.jpg/1000x1000bb.jpg",
@@ -1804,8 +1816,8 @@
   "title": "Geometry for Ocelots",
   "author": "Exurb1a",
   "decision": "user-set (kept)",
-  "old": "https://covers.openlibrary.org/b/id/7902054-L.jpg",
-  "new": "https://covers.openlibrary.org/b/id/7902054-L.jpg",
+  "old": "https://covers.openlibrary.org/b/id/14841535-L.jpg",
+  "new": "https://covers.openlibrary.org/b/id/14841535-L.jpg",
   "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
@@ -2230,6 +2242,18 @@
   "trusted_desc": "A “must-read” ( The Washington Post ) funny and practical guide to help you find, build, and keep the relationship of your dreams—from the Harvard-trained behavioral scientist and featured dating coach on Netflix’s  The Later Daters.    Have you ever looked around and wondered, “Why has everyone found love except me?” You’re not the only one. Great relationships don’t just appear in our lives—they’re the culmination of a series of decisions, including whom to date, how to end it with the wrong person, and when to commit to the right one. But our brains often get in the way. We make poor decisions, which thwart us on our quest to find lasting love.   Drawing from years of research, behavioral scientist turned dating coach Logan Ury reveals the hidden forces that cause those mistakes. But awareness on its own doesn’t lead to results. You have to actually change your behavior. Ury shows you how.   This “simple-to-use guide” (Lori Gottlieb,  New York Times  bestselling author of  Maybe You Should Talk to Someone ) focuses on a different decision in each chapter, incorporating insights from behavioral science, original research, and real-life stories.  You’ll learn:  -What’s holding you back in dating (and how to break the pattern)  -What really matters in a long-term partner (and what really doesn’t)  -How to overcome the perils of online dating (and make the apps work for you)  -How to meet more people in real life (while doing activities you love)  -How to make dates fun again (so they stop feeling like job interviews)  -Why “the spark” is a myth (but you’ll find love anyway)   This “data-driven” ( Time ), step-by-step guide to relationships, complete with hands-on exercises, is designed to transform your life.  How to Not Die Alone  will help you find, build, and keep the relationship of your dreams.",
   "epub_desc": "Downloaded from Z-Library",
   "best_sim": 0.995
+ },
+ {
+  "id": "adler-mortimer-how-to-read-a-book-unknown",
+  "title": "How to Read a Book",
+  "author": "Mortimer J. Adler",
+  "decision": "apple right book",
+  "old": "https://covers.openlibrary.org/b/id/405381-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication49/v4/2c/14/01/2c140198-85ce-34fc-95b1-cc8bb29a946f/9781439144831.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "With half a million copies in print,  How to Read a Book  is the best and most successful guide to reading comprehension for the general reader, completely rewritten and updated with new material.    A CNN Book of the Week: “Explains not just why we should read books, but how we should read them. It's masterfully done.” –Farheed Zakaria   Originally published in 1940, this book is a rare phenomenon, a  living  classic that introduces and elucidates the various levels of reading and how to achieve them—from elementary reading, through systematic skimming and inspectional reading, to speed reading. Readers will learn when and how to “judge a book by its cover,” and also how to X-ray it, read critically, and extract the author’s message from the text.  Also included is instruction in the different techniques that work best for reading particular genres, such as practical books, imaginative literature, plays, poetry, history, science and mathematics, philosophy and social science works.  Finally, the authors offer a recommended reading list and supply reading tests you can use measure your own progress in reading skills, comprehension, and speed.",
+  "epub_desc": "",
+  "best_sim": 0.627
  },
  {
   "id": "kristen-perrin-how-to-solve-your-own-murder",
@@ -2689,8 +2713,8 @@
  },
  {
   "id": "learning-to-silence-the-mind-osho",
-  "title": "Learning to Silence the Mind",
-  "author": "Osho International Foundation",
+  "title": "Learning to Silence the Mind: Wellness Through Meditation",
+  "author": "Osho",
   "decision": "matched current (sim 0.985)",
   "old": "https://covers.openlibrary.org/b/id/13908129-L.jpg",
   "new": "https://covers.openlibrary.org/b/id/13908129-L.jpg",
@@ -2845,7 +2869,7 @@
  },
  {
   "id": "lsd-shortcut-to-false-samadhi-osho",
-  "title": "LSD: Shortcut To False Samadhi",
+  "title": "LSD: Shortcut to False Samadhi",
   "author": "Osho",
   "decision": "file cover",
   "old": "covers/1QrWTzrjrZo8rZi4e463m5AorainJvwdn.jpg",
@@ -2905,8 +2929,8 @@
  },
  {
   "id": "osho-rajneesh-main-mrityu-sikhata-hun-unknown",
-  "title": "Main Mrityu Sikhata Hun",
-  "author": "Bhagwan Rajneesh",
+  "title": "Main Mrityu Sikhata Hoon",
+  "author": "Osho",
   "decision": "no file cover: kept current (unverified)",
   "old": "https://covers.openlibrary.org/b/id/5468142-L.jpg",
   "new": "https://covers.openlibrary.org/b/id/5468142-L.jpg",
@@ -2950,6 +2974,18 @@
   "trusted_desc": "Psychiatrist Viktor Frankl's memoir has riveted generations of readers with its descriptions of life in Nazi death camps and its lessons for spiritual survival. Between 1942 and 1945 Frankl labored in four different camps, including Auschwitz, while his parents, brother, and pregnant wife perished. Based on his own experience and the experiences of others he treated later in his practice, Frankl argues that we cannot avoid suffering but we can choose how to cope with it, find meaning in it, and move forward with renewed purpose. Frankl's theory-known as logotherapy, from the Greek word logos (\"meaning\")-holds that our primary drive in life is not pleasure, as Freud maintained, but the discovery and pursuit of what we personally find meaningful.  At the time of Frankl's death in 1997,&#xa0; Man's Search for Meaning &#xa0;had sold more than 10 million copies in twenty-four languages. A 1991 reader survey for the Library of Congress that asked readers to name a \"book that made a difference in your life\" found&#xa0; Man's Search for Meaning &#xa0;among the ten most influential books in America.",
   "epub_desc": "",
   "best_sim": 0.851
+ },
+ {
+  "id": "marina-tsvetaeva-the-essential-poetry-the-essential-poetry-marina-tsvetaeva",
+  "title": "Marina Tsvetaeva: The Essential Poetry : The Essential Poetry",
+  "author": "Marina Tsvetaeva",
+  "decision": "matched apple (sim 1.0)",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/a9/8f/ce/a98fced3-5af7-6e66-a670-49ecd6f55d86/9781784379605.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Marina Tsvetaeva: The Essential Poetry includes translations by Michael M. Naydan and Slava I. Yastremski of lyric poetry from all of great Modernist Russian poet Marina Tsvetaeva’s published collections and from all periods of her life. It also includes a translation of two of Tsvetaeva’s masterpieces in the genre of the long poem, “Poem of the End” and “Poem of the Mountain.” The collection strives to present the best of Tsvetaeva’s poetry in a small single volume and to give a representative overview of Tsvetaeva’s high art and development of different poetic styles over the course of her creative lifetime. Also included in the volume are a guest introduction by eminent American poet Tess Gallagher, a translator’s introduction and extensive endnotes. Naydan and Yastremski have previously published a well-received annotated translation of Tsvetaeva’s collection After Russia with Ardis Publishers. The fourteen previously published translations from the After Russia collection have been revised for this volume.",
+  "epub_desc": "",
+  "best_sim": 1.0
  },
  {
   "id": "maus-a-survivor-s-tale",
@@ -3166,6 +3202,18 @@
   "trusted_desc": "The bestselling, blockbuster phenomenon that charts an amazing journey of the mind while revolutionizing our concept of memory  “Highly entertaining.” —Adam Gopnik,  The New Yorker   “Funny, curious, erudite, and full of useful details about ancient techniques of training memory.” — The Boston Globe    An instant bestseller that has now become a classic,  Moonwalking with Einstein  recounts Joshua Foer's yearlong quest to improve his memory under the tutelage of top \"mental athletes.\" He draws on cutting-edge research, a surprising cultural history of remembering, and venerable tricks of the mentalist's trade to transform our understanding of human memory. From the United States Memory Championship to deep within the author's own mind, this is an electrifying work of journalism that reminds us that, in every way that matters, we are the sum of our memories.",
   "epub_desc": "",
   "best_sim": 0.049
+ },
+ {
+  "id": "my-bright-abyss-christian-wiman",
+  "title": "My Bright Abyss",
+  "author": "Christian Wiman",
+  "decision": "matched apple (sim 0.964)",
+  "old": "https://covers.openlibrary.org/b/id/10979399-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6b/b7/de/6bb7de1b-f626-f953-ace0-9be91429961a/9781466836747.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Seven years ago, Christian Wiman, a well-known poet and the editor of  Poetry  magazine, wrote a now-famous essay about having faith in the face of death.  My Bright Abyss , composed in the difficult years since and completed in the wake of a bone marrow transplant, is a moving meditation on what a viable contemporary faith—responsive not only to modern thought and science but also to religious tradition—might look like.  Joyful, sorrowful, and beautifully written,  My Bright Abyss  is destined to become a spiritual classic, useful not only to believers but to anyone whose experience of life and art seems at times to overbrim its boundaries. How do we answer this \"burn of being\"? Wiman asks. What might it mean for our lives—and for our deaths—if we acknowledge the \"insistent, persistent ghost\" that some of us call God?  One of  Publishers Weekly 's Best Religion Books of 2013",
+  "epub_desc": "",
+  "best_sim": 0.964
  },
  {
   "id": "nehru-an-invention-of-india-shashi-tharoor",
@@ -4692,6 +4740,18 @@
   "best_sim": 0.095
  },
  {
+  "id": "the-book-of-goose-yiyun-li",
+  "title": "The Book of Goose",
+  "author": "Yiyun Li",
+  "decision": "apple right book",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/b7/e6/0a/b7e60a94-78d5-bf5d-4d79-e329247ed661/9780374606350.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Winner of the 2023 PEN/Faulkner Award for Fiction    Long-listed for the 2023 Andrew Carnegie Medal for Excellence in Fiction    A  New York Times Book Review  Editors’ Choice   A  Slate  Top Ten Book of the Year   A  TIME  Best Fiction Book of 2022    Named a Best Book of the Year by  The New Yorker , NPR,  Los Angeles Times ,  The Guardian ,  Los Angeles Review of Books ,  Financial Times ,  San Francisco Chronicle ,  LitHub ,  Buzzfeed , and more.    A magnificent, beguiling tale winding from the postwar rural provinces to Paris, from an English boarding school to the quiet Pennsylvania home where a woman can live without her past,  The Book of Goose  is a story of disturbing intimacy and obsession, of exploitation and strength of will, by the celebrated author Yiyun Li.   Fabienne is dead. Her childhood best friend, Agnès, receives the news in America, far from the French countryside where the two girls were raised—the place that Fabienne helped Agnès escape ten years ago. Now Agnès is free to tell her story.   As children in a war-ravaged backwater town, they’d built a private world, invisible to everyone but themselves—until Fabienne hatched the plan that would change everything, launching Agnès on an epic trajectory through fame, fortune, and terrible loss.",
+  "epub_desc": "",
+  "best_sim": -0.205
+ },
+ {
   "id": "the-book-of-laughter-and-forgetting-milan-kundera",
   "title": "The Book of Laughter and Forgetting",
   "author": "Milan Kundera",
@@ -5151,9 +5211,9 @@
   "id": "exurb1a-the-fifth-science",
   "title": "The Fifth Science",
   "author": "Exurb1a",
-  "decision": "no file cover: kept current (unverified)",
-  "old": "https://covers.openlibrary.org/b/id/7902054-L.jpg",
-  "new": "https://covers.openlibrary.org/b/id/7902054-L.jpg",
+  "decision": "user-set (kept)",
+  "old": "https://covers.openlibrary.org/b/id/9246028-L.jpg",
+  "new": "https://covers.openlibrary.org/b/id/9246028-L.jpg",
   "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
@@ -5605,7 +5665,7 @@
  },
  {
   "id": "the-magic-of-self-respect-awakening-to-yo-osho",
-  "title": "The Magic of Self-Respect: Awakening to Yo",
+  "title": "The Magic of Self-Respect: Awakening to Your Own Awareness",
   "author": "Osho",
   "decision": "apple right book",
   "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication/9a/3d/a2/mzi.uoofqmye.jpg/1000x1000bb.jpg",
@@ -5842,6 +5902,18 @@
   "trusted_desc": "“Ursula Le Guin is more than just a writer of adult fantasy and science fiction . . . she is a philosopher; an explorer in the landscapes of the mind.” –  Cincinnati Enquirer    The recipient of numerous literary prizes, including the National Book Award, the Kafka Award, and the Pushcart Prize, Ursula K. Le Guin is renowned for her spare, elegant prose, rich characterization, and diverse worlds. “The Ones Who Walk Away from Omelas” is one of her best-known short stories.  “Like much of Borges or Kafka, ‘Omelas’ seems, somehow, to fit something vast into a small space where we, as with Borges’ Aleph, suddenly get to see everything at once. Here is a big piece of the world in a grain of sand—and we must choose whether we, too, would really walk away, whether we can choose to believe in utopias built on someone else’s suffering, as all human utopias perhaps are—and whether, if we  would  walk away, any true utopia can ever exist at all.”  —Gabrielle Bellot, Tor.com",
   "epub_desc": "",
   "best_sim": -1
+ },
+ {
+  "id": "the-opposite-of-loneliness-ess-marina-keegan",
+  "title": "The Opposite of Loneliness: Ess",
+  "author": "Marina Keegan",
+  "decision": "matched apple (sim 0.935)",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a8/e6/74/a8e67487-d36e-b75a-a69f-2dbc45452bec/9781476753621.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Now with more of Marina’s writing and a new foreword by #1 bestselling author R.F. Kuang.     The instant  New York Times  bestseller and publishing phenomenon: Marina Keegan’s posthumous collection of award-winning essays and short stories about coming of age, human connection, and finding purpose “sparkles with talent, humanity, and youth” ( Oprah Daily ).    Marina Keegan’s star was on the rise when she graduated magna cum laude from Yale in May 2012. She had a play that was to be produced at the New York Fringe Festival and a job waiting for her at  The   New Yorker . Tragically, five days after graduation, Marina died in a car crash.  Marina left behind a rich, deeply expansive trove of writing that, like her title essay, captures the hope, uncertainty, and possibility of her generation. Her short story “Cold Pastoral” was published on NewYorker.com. Her essay “Even Artichokes Have Doubts” was excerpted in the  Financial Times,  and her book was the focus of a Nicholas Kristof column in  The New York Times . Millions of her contemporaries have responded to her work on social media.   As Marina wrote: “We can still do anything. We can change our minds. We can start over…We’re so young. We can’t, we MUST not lose this sense of possibility because in the end, it’s all we have.”  The Opposite of Loneliness  is an unforgettable collection of Marina’s essays and stories that articulates the universal struggle all of us face as we figure out what we aspire to be and how we can harness our talents to impact the world. “How do you mourn the loss of a fiery talent that was barely a tendril before it was snuffed out? Answer: Read this book. A clear-eyed observer of human nature, Keegan could take a clever idea...and make it something beautiful” ( People ).",
+  "epub_desc": "<div><p><i>An affecting and hope-filled posthumous collection of essays and stories from the talented young Yale graduate whose title essay captured the world’s attention in 2012 and turned her into an icon for her generation.</i> </p><p>Marina Keegan’s star was on the rise when she graduated magna cum laude from Yale in May 2012. She had a play that was to be produced at the New York International Fringe Festival and a job waiting for her at the <em>New Yorker</em>. Tragically, five days after graduation, Marina died in a car crash. </p><p>As her family, friends, and classmates, deep in grief, joined to create a memorial service for Marina, her unforgettable last essay for the <em>Yale Daily News</em>, “The Opposite of Loneliness,” went viral, receiving more than 1.4 million hits. She had struck a chord. </p><p>Even though she was just twenty-two when she died, Marina left behind a rich, expansive trove of prose that, like her title essay, captures the hope, uncertainty, and possibility of her generation. <em>The Opposite of Loneliness</em> is an assem­blage of Marina’s essays and stories that, like <em>The Last Lecture</em>, articulates the universal struggle that all of us face as we figure out what we aspire to be and how we can harness our talents to make an impact on the world.</p></div>",
+  "best_sim": 0.935
  },
  {
   "id": "the-origin-of-others-toni-morrison",
@@ -6360,6 +6432,18 @@
   "best_sim": 0.212
  },
  {
+  "id": "the-truth-about-keeping-secrets-brown-savannah",
+  "title": "The Truth About Keeping Secrets",
+  "author": "Brown, Savannah",
+  "decision": "apple right book",
+  "old": "https://covers.openlibrary.org/b/id/9383845-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/8b/17/d8/8b17d89a-6367-4afe-bd7e-8358b1e4c632/9781728209685_cover.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "From beloved poet and YouTuber Savannah Brown comes this riveting young adult LGBTQ suspense debut, hailed as “Both ominous and deliciously twisted” ( Booklist ) and \"Visceral, pitch-perfect...A captivatingly moody, introspective drama.\" ( Kirkus Reviews )    Sometimes it's safer for the truth to stay a secret.   Sydney's dad is the only psychiatrist for miles in their small Ohio town. He knows everybody's secrets. Which is why it's so shocking when he's killed in an accident.  Grief-stricken Sydney can't understand why the police have no explanation for what happened the night of her dad's car crash. And when June Copeland, the homecoming queen whose life seems perfect, shows up at the funeral, Sydney's confusion grows.  Sydney and June grow closer in the wake of the accident, but it's clear that not everyone is happy about their new friendship.  What is picture-perfect June hiding? And does Sydney even want to know?   This winding mystery of complex grief, imperfect friendships, and burning secrets is perfect for fans of Sadie and Natasha Preston.",
+  "epub_desc": "",
+  "best_sim": 0.207
+ },
+ {
   "id": "the-village-of-eight-graves-seishi-yokomizo",
   "title": "The Village of Eight Graves",
   "author": "Seishi Yokomizo",
@@ -6466,6 +6550,18 @@
   "trusted_desc": "NATIONAL BESTSELLER • Humanity is under assault by malevolent “antimemes”—ideas that attack memory, identity, and the fabric of reality itself—in this whip-smart tale of science-fiction horror, an entirely reimagined and expanded version of the beloved online novel.    “Utterly brilliant . . . a dazzling, confusing novel with a highly effective, creeping sense of dread . . . I can’t recommend it enough.”—Charlie Jane Anders,  The Washington Post     “[An] unforgettable, mind-bendingly brilliant novel.”— The Guardian    They’re all around us, hiding in plain sight.  One could be in the room with you now, just to your left. You could be seeing it right now—but from this second to the next, you’ll forget that you did. If you managed to jot down a note, the paper would look blank to you afterward.  These entities can feed on your most cherished memories, the things that make you you—and you’ll never even know anything changed.  They can turn you into a living ghost—make it so you’re standing next to your spouse, screaming in their ear, and they won’t know you’re there.  They’re predators equipped with the ultimate camouflage, living black holes for information, able to consume our very memories of their existence.  And they aren’t just feeding on us. They’re invading.  But how do you fight an enemy when you can never even know that you’re at war? How do you contain something you can’t record or remember?  Welcome to the Antimemetics Division.  No, this is not your first day.",
   "epub_desc": "",
   "best_sim": 0.047
+ },
+ {
+  "id": "things-in-nature-merely-grow-yiy-unknown",
+  "title": "Things in Nature Merely Grow Yiy",
+  "author": "Unknown",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/11Cu1Bpki8010u8goKypkbsL6_r8LG99e.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "<p><b>Yiyun Li's remarkable, defiant work of radical acceptance as she considers the loss of her son James.<br></b>\"There is no good way to say this,\" Yiyun Li writes at the beginning of this book.<br>\"There is no good way to state these facts, which must be acknowledged. My husband and I had two children and lost them both: Vincent in 2017, at sixteen, James in 2024, at nineteen. Both chose suicide, and both died not far from home.\"<br>There is no good way to say this&#8212;because words fall short. It takes only an instant for death to become fact, \"a single point in a timeline.\" Living now on this single point, Li turns to thinking and reasoning and searching for words that might hold a place for James. Li does what she can: \"doing the things that work,\" including not just writing but gardening, reading Camus and Wittgenstein, learning the piano, and living thinkingly alongside death.<br>This is a book for James, but it is not a book about grieving or mourning. As Li writes,...",
+  "best_sim": -1
  },
  {
   "id": "thinking-in-systems-a-primer-by-donella-h-meadows-donella-h-meadows",
@@ -6649,7 +6745,7 @@
  },
  {
   "id": "trust-osho",
-  "title": "Trust",
+  "title": "Trust: Living Spontaneously and Embracing Life",
   "author": "Osho",
   "decision": "matched apple (sim 0.998)",
   "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/4c/d4/7e/4cd47e7f-6033-1a7f-dd86-f959d7bca9c0/9781250110473.jpg/1000x1000bb.jpg",
