@@ -71,6 +71,10 @@ def clean_filename(title, author, ext):
         s = re.sub(r'[\\*?"<>|]', "", s)
         return re.sub(r"\s+", " ", s).strip(" .")
     name = fix(title) if author in NO_AUTHOR else f"{fix(title)} - {fix(author)}"
+    # A leading apostrophe ("'Salem's Lot") was stripped again by something outside these tools (3 times,
+    # 2026-11..12), so every run renamed it back: a rename loop. Filenames never start with a quote; the shelf
+    # title keeps it.
+    name = name.lstrip("'‘’\"")
     return f"{name[:180]}.{ext}" if ext else name[:180]
 
 

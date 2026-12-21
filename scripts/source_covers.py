@@ -14,7 +14,7 @@
 #   3. A candidate is used only if it LOOKS LIKE the reference (grayscale correlation >= MATCH). Best res wins.
 #   4. No candidate matches -> the file's own cover (saved as covers/<drive_id>.jpg). No file cover -> keep
 #      the current cover only if it passed, else typographic jacket. Covers the user set by hand (source
-#      "user", or "poster" from fetch_screenplay_posters.py, in book_overrides.json) are never touched.
+#      "user", "poster" from fetch_screenplay_posters.py, or "hand-checked", in book_overrides.json) are never touched.
 #
 # Gotchas:
 # - Don't read the books through the Drive API key: ~60 parallel range requests got this Mac's IP a Google
@@ -543,7 +543,7 @@ def main():
         r = state.get(b["drive_id"])
         if not r or r.get("error"):
             continue
-        user_set = (ob.get(b["id"]) or {}).get("cover_source") in ("user", "poster")   # poster: fetch_screenplay_posters.py
+        user_set = (ob.get(b["id"]) or {}).get("cover_source") in ("user", "poster", "hand-checked")   # poster: fetch_screenplay_posters.py
         decision, url, desc = decide(r, b, user_set)
         kind = decision.split(" (")[0].split(":")[0]
         counts[kind] = counts.get(kind, 0) + 1

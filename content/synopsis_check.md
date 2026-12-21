@@ -1,6 +1,6 @@
 # Synopsis check — 2026-12-21
 
-755 checked, 147 wrong/unusable. Replaced: 8, blanked: 139.
+755 checked, 139 wrong/unusable. Replaced: 0, blanked: 139.
 
 | Book | Problem | Actually about | New synopsis from |
 |---|---|---|---|
@@ -22,8 +22,6 @@
 | Confessions of a Conjuror — Derren Brown | empty |  | — (blank) |
 | Dostoevsky: Language, Faith and Fiction — Rowan Williams | empty |  | — (blank) |
 | Dune 03: Children of Dune — Frank Herbert | empty |  | — (blank) |
-| Everyday Osho — Osho | empty |  | Apple Books |
-| Forgiveness The Strength Lies in Anger — Osho | empty |  | Apple Books |
 | Frogs into Princes — Richard Bandler & John Grinder | empty |  | — (blank) |
 | Fyodor Dostoevsky: Reading Order & Chronological Guide — Fyodor Dostoevsky | empty |  | — (blank) |
 | Good Stories (Future Science Fiction Digest) — Ken Liu | empty |  | — (blank) |
@@ -57,7 +55,6 @@
 | The Great Business Reformation: How AI Agents Are Rewriting the Rules of Enterprise — Anonymous | empty |  | — (blank) |
 | The Great Indian Novel — Shashi Tharoor | empty |  | — (blank) |
 | The Kubikiri Cycle (Zaregoto, Vol. 1) — NisiOisin | empty |  | — (blank) |
-| The Magic of Self-Respect: Awakening to Yo — Osho | empty |  | Apple Books |
 | The Mother — Natalia Ginzburg | empty |  | — (blank) |
 | The Network State — Balaji Srinivasan | empty |  | — (blank) |
 | The New Control Society — Jon Askonas | empty |  | — (blank) |
@@ -68,7 +65,6 @@
 | The Sailor Who Fell from Grace with the Se — YUKIO MISHIMA | empty |  | — (blank) |
 | The Stream of Homer: On Story, Heroism, and the River That Runs Underneath Everything — Anonymous | empty |  | — (blank) |
 | The Work of Art in the Age of Mechanical Reproduction — Walter Benjamin | empty |  | — (blank) |
-| Trust — Osho | empty |  | Apple Books |
 | What Is Dialectical Materialism? A Study Guide — Rob Sewell | empty |  | — (blank) |
 | Writers and Writings — essays on the craft from master storytellers | empty |  | — (blank) |
 | Writing Craft Essays — Chuck Palahniuk | empty |  | — (blank) |
@@ -116,13 +112,10 @@
 | Ultimate Secrets of Card Magic — Dai Vernon | empty |  | — (blank) |
 | Vintage Newspaper Substack Cover — Unknown | empty |  | — (blank) |
 | Williamsons Wonders — Richard Kaufman | empty |  | — (blank) |
-| A Few Good Men (Screenplay) — Aaron Sorkin | empty |  | Open Library |
 | Adolescence: Episode 3 (Teleplay) — Stephen Graham & Jack Thorne | empty |  | — (blank) |
 | American Fiction (Screenplay) — Cord Jefferson | empty |  | — (blank) |
 | Anora (Screenplay) — Sean Baker | empty |  | — (blank) |
 | Arrival (Screenplay) — Eric Heisserer (based on Ted Chiang) | empty |  | — (blank) |
-| Baby Driver (Screenplay) — Edgar Wright | empty |  | Open Library |
-| Django Unchained (Screenplay) — Quentin Tarantino | empty |  | Open Library |
 | Everything Everywhere All at Once (Screenplay) — Daniel Kwan & Daniel Scheinert (Daniels) | empty |  | — (blank) |
 | Fight Club (Screenplay) — Jim Uhls (based on Chuck Palahniuk) | empty |  | — (blank) |
 | Gangs of Wasseypur: Part 1 (Screenplay) — Anurag Kashyap, Zeishan Quadri, Akhilesh Jaiswal & Sachin Ladia | empty |  | — (blank) |
@@ -145,7 +138,6 @@
 | Shaun of the Dead (Screenplay) — Simon Pegg & Edgar Wright | empty |  | — (blank) |
 | Ted Lasso: Pilot (Teleplay) — Jason Sudeikis & Bill Lawrence | empty |  | — (blank) |
 | Ted Lasso: Rainbow (Teleplay) — Bill Wrubel | empty |  | — (blank) |
-| The Breakfast Club (Screenplay) — John Hughes | empty |  | Open Library |
 | The Interview (Screenplay) — Dan Sterling | empty |  | — (blank) |
 | The Lunchbox (Screenplay) — Ritesh Batra | empty |  | — (blank) |
 | The Martian (Screenplay) — Drew Goddard (dir. Ridley Scott) | empty |  | — (blank) |

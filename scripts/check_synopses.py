@@ -13,7 +13,8 @@
 # Claude confirms is used. If none passes, the synopsis is blanked (better empty than about another book).
 #
 # Gotchas:
-# - Synopses the user typed in the app (pitch_source "user" in book_overrides.json) are never touched.
+# - Synopses the user typed in the app (pitch_source "user" in book_overrides.json) and ones written from the
+#   book's own pages (pitch_source "from the book") are never touched.
 # - Verdicts are cached per text in content/state/synopsis_verdicts.json (sha1 of title|author|text), so re-runs
 #   only pay for new or changed synopses.
 # - Claude Opus 5.5 can't disable thinking; effort "low" keeps it quick and cheap for this yes/no job.
@@ -149,7 +150,7 @@ def main():
     cache = load_json(CACHE_PATH, {})
     CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
 
-    books = [b for b in books if (ob.get(b["id"]) or {}).get("pitch_source") != "user"]
+    books = [b for b in books if (ob.get(b["id"]) or {}).get("pitch_source") not in ("user", "from the book")]
     print(f"Checking {len(books)} synopses…")
     classify(client, [(b, clean(b.get("pitch"))) for b in books], cache)
 

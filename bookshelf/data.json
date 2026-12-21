@@ -1094,8 +1094,8 @@
   "author": "Osho",
   "id": "202-jokes-of-mulla-nasrudin-osho",
   "category": "Fiction & Non-Fiction",
-  "cover_url": "covers/1XhQzwn7nBSlURODqIXR0DXcnaSpZmDow.jpg",
-  "pitch": "",
+  "cover_url": null,
+  "pitch": "The Mulla Nasrudin jokes Osho told in his discourses, gathered in one place. It opens with his talk on the Akshya Upanishad about why only humans laugh: laughter, he says, is the other side of boredom, and only an intelligent animal can be bored. A short, light companion to the talks.",
   "why_love": "",
   "quotes": [],
   "has_quote_bank": false,
@@ -1113,9 +1113,9 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)",
-  "no_cover": false
+  "cover_source": "hand-checked",
+  "pitch_source": "from the book",
+  "no_cover": true
  },
  {
   "id": "joe-hill-20th-century-ghosts",
@@ -4648,7 +4648,35 @@
   "no_cover": false
  },
  {
-  "title": "Chip War",
+  "title": "Children of Dune (Dune 3)",
+  "author": "Frank Herbert",
+  "id": "dune-03-children-of-dune-frank-herbert",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/79/16/03/79160306-d90a-5179-b17c-298fd1ddb58e/9781440630514.jpg/600x900bb.jpg",
+  "pitch": "Book Three in the Magnificent Dune Chronicles—the Bestselling Science Fiction Adventure of All Time\n\nThe Children of Dune are twin siblings Leto and Ghanima Atreides, whose father, the Emperor Paul Muad’Dib, disappeared in the desert wastelands of Arrakis nine years ago. Like their father, the twins possess supernormal abilities—making them valuable to their manipulative aunt Alia, who rules the Empire in the name of House Atreides.\n\nFacing treason and rebellion on two fronts, Alia’s rule is not absolute. The displaced House Corrino is plotting to regain the throne while the fanatical Fremen are being provoked into open revolt by the enigmatic figure known only as The Preacher. Alia believes that by obtaining the secrets of the twins’ prophetic visions, she can maintain control over her dynasty.\n\nBut Leto and Ghanima have their own plans for their visions—and their destinies....",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1utltYpgJiiftffmmwWPDIbypZqKfBFlb",
+  "drive_url": "https://drive.google.com/file/d/1utltYpgJiiftffmmwWPDIbypZqKfBFlb/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1utltYpgJiiftffmmwWPDIbypZqKfBFlb&export=download",
+  "format": "EPUB",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "cover_source": "hand-checked",
+  "pitch_source": "verified (Apple Books)",
+  "no_cover": false
+ },
+ {
+  "title": "Chip War: The Fight for the World's Most Critical Technology",
   "author": "Chris Miller",
   "id": "chip-war-chris-miller",
   "category": "Fiction & Non-Fiction",
@@ -6078,34 +6106,6 @@
   "pitch_source": "verified (Apple Books)"
  },
  {
-  "title": "Dune 03: Children of Dune",
-  "author": "Frank Herbert",
-  "id": "dune-03-children-of-dune-frank-herbert",
-  "category": "Fiction & Non-Fiction",
-  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/85/70/2f/85702f34-2982-e2ee-d883-b5ffc3ae0897/9781101658055.d.jpg/1000x1000bb.jpg",
-  "pitch": "",
-  "why_love": "",
-  "quotes": [],
-  "has_quote_bank": false,
-  "tags": [
-   "fiction-non-fiction"
-  ],
-  "drive_id": "1utltYpgJiiftffmmwWPDIbypZqKfBFlb",
-  "drive_url": "https://drive.google.com/file/d/1utltYpgJiiftffmmwWPDIbypZqKfBFlb/view",
-  "direct_download_url": "https://drive.usercontent.google.com/download?id=1utltYpgJiiftffmmwWPDIbypZqKfBFlb&export=download",
-  "format": "EPUB",
-  "added": "2026-12-21",
-  "first_seen": "2026-12-21",
-  "categories": [
-   "Fiction & Non-Fiction"
-  ],
-  "is_fun_pick": true,
-  "enriched": "2026-12-21",
-  "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)",
-  "no_cover": false
- },
- {
   "title": "Dune 1",
   "author": "Frank Herbert",
   "id": "dune-1-frank-herbert",
@@ -6134,7 +6134,7 @@
   "pitch_source": "verified (Apple Books)"
  },
  {
-  "title": "Dune Messiah",
+  "title": "Dune Messiah (Dune 2)",
   "author": "Frank Herbert",
   "id": "dune-messiah-frank-herbert",
   "category": "Fiction & Non-Fiction",
@@ -7080,7 +7080,7 @@
   "no_cover": false
  },
  {
-  "title": "Forgiveness The Strength Lies in Anger",
+  "title": "Forgiveness",
   "author": "Osho",
   "id": "forgiveness-the-strength-lies-in-anger-osho",
   "category": "Fiction & Non-Fiction",
@@ -10903,12 +10903,12 @@
   "no_cover": false
  },
  {
-  "title": "Learning to Silence the Mind",
-  "author": "Osho International Foundation",
+  "title": "Learning to Silence the Mind: Wellness Through Meditation",
+  "author": "Osho",
   "id": "learning-to-silence-the-mind-osho",
   "category": "Fiction & Non-Fiction",
   "cover_url": "https://covers.openlibrary.org/b/id/13908129-L.jpg",
-  "pitch": "",
+  "pitch": "One of the twentieth century’s greatest spiritual teachers will show you how to quiet your constant, worrying thoughts in Learning to Silence the Mind: Wellness Through Meditation.\n\nThe mind, says Osho, has the potential to be enormously creative in dealing with the challenges of everyday life, and the problems of the world in which we live. The difficulty, however, is that instead of using the mind as a helpful servant we have largely allowed it to become the master of our lives. Its ambitions, belief systems, and interpretations rule our days and our nights—bringing us into conflict with minds that are different from ours, keeping us awake at night rehashing those conflicts or planning the conflicts of tomorrow, and disturbing our sleep and our dreams. \n\nIf only there was a way to switch it off and give it a rest! Finding the switch that can silence the mind—not by force or performing some exotic ritual, but through understanding, watchfulness, and a healthy sense of humor—is meditation. A sharper, more relaxed and creative mind—one that can function at the peak of its unique intelligence—is the potential. \n\nThe book includes a link to tutorials on OSHO Nadabrahma Meditation.\n\nOsho challenges readers to examine and break free of the conditioned belief systems and prejudices that limit their capacity to enjoy life in all its richness. He has been described by the Sunday Times of London as one of the “1000 Makers of the 20th Century” and by Sunday Mid-Day (India) as one of the ten people—along with Gandhi, Nehru, and Buddha—who have changed the destiny of India. Since his death in 1990, the influence of his teachings continues to expand, reaching seekers of all ages in virtually every country of the world.",
   "why_love": "",
   "quotes": [],
   "has_quote_bank": false,
@@ -10926,7 +10926,7 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "verified (Apple Books)"
  },
  {
   "id": "lessons-in-stoicism-john-sellers-john-sellars",
@@ -11556,12 +11556,12 @@
   "no_cover": false
  },
  {
-  "title": "LSD: Shortcut To False Samadhi",
+  "title": "LSD: Shortcut to False Samadhi",
   "author": "Osho",
   "id": "lsd-shortcut-to-false-samadhi-osho",
   "category": "Fiction & Non-Fiction",
   "cover_url": "covers/1QrWTzrjrZo8rZi4e463m5AorainJvwdn.jpg",
-  "pitch": "",
+  "pitch": "A 1970 interview in Bombay, published as a pamphlet in 1971. Ma Ananda Prem, an instructor from the Sivananda Ashram in New York who had taken part in a government LSD study, describes what she took to be samadhi under the drug and asks Osho (then Acharya Rajneesh) whether it was real. His answer, that LSD gives a convincing but false glimpse, makes up this short book.",
   "why_love": "",
   "quotes": [],
   "has_quote_bank": false,
@@ -11580,7 +11580,7 @@
   "is_fun_pick": true,
   "enriched": "2026-12-21",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)",
+  "pitch_source": "from the book",
   "no_cover": false
  },
  {
@@ -11736,12 +11736,12 @@
   "pitch_source": "verified (book file)"
  },
  {
-  "title": "Main Mrityu Sikhata Hun",
-  "author": "Bhagwan Rajneesh",
+  "title": "Main Mrityu Sikhata Hoon",
+  "author": "Osho",
   "id": "osho-rajneesh-main-mrityu-sikhata-hun-unknown",
   "category": "Fiction & Non-Fiction",
   "cover_url": "https://covers.openlibrary.org/b/id/5468142-L.jpg",
-  "pitch": "",
+  "pitch": "Osho's Hindi talks on death (मैं मृत्यु सिखाता हूं, \"I teach death\"). He argues that we cannot know death while life itself is unknown to us, and that meditation is a way of dying consciously before death comes. The first talk is on \"planned death\": the practical secrets of meditation and samadhi. In Hindi.",
   "why_love": "",
   "quotes": [],
   "has_quote_bank": false,
@@ -11759,7 +11759,7 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "from the book"
  },
  {
   "id": "make-time-jake-knapp-john-zeratsky",
@@ -17137,7 +17137,7 @@
   "id": "socrates-poisoned-again-after-25-centuries-osho",
   "category": "Fiction & Non-Fiction",
   "cover_url": "covers/18LeVRGvE5zZ0lxN5jA4nVHq5wE6BtTME.jpg",
-  "pitch": "",
+  "pitch": "Osho's talks from 19 February to 15 April 1986, given while he travelled after leaving America, mostly answering journalists' questions: about his travels, the press, religion and the authorities that turned him away. The title casts his expulsion from Greece as Socrates' trial repeated. The last chapter comes from the Uruguay series Beyond Psychology.",
   "why_love": "",
   "quotes": [],
   "has_quote_bank": false,
@@ -17156,7 +17156,7 @@
   "is_fun_pick": true,
   "enriched": "2026-12-21",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)",
+  "pitch_source": "from the book",
   "no_cover": false
  },
  {
@@ -22699,7 +22699,7 @@
   "no_cover": false
  },
  {
-  "title": "The Magic of Self-Respect: Awakening to Yo",
+  "title": "The Magic of Self-Respect: Awakening to Your Own Awareness",
   "author": "Osho",
   "id": "the-magic-of-self-respect-awakening-to-yo-osho",
   "category": "Fiction & Non-Fiction",
