@@ -484,9 +484,9 @@
   "title": "A Thousand Years of Good Prayers",
   "author": "Yiyun Li",
   "decision": "apple right book",
-  "old": "https://covers.openlibrary.org/b/id/746447-L.jpg",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/22/9f/82/229f8227-3411-3b2e-a79c-6532e21d968e/9780307430519.d.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/22/9f/82/229f8227-3411-3b2e-a79c-6532e21d968e/9780307430519.d.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "Brilliant and original,  A Thousand Years of Good Prayers  introduces a remarkable new writer whose breathtaking stories are set in China and among Chinese Americans in the United States. In this rich, astonishing collection, Yiyun Li illuminates how mythology, politics, history, and culture intersect with personality to create fate. From the bustling heart of Beijing, to a fast-food restaurant in Chicago, to the barren expanse of Inner Mongolia,  A Thousand Years of Good Prayers  reveals worlds both foreign and familiar, with heartbreaking honesty and in beautiful prose.  “Immortality,” winner of The Paris Review’s Plimpton Prize for new writers, tells the story of a young man who bears a striking resemblance to a dictator and so finds a calling to immortality. In “The Princess of Nebraska,” a man and a woman who were both in love with a young actor in China meet again in America and try to reconcile the lost love with their new lives.   “After a Life” illuminates the vagaries of marriage, parenthood, and gender, unfolding the story of a couple who keep a daughter hidden from the world. And in “A Thousand Years of Good Prayers,” in which a man visits America for the first time to see his recently divorced daughter, only to discover that all is not as it seems, Li boldly explores the effects of communism on language, faith, and an entire people, underlining transformation in its many meanings and incarnations.  These and other daring stories form a mesmerizing tapestry of revelatory fiction by an unforgettable writer.",
   "epub_desc": "",
   "best_sim": 0.06
@@ -2248,9 +2248,9 @@
   "title": "How to Read a Book",
   "author": "Mortimer J. Adler",
   "decision": "apple right book",
-  "old": "https://covers.openlibrary.org/b/id/405381-L.jpg",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication49/v4/2c/14/01/2c140198-85ce-34fc-95b1-cc8bb29a946f/9781439144831.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication49/v4/2c/14/01/2c140198-85ce-34fc-95b1-cc8bb29a946f/9781439144831.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "With half a million copies in print,  How to Read a Book  is the best and most successful guide to reading comprehension for the general reader, completely rewritten and updated with new material.    A CNN Book of the Week: “Explains not just why we should read books, but how we should read them. It's masterfully done.” –Farheed Zakaria   Originally published in 1940, this book is a rare phenomenon, a  living  classic that introduces and elucidates the various levels of reading and how to achieve them—from elementary reading, through systematic skimming and inspectional reading, to speed reading. Readers will learn when and how to “judge a book by its cover,” and also how to X-ray it, read critically, and extract the author’s message from the text.  Also included is instruction in the different techniques that work best for reading particular genres, such as practical books, imaginative literature, plays, poetry, history, science and mathematics, philosophy and social science works.  Finally, the authors offer a recommended reading list and supply reading tests you can use measure your own progress in reading skills, comprehension, and speed.",
   "epub_desc": "",
   "best_sim": 0.627
@@ -2976,18 +2976,6 @@
   "best_sim": 0.851
  },
  {
-  "id": "marina-tsvetaeva-the-essential-poetry-the-essential-poetry-marina-tsvetaeva",
-  "title": "Marina Tsvetaeva: The Essential Poetry : The Essential Poetry",
-  "author": "Marina Tsvetaeva",
-  "decision": "matched apple (sim 1.0)",
-  "old": "",
-  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/a9/8f/ce/a98fced3-5af7-6e66-a670-49ecd6f55d86/9781784379605.jpg/1000x1000bb.jpg",
-  "changed": true,
-  "trusted_desc": "Marina Tsvetaeva: The Essential Poetry includes translations by Michael M. Naydan and Slava I. Yastremski of lyric poetry from all of great Modernist Russian poet Marina Tsvetaeva’s published collections and from all periods of her life. It also includes a translation of two of Tsvetaeva’s masterpieces in the genre of the long poem, “Poem of the End” and “Poem of the Mountain.” The collection strives to present the best of Tsvetaeva’s poetry in a small single volume and to give a representative overview of Tsvetaeva’s high art and development of different poetic styles over the course of her creative lifetime. Also included in the volume are a guest introduction by eminent American poet Tess Gallagher, a translator’s introduction and extensive endnotes. Naydan and Yastremski have previously published a well-received annotated translation of Tsvetaeva’s collection After Russia with Ardis Publishers. The fourteen previously published translations from the After Russia collection have been revised for this volume.",
-  "epub_desc": "",
-  "best_sim": 1.0
- },
- {
   "id": "maus-a-survivor-s-tale",
   "title": "Maus: A Survivor's Tale",
   "author": "Art Spiegelman",
@@ -3208,9 +3196,9 @@
   "title": "My Bright Abyss",
   "author": "Christian Wiman",
   "decision": "matched apple (sim 0.964)",
-  "old": "https://covers.openlibrary.org/b/id/10979399-L.jpg",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6b/b7/de/6bb7de1b-f626-f953-ace0-9be91429961a/9781466836747.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/6b/b7/de/6bb7de1b-f626-f953-ace0-9be91429961a/9781466836747.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "Seven years ago, Christian Wiman, a well-known poet and the editor of  Poetry  magazine, wrote a now-famous essay about having faith in the face of death.  My Bright Abyss , composed in the difficult years since and completed in the wake of a bone marrow transplant, is a moving meditation on what a viable contemporary faith—responsive not only to modern thought and science but also to religious tradition—might look like.  Joyful, sorrowful, and beautifully written,  My Bright Abyss  is destined to become a spiritual classic, useful not only to believers but to anyone whose experience of life and art seems at times to overbrim its boundaries. How do we answer this \"burn of being\"? Wiman asks. What might it mean for our lives—and for our deaths—if we acknowledge the \"insistent, persistent ghost\" that some of us call God?  One of  Publishers Weekly 's Best Religion Books of 2013",
   "epub_desc": "",
   "best_sim": 0.964
@@ -4744,9 +4732,9 @@
   "title": "The Book of Goose",
   "author": "Yiyun Li",
   "decision": "apple right book",
-  "old": "",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/b7/e6/0a/b7e60a94-78d5-bf5d-4d79-e329247ed661/9780374606350.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication116/v4/b7/e6/0a/b7e60a94-78d5-bf5d-4d79-e329247ed661/9780374606350.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "Winner of the 2023 PEN/Faulkner Award for Fiction    Long-listed for the 2023 Andrew Carnegie Medal for Excellence in Fiction    A  New York Times Book Review  Editors’ Choice   A  Slate  Top Ten Book of the Year   A  TIME  Best Fiction Book of 2022    Named a Best Book of the Year by  The New Yorker , NPR,  Los Angeles Times ,  The Guardian ,  Los Angeles Review of Books ,  Financial Times ,  San Francisco Chronicle ,  LitHub ,  Buzzfeed , and more.    A magnificent, beguiling tale winding from the postwar rural provinces to Paris, from an English boarding school to the quiet Pennsylvania home where a woman can live without her past,  The Book of Goose  is a story of disturbing intimacy and obsession, of exploitation and strength of will, by the celebrated author Yiyun Li.   Fabienne is dead. Her childhood best friend, Agnès, receives the news in America, far from the French countryside where the two girls were raised—the place that Fabienne helped Agnès escape ten years ago. Now Agnès is free to tell her story.   As children in a war-ravaged backwater town, they’d built a private world, invisible to everyone but themselves—until Fabienne hatched the plan that would change everything, launching Agnès on an epic trajectory through fame, fortune, and terrible loss.",
   "epub_desc": "",
   "best_sim": -0.205
@@ -5182,6 +5170,18 @@
   "trusted_desc": "The most comprehensive one-volume collection of Goethe's writings ever published in English    The Essential Goethe  is the most comprehensive and representative one-volume collection of Goethe's writings ever published in English. It provides English-language readers easier access than ever before to the widest range of work by one of the greatest writers in world history. Goethe’s work as playwright, poet, novelist, and autobiographer is fully represented. In addition to the works for which he is most famous, including  Faust Part I  and the lyric poems, the volume features important literary works that are rarely published in English—including the dramas  Egmont ,  Iphigenia in Tauris , and  Torquato Tasso  and the bildungsroman  Wilhelm Meister’s Apprenticeship , a foundational work in the history of the novel. The volume also offers a selection of Goethe’s essays on the arts, philosophy, and science, which give access to the thought of a polymath unrivalled in the modern world. Primarily drawn from Princeton’s authoritative twelve-volume Goethe edition, the translations are highly readable and reliable modern versions by scholars of Goethe. The volume also features an extensive introduction to Goethe’s life and works by volume editor Matthew Bell.  Includes: Selected poemsFour complete dramas:  Faust Part I, Egmont, Iphigenia in Tauris , and  Torquato Tasso The complete novel  Wilhelm Meister’s Apprenticeship A selection from the travel journal  Italian Journey Selected essays on art and literatureSelected essays on philosophy and scienceAn extensive introduction to Goethe’s life and worksA chronology of Goethe’s life and timesA note on the texts and translations",
   "epub_desc": "",
   "best_sim": 0.999
+ },
+ {
+  "id": "marina-tsvetaeva-the-essential-poetry-the-essential-poetry-marina-tsvetaeva",
+  "title": "The Essential Poetry",
+  "author": "Marina Tsvetaeva",
+  "decision": "matched apple (sim 1.0)",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/a9/8f/ce/a98fced3-5af7-6e66-a670-49ecd6f55d86/9781784379605.jpg/1000x1000bb.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication1/v4/a9/8f/ce/a98fced3-5af7-6e66-a670-49ecd6f55d86/9781784379605.jpg/1000x1000bb.jpg",
+  "changed": false,
+  "trusted_desc": "Marina Tsvetaeva: The Essential Poetry includes translations by Michael M. Naydan and Slava I. Yastremski of lyric poetry from all of great Modernist Russian poet Marina Tsvetaeva’s published collections and from all periods of her life. It also includes a translation of two of Tsvetaeva’s masterpieces in the genre of the long poem, “Poem of the End” and “Poem of the Mountain.” The collection strives to present the best of Tsvetaeva’s poetry in a small single volume and to give a representative overview of Tsvetaeva’s high art and development of different poetic styles over the course of her creative lifetime. Also included in the volume are a guest introduction by eminent American poet Tess Gallagher, a translator’s introduction and extensive endnotes. Naydan and Yastremski have previously published a well-received annotated translation of Tsvetaeva’s collection After Russia with Ardis Publishers. The fourteen previously published translations from the After Russia collection have been revised for this volume.",
+  "epub_desc": "",
+  "best_sim": 1.0
  },
  {
   "id": "the-experience-machine-andy-clark",
@@ -5905,12 +5905,12 @@
  },
  {
   "id": "the-opposite-of-loneliness-ess-marina-keegan",
-  "title": "The Opposite of Loneliness: Ess",
+  "title": "The Opposite of Loneliness: Essays and Stories",
   "author": "Marina Keegan",
   "decision": "matched apple (sim 0.935)",
-  "old": "",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a8/e6/74/a8e67487-d36e-b75a-a69f-2dbc45452bec/9781476753621.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/a8/e6/74/a8e67487-d36e-b75a-a69f-2dbc45452bec/9781476753621.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "Now with more of Marina’s writing and a new foreword by #1 bestselling author R.F. Kuang.     The instant  New York Times  bestseller and publishing phenomenon: Marina Keegan’s posthumous collection of award-winning essays and short stories about coming of age, human connection, and finding purpose “sparkles with talent, humanity, and youth” ( Oprah Daily ).    Marina Keegan’s star was on the rise when she graduated magna cum laude from Yale in May 2012. She had a play that was to be produced at the New York Fringe Festival and a job waiting for her at  The   New Yorker . Tragically, five days after graduation, Marina died in a car crash.  Marina left behind a rich, deeply expansive trove of writing that, like her title essay, captures the hope, uncertainty, and possibility of her generation. Her short story “Cold Pastoral” was published on NewYorker.com. Her essay “Even Artichokes Have Doubts” was excerpted in the  Financial Times,  and her book was the focus of a Nicholas Kristof column in  The New York Times . Millions of her contemporaries have responded to her work on social media.   As Marina wrote: “We can still do anything. We can change our minds. We can start over…We’re so young. We can’t, we MUST not lose this sense of possibility because in the end, it’s all we have.”  The Opposite of Loneliness  is an unforgettable collection of Marina’s essays and stories that articulates the universal struggle all of us face as we figure out what we aspire to be and how we can harness our talents to impact the world. “How do you mourn the loss of a fiery talent that was barely a tendril before it was snuffed out? Answer: Read this book. A clear-eyed observer of human nature, Keegan could take a clever idea...and make it something beautiful” ( People ).",
   "epub_desc": "<div><p><i>An affecting and hope-filled posthumous collection of essays and stories from the talented young Yale graduate whose title essay captured the world’s attention in 2012 and turned her into an icon for her generation.</i> </p><p>Marina Keegan’s star was on the rise when she graduated magna cum laude from Yale in May 2012. She had a play that was to be produced at the New York International Fringe Festival and a job waiting for her at the <em>New Yorker</em>. Tragically, five days after graduation, Marina died in a car crash. </p><p>As her family, friends, and classmates, deep in grief, joined to create a memorial service for Marina, her unforgettable last essay for the <em>Yale Daily News</em>, “The Opposite of Loneliness,” went viral, receiving more than 1.4 million hits. She had struck a chord. </p><p>Even though she was just twenty-two when she died, Marina left behind a rich, expansive trove of prose that, like her title essay, captures the hope, uncertainty, and possibility of her generation. <em>The Opposite of Loneliness</em> is an assem­blage of Marina’s essays and stories that, like <em>The Last Lecture</em>, articulates the universal struggle that all of us face as we figure out what we aspire to be and how we can harness our talents to make an impact on the world.</p></div>",
   "best_sim": 0.935
@@ -6434,11 +6434,11 @@
  {
   "id": "the-truth-about-keeping-secrets-brown-savannah",
   "title": "The Truth About Keeping Secrets",
-  "author": "Brown, Savannah",
+  "author": "Savannah Brown",
   "decision": "apple right book",
-  "old": "https://covers.openlibrary.org/b/id/9383845-L.jpg",
+  "old": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/8b/17/d8/8b17d89a-6367-4afe-bd7e-8358b1e4c632/9781728209685_cover.jpg/1000x1000bb.jpg",
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/8b/17/d8/8b17d89a-6367-4afe-bd7e-8358b1e4c632/9781728209685_cover.jpg/1000x1000bb.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "From beloved poet and YouTuber Savannah Brown comes this riveting young adult LGBTQ suspense debut, hailed as “Both ominous and deliciously twisted” ( Booklist ) and \"Visceral, pitch-perfect...A captivatingly moody, introspective drama.\" ( Kirkus Reviews )    Sometimes it's safer for the truth to stay a secret.   Sydney's dad is the only psychiatrist for miles in their small Ohio town. He knows everybody's secrets. Which is why it's so shocking when he's killed in an accident.  Grief-stricken Sydney can't understand why the police have no explanation for what happened the night of her dad's car crash. And when June Copeland, the homecoming queen whose life seems perfect, shows up at the funeral, Sydney's confusion grows.  Sydney and June grow closer in the wake of the accident, but it's clear that not everyone is happy about their new friendship.  What is picture-perfect June hiding? And does Sydney even want to know?   This winding mystery of complex grief, imperfect friendships, and burning secrets is perfect for fans of Sadie and Natasha Preston.",
   "epub_desc": "",
   "best_sim": 0.207
@@ -6553,12 +6553,12 @@
  },
  {
   "id": "things-in-nature-merely-grow-yiy-unknown",
-  "title": "Things in Nature Merely Grow Yiy",
-  "author": "Unknown",
+  "title": "Things in Nature Merely Grow",
+  "author": "Yiyun Li",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/11Cu1Bpki8010u8goKypkbsL6_r8LG99e.jpg",
   "new": "covers/11Cu1Bpki8010u8goKypkbsL6_r8LG99e.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "<p><b>Yiyun Li's remarkable, defiant work of radical acceptance as she considers the loss of her son James.<br></b>\"There is no good way to say this,\" Yiyun Li writes at the beginning of this book.<br>\"There is no good way to state these facts, which must be acknowledged. My husband and I had two children and lost them both: Vincent in 2017, at sixteen, James in 2024, at nineteen. Both chose suicide, and both died not far from home.\"<br>There is no good way to say this&#8212;because words fall short. It takes only an instant for death to become fact, \"a single point in a timeline.\" Living now on this single point, Li turns to thinking and reasoning and searching for words that might hold a place for James. Li does what she can: \"doing the things that work,\" including not just writing but gardening, reading Camus and Wittgenstein, learning the piano, and living thinkingly alongside death.<br>This is a book for James, but it is not a book about grieving or mourning. As Li writes,...",
   "best_sim": -1
