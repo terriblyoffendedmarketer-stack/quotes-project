@@ -883,17 +883,19 @@
    "pitch_source": "verified (Apple Books)"
   },
   "exurb1a-geometry-for-ocelots": {
-   "cover_url": "https://covers.openlibrary.org/b/id/7902054-L.jpg",
+   "cover_url": "https://covers.openlibrary.org/b/id/14841535-L.jpg",
    "pitch": "It is the end of history and all is known, or will be soon. Humanity long ago transitioned to the era of holy technology. Now humans present as saintly animals, spending their days in meditation and drug-induced euphoria, far from the dark secrets their paradise is founded upon. But when an ancient prophet allegedly returns in the form of a troubled young girl, galactic peace can only last so long. \n\nGeometry for Ocelots is the story of two monarch siblings gone to war at the end of time—a holy empress, and an alcoholic university dean. With galactic resources dwindling, both believe they hold the answer to the crisis; be it spiritual salvation or technological nirvana. Both will be gravely mistaken.",
    "pitch_source": "verified (Open Library)",
-   "cover_source": "user"
+   "cover_source": "hand-checked"
   },
   "exurb1a-the-fifth-science": {
    "extra_categories": [
     "Short Stories"
    ],
    "pitch": "The Galactic Human Empire was built atop four sciences: logic, physics, psychology, and sociology. Standing on those pillars, humans spent 100,000 years spreading out into the galaxy: warring, exploring, partying — the usual. Then there was the fifth science. And that killed the empire stone dead. \n\nThe Fifth Science is a collection of 12 stories, beginning at the start of the Galactic Human Empire and following right through to its final days. We’ll see some untypical things along the way, meet some untypical folk: galactic lighthouses from the distant future, alien tombs from the distant past, murderers, emperors, archaeologists and drunks; mad mathematicians attempting to wake the universe itself up.And when humans have fallen back into savagery, when the secrets of space folding and perfect wisdom are forgotten, we’ll attend the empire’s deathbed, hold its hand as it goes. Unfortunately that may well only be the beginning.",
-   "pitch_source": "verified (Open Library)"
+   "pitch_source": "verified (Open Library)",
+   "cover_url": "https://covers.openlibrary.org/b/id/9246028-L.jpg",
+   "cover_source": "hand-checked"
   },
   "fahrenheit-451-ray-bradbury": {
    "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/93/e0/2b/93e02bc2-3438-5d55-a588-d20d16054489/9781439142677.jpg/1000x1000bb.jpg",
@@ -2877,7 +2879,10 @@
   },
   "the-book-of-ramen-unknown": {
    "pitch": "",
-   "pitch_source": "blanked (no verified synopsis found)"
+   "pitch_source": "blanked (no verified synopsis found)",
+   "cover_url": null,
+   "no_cover": true,
+   "cover_source": "hand-checked"
   },
   "the-book-thief-markus-zusak": {
    "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/f4/8d/77/f48d77fd-fa32-fd1f-0a32-76b72774edc1/9780307433848.d.jpg/1000x1000bb.jpg",

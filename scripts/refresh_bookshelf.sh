@@ -66,6 +66,8 @@ if [[ " $* " == *" --tidy "* ]]; then
   echo "--- Removing OceanofPDF watermarks from new/changed EPUBs ---"
   python3 scripts/clean_watermarks.py --apply || echo "WARN: watermark cleanup failed"
   python3 scripts/pdf_watermarks_daily.py || echo "WARN: PDF watermark check failed"
+  # Hand-picked covers into EPUB files that have NO cover of their own (never replaces a file's own cover).
+  python3 scripts/embed_covers.py --apply 2>&1 | grep -E "^(ok|FAIL|SKIP)|ready" || true
   python3 scripts/sync_drive_catalog.py 2>&1 | grep -v "NOTICE: gdrive: This remote uses rclone's shared"
   python3 scripts/build_independent_bookshelf_app.py
 fi
