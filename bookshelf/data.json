@@ -32840,7 +32840,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1JMxXrL4Vtwd2BTy_RMK6ixADMPAvTl6e/view",
-  "cover_url": null,
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BMTk5MjM4OTU1OV5BMl5BanBnXkFtZTcwODkzNDIzMw@@._V1_SX600.jpg",
   "pitch": "\"This is a story of boy meets girl,\" begins the wry, probing narrator of *(500) Days of Summer*, and with that the film takes off a breakneck speed into a funny, true-to-life, and unique dissection of the unruly and unpredictable year and a half of one young man's no-holds-barred love affair. And as the story winds backwards and forwards through Tom and Summer's on-again, off-again, sometimes blissful, often tumultuous dalliance, it covers the whole dizzying territory from infatuation, dating, and sex to separation, recrimination and redemption in a whirl of time-jumps, split screens, karaoke numbers, and cinematic verve - all of which adds up to a kaleidoscopic portrait of why, and how, we still struggle so laughably, cringingly hard to make sense of love...and hopefully make it real. \n\nDirected by Marc Webb and written by Scott Neustadter and Michael H. Weber, 500 Days of Summer stars Joseph Gordon-Levitt as Tom and Zooey Deschanel as Summer. \n\nIn addition to the complete screenplay, the *Newmarket Shooting Script Book* includes an exclusive introduction by Director Marc Webb, exclusive forewords by Screenwriters Scott Neustadter & Michael H. Weber, and 8-page color section, production notes, and the complete cast and crew credits.",
   "why_love": "Reveals the raw blueprint of the final film before actors, lighting, and sound shaped the moment—showing pure character confrontation.\n\nA masterclass in visual storytelling, demonstrating how page economy, white space, and visual rhythm convey immense subtext.\n\nRead it to see how world-class directors execute scene geography and turn dialogue into psychological fencing.",
   "tags": [
@@ -32860,7 +32860,7 @@
    }
   ],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "1JMxXrL4Vtwd2BTy_RMK6ixADMPAvTl6e",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1JMxXrL4Vtwd2BTy_RMK6ixADMPAvTl6e&export=download",
   "categories": [
@@ -32868,14 +32868,15 @@
   ],
   "added": "2025-11-02",
   "first_seen": "",
-  "pitch_source": "verified (Open Library)"
+  "pitch_source": "verified (Open Library)",
+  "cover_source": "poster"
  },
  {
-  "title": "A Few Good Men 1992",
-  "author": "Unknown",
+  "title": "A Few Good Men (Screenplay)",
+  "author": "Aaron Sorkin",
   "id": "a-few-good-men-1992-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BOGVhMTUwYzEtZGQ1ZC00Nzg1LTk0OGUtMDk0NDM0ZmZlN2E0XkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -32894,14 +32895,16 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
-  "title": "Adolescence 103 Episode 3 2025",
-  "author": "Unknown",
+  "title": "Adolescence: Episode 3 (Teleplay)",
+  "author": "Stephen Graham & Jack Thorne",
   "id": "adolescence-103-episode-3-2025-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BNGY1YjBiNzMtYWZhNC00OWViLWE0MzItNjc4YzczOGNiM2I0XkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -32920,7 +32923,9 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
   "id": "aligarh-screenplay-apurva-asrani-dir-hansal-mehta",
@@ -32929,7 +32934,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1KLsBijR86WAQt-g9rnrLL1Jtibd0ubu_/view",
-  "cover_url": "https://upload.wikimedia.org/wikipedia/en/8/84/Aligarh_film_poster.jpg",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BZjg5NjlhZWUtOTdiMC00OTQyLWE4ZTgtZWM5YTQ4ZjMwYzFhXkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "The poignant shooting draft chronicling the true tragedy of Professor Shrinivas Ramchandra Siras, caught between institutional homophobia and quiet dignity.",
   "why_love": "Apurva Asrani and Hansal Mehta's quiet masterpiece chronicles the true tragedy of Professor Shrinivas Ramchandra Siras, who was stripped of his university chair after being secretly filmed in his private bedroom. The screenplay is extraordinary for what it refuses to do: it avoids melodramatic speechifying and courtroom bombast, finding its power in quiet evenings, old cassette recordings of Lata Mangeshkar, and the sacred human right to gentle privacy.",
   "tags": [
@@ -32955,7 +32960,9 @@
    "Screenplays"
   ],
   "added": "2024-09-23",
-  "first_seen": ""
+  "first_seen": "",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
   "id": "american-fiction-2023-unknown",
@@ -32964,7 +32971,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1E4-J5PKsTT51LmXWl4QkO2mFeJRZ3BP3/view",
-  "cover_url": "https://covers.openlibrary.org/b/id/14867126-L.jpg",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BM2I4ZTZhOTMtZDQ0Ni00MzI5LWE2YjktNzc0NjdkOGJiZjYzXkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "Shelved under Screenplays, this one arrives with its author listed only as 'Unknown,' which is itself a small provocation: a title that announces its national subject and then withholds its own identity. The synopsis promises a work that wrestles with core human dilemmas and dramatic tension, the sort of claim every book makes, so the real test is on the page. I'd read it for the architecture of its scenes, how it sets a conflict and lets it breathe before it breaks. Screenplays live or die on rhythm, on what gets left out, and a reader who knows that can feel a script working even in silence. Keep it near the front of the shelf until you've found out what kind of machine it is.",
   "tags": [
@@ -32990,14 +32997,16 @@
   ],
   "added": "2025-11-02",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
-  "title": "Anora-2024",
-  "author": "Unknown",
+  "title": "Anora (Screenplay)",
+  "author": "Sean Baker",
   "id": "anora-2024-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BYThiN2M0NTItODRmNC00NDhlLWFiYTgtMWM2YTEyYzI3ZTY1XkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -33016,7 +33025,9 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
   "id": "arrival-2016-unknown",
@@ -33025,7 +33036,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1Hu-ArggKR85GVkfCV_0GGK1Ax4H0v2A5/view",
-  "cover_url": null,
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BMTExMzU0ODcxNDheQTJeQWpwZ15BbWU4MDE1OTI4MzAy._V1_SX600.jpg",
   "pitch": "",
   "why_love": "Eric Heisserer's Oscar-nominated adaptation of Ted Chiang's *Story of Your Life* is one of the smartest sci-fi scripts ever written. By structuring the narrative around the Sapir-Whorf hypothesis and non-linear Heptapod orthography, the script achieves an emotional gut punch that turns time travel into a heartbreaking meditation on parenting, grief, and unconditional love.",
   "tags": [
@@ -33045,7 +33056,7 @@
    }
   ],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "1Hu-ArggKR85GVkfCV_0GGK1Ax4H0v2A5",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1Hu-ArggKR85GVkfCV_0GGK1Ax4H0v2A5&export=download",
   "categories": [
@@ -33053,14 +33064,15 @@
   ],
   "added": "2025-11-02",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster"
  },
  {
-  "title": "Baby Driver 2017",
-  "author": "Unknown",
+  "title": "Baby Driver (Screenplay)",
+  "author": "Edgar Wright",
   "id": "baby-driver-2017-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BMjM3MjQ1MzkxNl5BMl5BanBnXkFtZTgwODk1ODgyMjI@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -33079,7 +33091,9 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
   "id": "dangal-movie-script-film-companion-unknown",
@@ -33088,7 +33102,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1KRt_-zIxAFKFqlgIY4tdCJAAvBshCZlR/view",
-  "cover_url": "covers/1KRt_-zIxAFKFqlgIY4tdCJAAvBshCZlR.jpg",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BMTQ4MzQzMzM2Nl5BMl5BanBnXkFtZTgwMTQ1NzU3MDI@._V1_SX600.jpg",
   "pitch": "The film traces the inspirational journey of Mahavir Singh Phogat, an amateur wrestler, who trains his daughters, Geeta Phogat and Babita Kumari, to become world class wrestlers.",
   "why_love": "Dangal's screenplay is the rare script that reads like a wrestling match: every scene is a hold, a feint, and a reversal. Reading the Film Companion, you feel the writing wrestle with a stubborn question—can a father's ambition be love, or is it just another kind of hunger? The dialogue is spare and muscular, full of short declaratives that land like takedowns, and the stage directions carry an almost ethnographic attention to village dust, mustard fields, and the sweat-slicked choreography of the akhara. It sits on my shelf because it proves that a sports story can be a family tragedy in disguise, and that the most cinematic thing in any room is a person refusing to give up on someone else's dream.",
   "tags": [
@@ -33126,7 +33140,7 @@
   ],
   "added": "2024-09-23",
   "first_seen": "",
-  "cover_source": "verified",
+  "cover_source": "poster",
   "pitch_source": "verified (Open Library)"
  },
  {
@@ -33136,7 +33150,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1KWMB1V1XyKe2IkjOBt9mw3vieujAEl3A/view",
-  "cover_url": "https://upload.wikimedia.org/wikipedia/en/5/5a/Dev_D_theatrical_poster.jpg",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BZThhZjhiNGItOWM5ZS00ODM2LWI0OWItYWIzYzc1MWQyMzNlXkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "The hallucinatory, neon-soaked modernization of Sarat Chandra Chattopadhyay's classic Devdas set against Delhi's hedonistic underbelly and Punjab's rural wealth.",
   "why_love": "Anurag Kashyap and Vikramaditya Motwane's script permanently ruptured Indian independent cinema in 2009. Transposing Sarat Chandra Chattopadhyay's classic *Devdas* into the neon-lit, drug-fueled alleys of Paharganj and affluent Punjab farms, they stripped the romanticized tragedy of alcoholism of its poetic martyrdom, exposing the toxic male narcissism underneath. Pioneering dialogue economy, visceral sound cues, and sensory excess on the page.",
   "tags": [
@@ -33162,14 +33176,16 @@
    "Screenplays"
   ],
   "added": "2024-09-23",
-  "first_seen": ""
+  "first_seen": "",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
-  "title": "Django Unchained 2012",
-  "author": "Unknown",
+  "title": "Django Unchained (Screenplay)",
+  "author": "Quentin Tarantino",
   "id": "django-unchained-2012-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BMjIyNTQ5NjQ1OV5BMl5BanBnXkFtZTcwODg1MDU4OA@@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -33188,7 +33204,9 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
   "id": "everything-everywhere-all-at-once-2022-unknown",
@@ -33197,7 +33215,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/178aXuZbbK78Aw-sWDkZ2dbswAjbTn7FL/view",
-  "cover_url": null,
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BOWNmMzAzZmQtNDQ1NC00Nzk5LTkyMmUtNGI2N2NkOWM4MzEyXkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "Daniel Kwan and Daniel Scheinert's Oscar-winning screenplay is a sensory triumph that turns ADHD cosmic chaos into pure emotional catharsis. Beneath hot dog fingers, tax audits, and the infinite everything bagel lies the tender, beating heart of an immigrant mother and daughter discovering that radical kindness and presence are the only rational defenses against existential despair.",
   "tags": [
@@ -33217,7 +33235,7 @@
    }
   ],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "178aXuZbbK78Aw-sWDkZ2dbswAjbTn7FL",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=178aXuZbbK78Aw-sWDkZ2dbswAjbTn7FL&export=download",
   "categories": [
@@ -33225,14 +33243,15 @@
   ],
   "added": "2025-11-02",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster"
  },
  {
-  "title": "Everything Everywhere All at Once 2022",
-  "author": "Unknown",
-  "id": "everything-everywhere-all-at-once-2022-unknown-x",
+  "title": "Fight Club (Screenplay)",
+  "author": "Jim Uhls (based on Chuck Palahniuk)",
+  "id": "fight-club-1999-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BOTgyOGQ1NDItNGU3Ny00MjU3LTg2YWEtNmEyYjBiMjI1Y2M5XkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -33240,9 +33259,9 @@
   "tags": [
    "screenplays"
   ],
-  "drive_id": "12IYUl11t2FvgLY229T2aLLaN8QrNGkDI",
-  "drive_url": "https://drive.google.com/file/d/12IYUl11t2FvgLY229T2aLLaN8QrNGkDI/view",
-  "direct_download_url": "https://drive.usercontent.google.com/download?id=12IYUl11t2FvgLY229T2aLLaN8QrNGkDI&export=download",
+  "drive_id": "1gQOdJR00clAyPI40A4I5uj8TyMJDFnJZ",
+  "drive_url": "https://drive.google.com/file/d/1gQOdJR00clAyPI40A4I5uj8TyMJDFnJZ/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1gQOdJR00clAyPI40A4I5uj8TyMJDFnJZ&export=download",
   "format": "PDF",
   "added": "2026-12-21",
   "first_seen": "2026-12-21",
@@ -33251,7 +33270,9 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
   "id": "fight-club-script-palahniuk-chuck",
@@ -33260,7 +33281,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1KZ4t5l8R6pQeo2ZRPVggQS8CKQ6gfm0N/view",
-  "cover_url": null,
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BOTgyOGQ1NDItNGU3Ny00MjU3LTg2YWEtNmEyYjBiMjI1Y2M5XkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "The narrator stands at the threshold of something he cannot name, something that has begun to fracture the monotony of his corporate existence. He has discovered an underground space where men gather to pummel each other into temporary transcendence, and he has been given a single commandment: silence. The rule is not ...",
   "why_love": "Reveals the raw blueprint of the final film before actors, lighting, and sound shaped the moment—showing pure character confrontation.\n\nA masterclass in visual storytelling, demonstrating how page economy, white space, and visual rhythm convey immense subtext.\n\nRead it to see how world-class directors execute scene geography and turn dialogue into psychological fencing.",
   "tags": [
@@ -33296,40 +33317,15 @@
    }
   ],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "1KZ4t5l8R6pQeo2ZRPVggQS8CKQ6gfm0N",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1KZ4t5l8R6pQeo2ZRPVggQS8CKQ6gfm0N&export=download",
   "categories": [
    "Screenplays"
   ],
   "added": "2024-09-23",
-  "first_seen": ""
- },
- {
-  "title": "Fight Club 1999",
-  "author": "Unknown",
-  "id": "fight-club-1999-unknown",
-  "category": "Screenplays",
-  "cover_url": "",
-  "pitch": "",
-  "why_love": "",
-  "quotes": [],
-  "has_quote_bank": false,
-  "tags": [
-   "screenplays"
-  ],
-  "drive_id": "1gQOdJR00clAyPI40A4I5uj8TyMJDFnJZ",
-  "drive_url": "https://drive.google.com/file/d/1gQOdJR00clAyPI40A4I5uj8TyMJDFnJZ/view",
-  "direct_download_url": "https://drive.usercontent.google.com/download?id=1gQOdJR00clAyPI40A4I5uj8TyMJDFnJZ&export=download",
-  "format": "PDF",
-  "added": "2026-12-21",
-  "first_seen": "2026-12-21",
-  "categories": [
-   "Screenplays"
-  ],
-  "is_fun_pick": true,
-  "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "first_seen": "",
+  "cover_source": "poster"
  },
  {
   "id": "gangs-of-wasseypur-part-1-movie-script-film-companion-unknown",
@@ -33338,7 +33334,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1KagQQoAiZDo14XbAgmJaXVLjSJ0GFSnV/view",
-  "cover_url": null,
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BNWQyMmJkYTItNDUyYS00MjgwLWFmYjUtOWQ1NmRjOGZlOTZhXkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "Anurag Kashyap and Zeishan Quadri's sprawling coal-mafia epic is India's *Godfather*. Stretching across six decades of generational vendettas, union politics, and provincial violence, its dialogue crackles with dark rural humor and visceral rhythm. A monumental screenplay that redefined Indian cinematic storytelling and spawned a generation of imitators.",
   "tags": [
@@ -33358,7 +33354,7 @@
    }
   ],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "1KagQQoAiZDo14XbAgmJaXVLjSJ0GFSnV",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1KagQQoAiZDo14XbAgmJaXVLjSJ0GFSnV&export=download",
   "categories": [
@@ -33366,7 +33362,8 @@
   ],
   "added": "2024-09-23",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster"
  },
  {
   "id": "get-out-2017-unknown",
@@ -33412,7 +33409,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1Wy4t3WcUbiTT5Ef2Lk1zbWsC6v53m8ek/view",
-  "cover_url": null,
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BOWE3MjQ3ZDAtNDQ2MC00YjBjLTk0ZWYtNjQ0YzQ4YWE3YTEyXkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "Groundhog Day is the rare screenplay that reads as well on the page as it plays on screen, and that is because its architecture is essentially a philosophical proof dressed as a comedy. Every scene is a controlled experiment: the same town, the same polka, the same forecast, the same man, rerun until the rhythm itself becomes the story. Read the script and you feel the pleasure of watching a writer solve a puzzle in public, deciding exactly how much repetition a joke can bear before it curdles and when a single new detail can crack the whole thing open. The bones of the piece draw on the old folklore of the repeated day, but the brilliance is in the turn from punishment to apprenticeship. I keep returning to it the way I return to a worn-spined paperback I half-know by heart, and each pass I find another sentence doing quiet, structural work.",
   "tags": [
@@ -33442,7 +33439,7 @@
    }
   ],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "1Wy4t3WcUbiTT5Ef2Lk1zbWsC6v53m8ek",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1Wy4t3WcUbiTT5Ef2Lk1zbWsC6v53m8ek&export=download",
   "categories": [
@@ -33450,14 +33447,15 @@
   ],
   "added": "2025-11-02",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster"
  },
  {
-  "title": "Hot Fuzz 2007",
-  "author": "Unknown",
+  "title": "Hot Fuzz (Screenplay)",
+  "author": "Simon Pegg & Edgar Wright",
   "id": "hot-fuzz-2007-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BYjFkZTkzZTQtNjM1ZS00M2EyLWE3MTAtMmY5Yzk0NTc0NDc3XkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -33476,7 +33474,9 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
   "id": "jojo-rabbit-2019-unknown",
@@ -33485,7 +33485,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1YfWrolwxERLhV4WDlqdXBtqbhOOm5enW/view",
-  "cover_url": null,
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BYmFmNmUyMjYtZTFjNS00OWQyLThhZmMtMGZkYTQ3YjY0ZDQ1XkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "Taika Waititi's Jojo Rabbit arrives as a screenplay with the bravado of a fever dream that refuses to let you look away. Adapted from Christine Leunens' novel Caging Skies, it asks a question most war stories dodge: what does a ten-year-old boy who worships Hitler do when the world he built in his head starts to crack? The script is a masterclass in tonal tightrope-walking, lurching from slapstick to unbearable grief within a single page, and its dialogue snaps with the timing of a comedian who knows exactly where the knife goes. Reading it on the page, you feel the bones of every choice: the imaginary Hitler as a childish confidant, the jokes that curdle mid-laugh. It belongs in any corner that holds the books proving satire and sorrow can share a bed.",
   "tags": [
@@ -33515,7 +33515,7 @@
    }
   ],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "1YfWrolwxERLhV4WDlqdXBtqbhOOm5enW",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1YfWrolwxERLhV4WDlqdXBtqbhOOm5enW&export=download",
   "categories": [
@@ -33523,7 +33523,8 @@
   ],
   "added": "2025-11-02",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster"
  },
  {
   "id": "logan-2017-unknown",
@@ -33532,7 +33533,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1PMcbA1-11bzE9pgd_fGk4V8X0cT5U-U0/view",
-  "cover_url": null,
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BM2JjODdkMGMtNmY2YS00OGM2LThiY2YtZGYyNzE4Nzc2ODA0XkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "I came to logan-2017 with no reliable map, and that is part of what I want to say about it: the title alone, a year stamped onto a name, suggests a screenplay that sits between a franchise moment and a private, slightly stubborn act of craft. I can't vouch for its exact lines or its author's biography from memory, and I'd rather say so than dress up guesses as scholarship. What I can say is that screenplays earn a place on a reading shelf when they reveal how a story is built in its bones: where scenes turn, what gets left unsaid, how dialogue carries subtext while the camera does the heavy lifting. A script like this rewards slow reading, the kind where you check the white space on the page and notice how much of the emotional weight lives in a single stage direction. Before you add it to your shelf, read the full text yourself and let your own notes become the real curator's note.",
   "tags": [
@@ -33541,7 +33542,7 @@
   "has_quote_bank": false,
   "quotes": [],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "1PMcbA1-11bzE9pgd_fGk4V8X0cT5U-U0",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1PMcbA1-11bzE9pgd_fGk4V8X0cT5U-U0&export=download",
   "categories": [
@@ -33549,7 +33550,8 @@
   ],
   "added": "2025-11-02",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster"
  },
  {
   "id": "mark-ko-dard-nahi-hota-1-unknown",
@@ -33558,7 +33560,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1KpGe0wPiHvwF_oZEVpSchNntpm6uBM8b/view",
-  "cover_url": null,
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BMDVkYTM1NDgtOTliOS00NDVhLTg4NDItNzgwNDBjOGZjY2U1XkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "Mark Ko Dard Nahi Hota 1 arrives on the shelf with a title that already sounds like an argument: 'Don't Let the Mark Hurt' or 'The Mark Doesn't Hurt,' depending on how you render it. Filed under screenplays, it belongs to a tradition where the page is only half the work, and the rest happens in the imagination of whoever reads it aloud or pictures the scene. I come to a screenplay like this hoping to find the bones of a story stripped of camera tricks, where dialogue, silence, and white space have to carry everything. Its place in a personal corner is about keeping a record of a work that lives in a specific language and cultural moment, one that rewards readers willing to sit with the rhythm of Hindi-Urdu speech and the emotional register of popular Indian cinema.\n\nI'd want to read it the way you read any script you love: slowly, twice, once for the story and once for the craft. Notice where the scene headings open up space, where a single line of dialogue turns a whole sequence, and where the author trusts the reader to fill a gap. Whatever I discover about its author's intentions, that act of close reading is what keeps a book alive on a shelf.",
   "tags": [
@@ -33567,7 +33569,7 @@
   "has_quote_bank": false,
   "quotes": [],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "1KpGe0wPiHvwF_oZEVpSchNntpm6uBM8b",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1KpGe0wPiHvwF_oZEVpSchNntpm6uBM8b&export=download",
   "categories": [
@@ -33575,7 +33577,8 @@
   ],
   "added": "2024-09-23",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster"
  },
  {
   "id": "masaan-movie-script-film-companion-unknown",
@@ -33584,7 +33587,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1L6wXz9Dr1MGTypXbCMnuqaPk81ljzlmA/view",
-  "cover_url": null,
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BMTU4NTE0NTMyNl5BMl5BanBnXkFtZTgwNjI5MDkxNjE@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "Varun Grover and Neeraj Ghaywan's Cannes-winning screenplay weaves two parallel stories along the burning ghats of Varanasi. Deepak, a lower-caste engineering student tending funeral pyres, and Devi, a young woman caught in moral blackmail after a hotel raid, are both struggling against centuries of caste and patriarchy. Grover's dialogue is steeped in poetic Hindi and authentic colloquial warmth, capturing grief and love with sublime, heart-wrenching grace.",
   "tags": [
@@ -33604,7 +33607,7 @@
    }
   ],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "1L6wXz9Dr1MGTypXbCMnuqaPk81ljzlmA",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1L6wXz9Dr1MGTypXbCMnuqaPk81ljzlmA&export=download",
   "categories": [
@@ -33612,7 +33615,8 @@
   ],
   "added": "2024-09-23",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster"
  },
  {
   "id": "memories-of-murder-screenplay-bong-joon-ho-shim-sung-bo",
@@ -33621,7 +33625,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1gLWs5EvIIRRWo7FuwPPNILbxXGg2rdPD/view",
-  "cover_url": "https://upload.wikimedia.org/wikipedia/en/6/68/Memories_of_Murder_poster.jpg",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BYmRjOWE5NmMtYTdkYS00ODFlLWJiMTMtYzE2NDZlZjlkZDQ0XkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "Bong Joon-ho's procedural masterpiece set against the 1986 Hwaseong serial murders, contrasting bumbling rural detectives with systematic political oppression.",
   "why_love": "Most screenplays read like blueprints gathering dust, but this one reads like a confession whispered in a rain-soaked alley. Bong Joon-ho and Shim Sung-bo build the Hwaseong investigation on a rhythm that lurches between farce and dread, so that a bumbling detective's slapstick can curdle into horror within a single page turn. I keep returning to the way the script lets silence and the mundane do the heavy lifting: a rice field, a radio playing, a face that refuses to be read. Set against the military-era crackdowns of 1986 Korea, it is as much a portrait of a nation that could not look straight at its own violence as it is a hunt for a killer. Read it once for the plot and again for the architecture of its restraint, and you will understand why it rewired how I think about dialogue, pacing, and what a crime story is actually for.",
   "tags": [
@@ -33647,14 +33651,16 @@
    "Screenplays"
   ],
   "added": "2025-11-02",
-  "first_seen": ""
+  "first_seen": "",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
-  "title": "Obsession-2026",
-  "author": "Unknown",
+  "title": "Obsession (Screenplay)",
+  "author": "Curry Barker",
   "id": "obsession-2026-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BYzc1NWUwMDgtNGZlMS00ZmYzLWIzMzktNmMxMmY1MTUzNWExXkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -33673,7 +33679,9 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
   "id": "hwp-unknown",
@@ -33682,7 +33690,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/13OAq3CbA6dtJlvoA3pFMlaZyQ-5wUXtP/view",
-  "cover_url": null,
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BMTAwNzNjYWItZmI0Ni00ZTcyLWIwNWMtZjlmNGMxZTEyYTJmXkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "Let's be honest about what '올드보이.hwp' is: a file name that sounds like a forgotten word processor document, which is exactly the kind of hidden treasure a true collector hunts for. The screenplay drags you through its scenes with a prose rhythm that feels clipped and ruthless, every line stripped to bone so the silences carry as much weight as the dialogue. There is an almost feverish fixation on revenge as a cage rather than a release, and the author never lets the reader off the hook for wanting it. Reading it again feels less like revisiting a script and more like rewinding a fever dream you're not sure you survived.\n\nWhat keeps this on my shelf is how it refuses comfort at every turn. The structure coils back on itself, the emotional violence arrives without warning, and the historical undercurrent of memory, trauma, and secrets lingers long after the last page. It altered how I think about dramatic irony and the cost of knowing too much. If you want a work that hits like a freight train and then keeps you awake wondering why you're still thinking about it, this belongs in your corner.",
   "tags": [
@@ -33712,7 +33720,7 @@
    }
   ],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "13OAq3CbA6dtJlvoA3pFMlaZyQ-5wUXtP",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=13OAq3CbA6dtJlvoA3pFMlaZyQ-5wUXtP&export=download",
   "categories": [
@@ -33720,7 +33728,8 @@
   ],
   "added": "2025-11-02",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster"
  },
  {
   "id": "bong-joon-ho-parasite-script",
@@ -33761,11 +33770,11 @@
   "pitch_source": "blanked (no verified synopsis found)"
  },
  {
-  "title": "Past Lives 2023",
-  "author": "Unknown",
+  "title": "Past Lives (Screenplay)",
+  "author": "Celine Song",
   "id": "past-lives-2023-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BYjQyMTNhNjUtN2VmYy00NWRhLTkwOTctMGVmNTBmNDIxYjZhXkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -33784,14 +33793,16 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
-  "title": "Poor Things 2023",
-  "author": "Unknown",
+  "title": "Poor Things (Screenplay)",
+  "author": "Tony McNamara (based on Alasdair Gray)",
   "id": "poor-things-2023-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BYWU2MjRjZTYtMjVkMS00MTBjLWFiMTAtYmZlYTk1YjkyMWFkXkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -33810,14 +33821,16 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
-  "title": "Project Hail Mary 2026",
-  "author": "Unknown",
+  "title": "Project Hail Mary (Screenplay)",
+  "author": "Drew Goddard (based on Andy Weir)",
   "id": "project-hail-mary-2026-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BNTkwNzJiYTctNzI3NC00NjE1LTlhYjktY2Q5MTdmMWFmNzcxXkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -33836,14 +33849,16 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
-  "title": "Pulp Fiction 1994",
-  "author": "Unknown",
+  "title": "Pulp Fiction (Screenplay)",
+  "author": "Quentin Tarantino & Roger Avary",
   "id": "pulp-fiction-1994-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BYTViYTE3ZGQtNDBlMC00ZTAyLTkyODMtZGRiZDg0MjA2YThkXkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -33862,14 +33877,16 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
-  "title": "Reservoir Dogs 1992",
-  "author": "Unknown",
+  "title": "Reservoir Dogs (Screenplay)",
+  "author": "Quentin Tarantino",
   "id": "reservoir-dogs-1992-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BMmMzYjg4NDctYWY0Mi00OGViLWIzMTMtYWNlZGY5ZDJmYjk3XkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -33888,14 +33905,16 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
-  "title": "Scrubs 101 My First Day 2001",
-  "author": "Unknown",
+  "title": "Scrubs: My First Day (Teleplay)",
+  "author": "Bill Lawrence",
   "id": "scrubs-101-my-first-day-2001-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BMWQ3ZmEwYmUtYWRhMS00OTllLTlkMzgtM2Q3MWFjOTI4MDE5XkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -33914,14 +33933,16 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
-  "title": "Severance 210 Cold Harbor 2025",
-  "author": "Unknown",
+  "title": "Severance: Cold Harbor (Teleplay)",
+  "author": "Dan Erickson",
   "id": "severance-210-cold-harbor-2025-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BZDI5YzJhODQtMzQyNy00YWNmLWIxMjUtNDBjNjA5YWRjMzExXkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -33940,14 +33961,16 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
-  "title": "Shaun of the Dead 2004",
-  "author": "Unknown",
+  "title": "Shaun of the Dead (Screenplay)",
+  "author": "Simon Pegg & Edgar Wright",
   "id": "shaun-of-the-dead-2004-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BNzNjZGE4YTUtOWU3OC00Mzg2LThjNWItMzUwYzEwMDgxYmVjXkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -33966,7 +33989,9 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
   "id": "snowpiercer-screenplay-bong-joon-ho-kelly-masterson",
@@ -33975,7 +34000,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/17sFXDSuzL5my7kJceWm86DCLgLPBSe6j/view",
-  "cover_url": "https://upload.wikimedia.org/wikipedia/en/b/b7/Snowpiercer_poster.jpg",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BMTQ3NzA1MTY3MV5BMl5BanBnXkFtZTgwNzE2Mzg5MTE@._V1_SX600.jpg",
   "pitch": "A ferocious allegorical sci-fi thriller set aboard a perpetually circumnavigating globe-train housing the remnants of humanity in rigid, brutal class cars.",
   "why_love": "Bong Joon-ho and Kelly Masterson's sci-fi thriller sets class warfare inside a 1,000-car perpetual motion train circumnavigating a frozen Earth. Every single car represents a different socio-economic strata, from filthy tail-section squalor to lavish sushi bars and hedonistic nightclubs. Brilliant, kinetic, allegorical action that refuses to let the viewer look away from the ugly compromises of human survival.",
   "tags": [
@@ -34001,40 +34026,16 @@
    "Screenplays"
   ],
   "added": "2025-11-02",
-  "first_seen": ""
+  "first_seen": "",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
-  "title": "Social Network the May 28 09",
-  "author": "Unknown",
-  "id": "social-network-the-may-28-09-unknown",
-  "category": "Screenplays",
-  "cover_url": "",
-  "pitch": "",
-  "why_love": "",
-  "quotes": [],
-  "has_quote_bank": false,
-  "tags": [
-   "screenplays"
-  ],
-  "drive_id": "1lLfMy3Ma-kZPhxuxkYGMy6Tvj6D_q8tU",
-  "drive_url": "https://drive.google.com/file/d/1lLfMy3Ma-kZPhxuxkYGMy6Tvj6D_q8tU/view",
-  "direct_download_url": "https://drive.usercontent.google.com/download?id=1lLfMy3Ma-kZPhxuxkYGMy6Tvj6D_q8tU&export=download",
-  "format": "PDF",
-  "added": "2026-12-21",
-  "first_seen": "2026-12-21",
-  "categories": [
-   "Screenplays"
-  ],
-  "is_fun_pick": true,
-  "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
- },
- {
-  "title": "Ted Lasso 101 Pilot 2020",
-  "author": "Unknown",
+  "title": "Ted Lasso: Pilot (Teleplay)",
+  "author": "Jason Sudeikis & Bill Lawrence",
   "id": "ted-lasso-101-pilot-2020-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BM2ZlYTU0YWUtMzY4OC00N2JkLTk1ZGQtN2UxNWJhMTBkMzM4XkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -34053,14 +34054,16 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
-  "title": "Ted Lasso 205 Rainbow 2021",
-  "author": "Unknown",
+  "title": "Ted Lasso: Rainbow (Teleplay)",
+  "author": "Bill Wrubel",
   "id": "ted-lasso-205-rainbow-2021-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BM2ZlYTU0YWUtMzY4OC00N2JkLTk1ZGQtN2UxNWJhMTBkMzM4XkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -34079,14 +34082,16 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
-  "title": "The Breakfast Club 1985",
-  "author": "Unknown",
+  "title": "The Breakfast Club (Screenplay)",
+  "author": "John Hughes",
   "id": "the-breakfast-club-1985-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BZTZiMGU1MWMtNjk0Yi00ZjNjLTljMDEtMDhkNGE2OWY3YzZiXkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -34105,14 +34110,16 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
-  "title": "The Interview 2014",
-  "author": "Unknown",
+  "title": "The Interview (Screenplay)",
+  "author": "Dan Sterling",
   "id": "the-interview-2014-unknown",
   "category": "Screenplays",
-  "cover_url": "",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BMTQzMTcwMzgyMV5BMl5BanBnXkFtZTgwMzAyMzQ2MzE@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "",
   "quotes": [],
@@ -34131,7 +34138,9 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-12-21",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
   "id": "the-lunchbox-screenplay-film-companion-unknown",
@@ -34140,7 +34149,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1LBih2y6qt9h68tRug9kCMnQanjJzbxTr/view",
-  "cover_url": null,
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BMTUwMzc1NjIzMV5BMl5BanBnXkFtZTgwODUyMTIxMTE@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "Ritesh Batra's BAFTA-nominated screenplay is a masterclass in urban intimacy. Centering on a misplaced lunchbox delivery in Mumbai's legendary dabbawala network that sparks an epistolary romance between an isolated widower and an ignored housewife, the script proves that quiet observation and sensory specificity can convey more devastating emotional truth than a thousand dramatic explosions.",
   "tags": [
@@ -34160,7 +34169,7 @@
    }
   ],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "1LBih2y6qt9h68tRug9kCMnQanjJzbxTr",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1LBih2y6qt9h68tRug9kCMnQanjJzbxTr&export=download",
   "categories": [
@@ -34168,7 +34177,8 @@
   ],
   "added": "2024-09-23",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster"
  },
  {
   "id": "the-martian-2015-unknown",
@@ -34177,7 +34187,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1lLLtkups8UcvRdN6Ic_GXhlg5phBZlQW/view",
-  "cover_url": null,
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BMTc2MTQ3MDA1Nl5BMl5BanBnXkFtZTgwODA3OTI4NjE@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "I keep *The Martian* on the shelf nearest my kettle, which tells you something about the kind of reader I am: I want the book I can pick up at midnight and still be grinning at by page two. The screenplay form strips away the novelist's cushioning, so every line has to earn its keep. Watney's voice survives the transfer intact, a cocky, profane, relentlessly practical engineer who narrates his own survival like a man doing long division under a waterfall. Read the log entries aloud and you will hear the rhythm: short declaratives, sudden wit, then a sober line about rationing potatoes that lands like a hammer. It is a masterclass in compression.\n\nWhat makes this script belong in a personal reading corner is its stubborn faith in competence as a form of courage. In an era of brooding antiheroes, here is a man who answers despair with a spreadsheet and a sense of humor, and somehow that feels more radical than melancholy ever could. Every time I reread it, I come away believing that the most heroic thing a person can do is refuse to stop solving problems.",
   "tags": [
@@ -34207,7 +34217,7 @@
    }
   ],
   "is_fun_pick": true,
-  "no_cover": true,
+  "no_cover": false,
   "drive_id": "1lLLtkups8UcvRdN6Ic_GXhlg5phBZlQW",
   "direct_download_url": "https://drive.usercontent.google.com/download?id=1lLLtkups8UcvRdN6Ic_GXhlg5phBZlQW&export=download",
   "categories": [
@@ -34215,7 +34225,36 @@
   ],
   "added": "2025-11-04",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)"
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster"
+ },
+ {
+  "title": "The Social Network (Screenplay)",
+  "author": "Aaron Sorkin",
+  "id": "social-network-the-may-28-09-unknown",
+  "category": "Screenplays",
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BMjlkNTE5ZTUtNGEwNy00MGVhLThmZjMtZjU1NDE5Zjk1NDZkXkEyXkFqcGc@._V1_SX600.jpg",
+  "pitch": "",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "screenplays"
+  ],
+  "drive_id": "1lLfMy3Ma-kZPhxuxkYGMy6Tvj6D_q8tU",
+  "drive_url": "https://drive.google.com/file/d/1lLfMy3Ma-kZPhxuxkYGMy6Tvj6D_q8tU/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1lLfMy3Ma-kZPhxuxkYGMy6Tvj6D_q8tU&export=download",
+  "format": "PDF",
+  "added": "2026-12-21",
+  "first_seen": "2026-12-21",
+  "categories": [
+   "Screenplays"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-21",
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster",
+  "no_cover": false
  },
  {
   "id": "t-u-m-b-b-a-d-unknown",
@@ -34224,7 +34263,7 @@
   "category": "Screenplays",
   "format": "PDF",
   "drive_url": "https://drive.google.com/file/d/1LBQqNJdm4dGjsV_dkZKrI4eL3-8UehEB/view",
-  "cover_url": null,
+  "cover_url": "https://m.media-amazon.com/images/M/MV5BOTY0YzY3MTMtOWQ5Yi00ODY2LThhOGMtMzFlMjhlODcxOGU1XkEyXkFqcGc@._V1_SX600.jpg",
   "pitch": "",
   "why_love": "Rahi Anil Barve's decade-in-the-making mythological horror script is a visual and thematic wonder. Rooted in Maharashtrian folklore and the mythical demon of greed, Hastar, the story explores how multi-generational avarice rots an aristocratic family from the inside out amidst endless torrential monsoon rains. Original, unsettling, and atmospheric in every line.",
   "tags": [
@@ -34251,7 +34290,8 @@
   ],
   "added": "2024-09-23",
   "first_seen": "",
-  "no_cover": true,
-  "pitch_source": "blanked (no verified synopsis found)"
+  "no_cover": false,
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "poster"
  }
 ]
