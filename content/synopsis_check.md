@@ -1,6 +1,6 @@
 # Synopsis check — 2026-12-21
 
-721 checked, 116 wrong/unusable. Replaced: 0, blanked: 116.
+743 checked, 138 wrong/unusable. Replaced: 0, blanked: 138.
 
 | Book | Problem | Actually about | New synopsis from |
 |---|---|---|---|
@@ -106,17 +106,39 @@
 | Ultimate Secrets of Card Magic — Dai Vernon | empty |  | — (blank) |
 | Vintage Newspaper Substack Cover — Unknown | empty |  | — (blank) |
 | Williamsons Wonders — Richard Kaufman | empty |  | — (blank) |
+| A Few Good Men 1992 — Unknown | empty |  | — (blank) |
+| Adolescence 103 Episode 3 2025 — Unknown | empty |  | — (blank) |
 | American Fiction (Screenplay) — Cord Jefferson | empty |  | — (blank) |
+| Anora-2024 — Unknown | empty |  | — (blank) |
 | Arrival (Screenplay) — Eric Heisserer (based on Ted Chiang) | empty |  | — (blank) |
+| Baby Driver 2017 — Unknown | empty |  | — (blank) |
+| Django Unchained 2012 — Unknown | empty |  | — (blank) |
 | Everything Everywhere All at Once (Screenplay) — Daniel Kwan & Daniel Scheinert (Daniels) | empty |  | — (blank) |
+| Everything Everywhere All at Once 2022 — Unknown | empty |  | — (blank) |
+| Fight Club 1999 — Unknown | empty |  | — (blank) |
 | Gangs of Wasseypur: Part 1 (Screenplay) — Anurag Kashyap, Zeishan Quadri, Akhilesh Jaiswal & Sachin Ladia | empty |  | — (blank) |
 | Groundhog Day (Screenplay) — Danny Rubin & Harold Ramis | empty |  | — (blank) |
+| Hot Fuzz 2007 — Unknown | empty |  | — (blank) |
 | Jojo Rabbit (Screenplay) — Taika Waititi | empty |  | — (blank) |
 | Logan (Screenplay) — James Mangold, Scott Frank & Michael Green | empty |  | — (blank) |
 | Mard Ko Dard Nahi Hota (Screenplay) — Vasan Bala | empty |  | — (blank) |
 | Masaan (Screenplay) — Varun Grover (dir. Neeraj Ghaywan) | empty |  | — (blank) |
+| Obsession-2026 — Unknown | empty |  | — (blank) |
 | Oldboy (올드보이 Screenplay) — Park Chan-wook, Hwang Jo-yun & Lim Joon-hyung | empty |  | — (blank) |
 | Parasite (기생충 Screenplay) — Bong Joon-ho & Han Jin-won | empty |  | — (blank) |
+| Past Lives 2023 — Unknown | empty |  | — (blank) |
+| Poor Things 2023 — Unknown | empty |  | — (blank) |
+| Project Hail Mary 2026 — Unknown | empty |  | — (blank) |
+| Pulp Fiction 1994 — Unknown | empty |  | — (blank) |
+| Reservoir Dogs 1992 — Unknown | empty |  | — (blank) |
+| Scrubs 101 My First Day 2001 — Unknown | empty |  | — (blank) |
+| Severance 210 Cold Harbor 2025 — Unknown | empty |  | — (blank) |
+| Shaun of the Dead 2004 — Unknown | empty |  | — (blank) |
+| Social Network the May 28 09 — Unknown | empty |  | — (blank) |
+| Ted Lasso 101 Pilot 2020 — Unknown | empty |  | — (blank) |
+| Ted Lasso 205 Rainbow 2021 — Unknown | empty |  | — (blank) |
+| The Breakfast Club 1985 — Unknown | empty |  | — (blank) |
+| The Interview 2014 — Unknown | empty |  | — (blank) |
 | The Lunchbox (Screenplay) — Ritesh Batra | empty |  | — (blank) |
 | The Martian (Screenplay) — Drew Goddard (dir. Ridley Scott) | empty |  | — (blank) |
 | Tumbbad (Screenplay) — Mitesh Shah, Adesh Prasad, Rahi Anil Barve & Anand Gandhi | empty |  | — (blank) |

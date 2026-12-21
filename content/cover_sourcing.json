@@ -8400,6 +8400,30 @@
   "best_sim": -1
  },
  {
+  "id": "a-few-good-men-1992-unknown",
+  "title": "A Few Good Men 1992",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -0.021
+ },
+ {
+  "id": "adolescence-103-episode-3-2025-unknown",
+  "title": "Adolescence 103 Episode 3 2025",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
   "id": "aligarh-screenplay-apurva-asrani-dir-hansal-mehta",
   "title": "Aligarh (Screenplay)",
   "author": "Apurva Asrani (dir. Hansal Mehta)",
@@ -8424,11 +8448,35 @@
   "best_sim": -1
  },
  {
+  "id": "anora-2024-unknown",
+  "title": "Anora-2024",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
   "id": "arrival-2016-unknown",
   "title": "Arrival (Screenplay)",
   "author": "Eric Heisserer (based on Ted Chiang)",
   "decision": "jacket",
   "old": null,
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "baby-driver-2017-unknown",
+  "title": "Baby Driver 2017",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
   "new": null,
   "changed": false,
   "trusted_desc": "",
@@ -8460,6 +8508,18 @@
   "best_sim": -1
  },
  {
+  "id": "django-unchained-2012-unknown",
+  "title": "Django Unchained 2012",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
   "id": "everything-everywhere-all-at-once-2022-unknown",
   "title": "Everything Everywhere All at Once (Screenplay)",
   "author": "Daniel Kwan & Daniel Scheinert (Daniels)",
@@ -8472,6 +8532,18 @@
   "best_sim": -1
  },
  {
+  "id": "everything-everywhere-all-at-once-2022-unknown-x",
+  "title": "Everything Everywhere All at Once 2022",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -0.039
+ },
+ {
   "id": "fight-club-script-palahniuk-chuck",
   "title": "Fight Club (Screenplay)",
   "author": "Jim Uhls (dir. David Fincher)",
@@ -8482,6 +8554,18 @@
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1
+ },
+ {
+  "id": "fight-club-1999-unknown",
+  "title": "Fight Club 1999",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": 0.012
  },
  {
   "id": "gangs-of-wasseypur-part-1-movie-script-film-companion-unknown",
@@ -8513,6 +8597,18 @@
   "author": "Danny Rubin & Harold Ramis",
   "decision": "jacket",
   "old": null,
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "hot-fuzz-2007-unknown",
+  "title": "Hot Fuzz 2007",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
   "new": null,
   "changed": false,
   "trusted_desc": "",
@@ -8580,6 +8676,18 @@
   "best_sim": -1
  },
  {
+  "id": "obsession-2026-unknown",
+  "title": "Obsession-2026",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": 0.08
+ },
+ {
   "id": "hwp-unknown",
   "title": "Oldboy (올드보이 Screenplay)",
   "author": "Park Chan-wook, Hwang Jo-yun & Lim Joon-hyung",
@@ -8604,6 +8712,102 @@
   "best_sim": -1
  },
  {
+  "id": "past-lives-2023-unknown",
+  "title": "Past Lives 2023",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": 0.087
+ },
+ {
+  "id": "poor-things-2023-unknown",
+  "title": "Poor Things 2023",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "project-hail-mary-2026-unknown",
+  "title": "Project Hail Mary 2026",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": 0.201
+ },
+ {
+  "id": "pulp-fiction-1994-unknown",
+  "title": "Pulp Fiction 1994",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": 0.068
+ },
+ {
+  "id": "reservoir-dogs-1992-unknown",
+  "title": "Reservoir Dogs 1992",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "scrubs-101-my-first-day-2001-unknown",
+  "title": "Scrubs 101 My First Day 2001",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "severance-210-cold-harbor-2025-unknown",
+  "title": "Severance 210 Cold Harbor 2025",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "shaun-of-the-dead-2004-unknown",
+  "title": "Shaun of the Dead 2004",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -0.242
+ },
+ {
   "id": "snowpiercer-screenplay-bong-joon-ho-kelly-masterson",
   "title": "Snowpiercer (설국열차 Screenplay)",
   "author": "Bong Joon-ho & Kelly Masterson",
@@ -8614,6 +8818,66 @@
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1
+ },
+ {
+  "id": "social-network-the-may-28-09-unknown",
+  "title": "Social Network the May 28 09",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "ted-lasso-101-pilot-2020-unknown",
+  "title": "Ted Lasso 101 Pilot 2020",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "ted-lasso-205-rainbow-2021-unknown",
+  "title": "Ted Lasso 205 Rainbow 2021",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "the-breakfast-club-1985-unknown",
+  "title": "The Breakfast Club 1985",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": 0.306
+ },
+ {
+  "id": "the-interview-2014-unknown",
+  "title": "The Interview 2014",
+  "author": "Unknown",
+  "decision": "jacket",
+  "old": "",
+  "new": null,
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -0.187
  },
  {
   "id": "the-lunchbox-screenplay-film-companion-unknown",

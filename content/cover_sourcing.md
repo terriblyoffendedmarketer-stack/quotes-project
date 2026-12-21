@@ -1,6 +1,6 @@
 # Cover sourcing — 2026-12-21
 
-Counts: apple right book: 303, file cover: 129, jacket: 30, lookup failed: 10, matched apple: 172, matched current: 35, matched openlibrary-isbn: 19, no file cover: 16, user-set: 7
+Counts: apple right book: 303, file cover: 129, jacket: 52, lookup failed: 10, matched apple: 172, matched current: 35, matched openlibrary-isbn: 19, no file cover: 16, user-set: 7
 
 | Book | Decision | best sim | changed |
 |---|---|---|---|
@@ -704,24 +704,46 @@ Counts: apple right book: 303, file cover: 129, jacket: 30, lookup failed: 10, m
 | What Every BODY Is Saying — Joe Navarro | apple right book | 0.679 |  |
 | Williamsons Wonders — Richard Kaufman | file cover | -1 |  |
 | (500) Days of Summer (Screenplay) — Scott Neustadter & Michael H. Weber | jacket | -1 |  |
+| A Few Good Men 1992 — Unknown | jacket | -0.021 |  |
+| Adolescence 103 Episode 3 2025 — Unknown | jacket | -1 |  |
 | Aligarh (Screenplay) — Apurva Asrani (dir. Hansal Mehta) | lookup failed: kept current | -1 |  |
 | American Fiction (Screenplay) — Cord Jefferson | no file cover: kept current (unverified) | -1 |  |
+| Anora-2024 — Unknown | jacket | -1 |  |
 | Arrival (Screenplay) — Eric Heisserer (based on Ted Chiang) | jacket | -1 |  |
+| Baby Driver 2017 — Unknown | jacket | -1 |  |
 | Dangal (Screenplay) — Nitesh Tiwari, Piyush Gupta, Shreyas Jain & Nikhil Mehrotra | lookup failed: kept current | -1 |  |
 | Dev.D (Screenplay) — Anurag Kashyap & Vikramaditya Motwane | lookup failed: kept current | -1 |  |
+| Django Unchained 2012 — Unknown | jacket | -1 |  |
 | Everything Everywhere All at Once (Screenplay) — Daniel Kwan & Daniel Scheinert (Daniels) | jacket | -1 |  |
+| Everything Everywhere All at Once 2022 — Unknown | jacket | -0.039 |  |
 | Fight Club (Screenplay) — Jim Uhls (dir. David Fincher) | jacket | -1 |  |
+| Fight Club 1999 — Unknown | jacket | 0.012 |  |
 | Gangs of Wasseypur: Part 1 (Screenplay) — Anurag Kashyap, Zeishan Quadri, Akhilesh Jaiswal & Sachin Ladia | jacket | -1 |  |
 | Get Out (Screenplay) — Jordan Peele | apple right book | 0.025 |  |
 | Groundhog Day (Screenplay) — Danny Rubin & Harold Ramis | jacket | -1 |  |
+| Hot Fuzz 2007 — Unknown | jacket | -1 |  |
 | Jojo Rabbit (Screenplay) — Taika Waititi | jacket | -1 |  |
 | Logan (Screenplay) — James Mangold, Scott Frank & Michael Green | jacket | -1 |  |
 | Mard Ko Dard Nahi Hota (Screenplay) — Vasan Bala | jacket | -1 |  |
 | Masaan (Screenplay) — Varun Grover (dir. Neeraj Ghaywan) | jacket | -1 |  |
 | Memories of Murder (살인의 추억 Screenplay) — Bong Joon-ho & Shim Sung-bo | lookup failed: kept current | -1 |  |
+| Obsession-2026 — Unknown | jacket | 0.08 |  |
 | Oldboy (올드보이 Screenplay) — Park Chan-wook, Hwang Jo-yun & Lim Joon-hyung | jacket | -1 |  |
 | Parasite (기생충 Screenplay) — Bong Joon-ho & Han Jin-won | apple right book | -1 |  |
+| Past Lives 2023 — Unknown | jacket | 0.087 |  |
+| Poor Things 2023 — Unknown | jacket | -1 |  |
+| Project Hail Mary 2026 — Unknown | jacket | 0.201 |  |
+| Pulp Fiction 1994 — Unknown | jacket | 0.068 |  |
+| Reservoir Dogs 1992 — Unknown | jacket | -1 |  |
+| Scrubs 101 My First Day 2001 — Unknown | jacket | -1 |  |
+| Severance 210 Cold Harbor 2025 — Unknown | jacket | -1 |  |
+| Shaun of the Dead 2004 — Unknown | jacket | -0.242 |  |
 | Snowpiercer (설국열차 Screenplay) — Bong Joon-ho & Kelly Masterson | lookup failed: kept current | -1 |  |
+| Social Network the May 28 09 — Unknown | jacket | -1 |  |
+| Ted Lasso 101 Pilot 2020 — Unknown | jacket | -1 |  |
+| Ted Lasso 205 Rainbow 2021 — Unknown | jacket | -1 |  |
+| The Breakfast Club 1985 — Unknown | jacket | 0.306 |  |
+| The Interview 2014 — Unknown | jacket | -0.187 |  |
 | The Lunchbox (Screenplay) — Ritesh Batra | jacket | -1 |  |
 | The Martian (Screenplay) — Drew Goddard (dir. Ridley Scott) | jacket | -1 |  |
 | Tumbbad (Screenplay) — Mitesh Shah, Adesh Prasad, Rahi Anil Barve & Anand Gandhi | jacket | -1 |  |
