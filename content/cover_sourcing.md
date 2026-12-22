@@ -1,4 +1,4 @@
-# Cover sourcing — 2026-12-21
+# Cover sourcing — 2026-12-22
 
 Counts: apple right book: 311, file cover: 132, jacket: 16, lookup failed: 5, matched apple: 177, matched current: 36, matched openlibrary-isbn: 20, no file cover: 14, user-set: 52
 
