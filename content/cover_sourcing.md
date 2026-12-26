@@ -1,6 +1,6 @@
-# Cover sourcing — 2026-12-22
+# Cover sourcing — 2026-12-26
 
-Counts: apple right book: 311, file cover: 132, jacket: 16, lookup failed: 5, matched apple: 177, matched current: 36, matched openlibrary-isbn: 20, no file cover: 14, user-set: 52
+Counts: apple right book: 313, file cover: 133, jacket: 16, lookup failed: 5, matched apple: 179, matched current: 37, matched openlibrary-isbn: 21, no file cover: 14, user-set: 52
 
 | Book | Decision | best sim | changed |
 |---|---|---|---|
@@ -271,6 +271,7 @@ Counts: apple right book: 311, file cover: 132, jacket: 16, lookup failed: 5, ma
 | Monkey: A Folk Novel of China (Journey to the West, abridged) — Wu Cheng'en (trans. Arthur Waley) | file cover | -1 |  |
 | Moonwalking with Einstein: The Art and Science of Remembering Everything — Joshua Foer | apple right book | 0.049 |  |
 | My Bright Abyss — Christian Wiman | matched apple (sim 0.964) | 0.964 |  |
+| My Work Is Not Yet Done — Thomas Ligotti | matched current (sim 0.863) | 0.863 |  |
 | Nehru: An Invention of India — Shashi Tharoor | matched apple (sim 0.968) | 0.968 |  |
 | Nekomonogatari (Kuro) (Monogatari, Vol. 6) — NisiOisin | matched apple (sim 0.996) | 0.996 |  |
 | Nekomonogatari (Shiro) (Monogatari, Vol. 7) — NisiOisin | matched apple (sim 0.999) | 0.999 |  |
@@ -333,6 +334,7 @@ Counts: apple right book: 311, file cover: 132, jacket: 16, lookup failed: 5, ma
 | Ready To Fire — Nambi Narayanan | file cover | -1 |  |
 | Red Rising — Pierce Brown | matched apple (sim 0.866) | 0.866 |  |
 | Replay — Ken Grimwood | apple right book | 0.091 |  |
+| Report on Probability A — Brian W. Aldiss | matched apple (sim 0.919) | 0.921 |  |
 | Rest: Why You Get More Done When You Work Less — Alex Soojung-Kim Pang | apple right book | 0.224 |  |
 | Review of Mein Kampf — George Orwell | apple right book | -1 |  |
 | Rising Sun — Michael Crichton | matched openlibrary-isbn (sim 0.902) | 0.902 |  |
@@ -343,6 +345,7 @@ Counts: apple right book: 311, file cover: 132, jacket: 16, lookup failed: 5, ma
 | Russian Short Stories from Pushkin to Buida — Robert Chandler (ed.) | apple right book | -1 |  |
 | Salt, Fat, Acid, Heat — Samin Nosrat | apple right book | 0.519 |  |
 | Say Nothing — Patrick Radden Keefe | apple right book | 0.124 |  |
+| Sc — Thomas M Disch | file cover | -1 |  |
 | Scene 75 — Rahi Masoom Raza | matched apple (sim 0.989) | 0.989 |  |
 | SCUM Manifesto — Valerie Solanas | matched apple (sim 0.985) | 0.985 |  |
 | Second Look: A Magazine of Stories, Essays & Ideas (Issue One) — Various Authors | file cover | 0.154 |  |
@@ -468,6 +471,7 @@ Counts: apple right book: 311, file cover: 132, jacket: 16, lookup failed: 5, ma
 | The Kubishime Romanticist (Zaregoto, Vol. 2) — NisiOisin | file cover | -1 |  |
 | The Labyrinth — Ben Argon | matched apple (sim 0.999) | 0.999 |  |
 | The Last Argument of Kings — Joe Abercrombie | file cover | 0.399 |  |
+| The Lathe of Heaven — Ursula K. Le Guin | apple right book | 0.157 |  |
 | The Left Hand of Darkness — Ursula K. Le Guin | apple right book | 0.064 |  |
 | The Legends of Khasak — O. V. Vijayan | file cover | -1 |  |
 | The Library Book — Susan Orlean | matched current (sim 0.998) | 0.998 |  |
@@ -515,6 +519,7 @@ Counts: apple right book: 311, file cover: 132, jacket: 16, lookup failed: 5, ma
 | The Real Osamu Dazai: A Life in Twenty Stories — Osamu Dazai | jacket | -1 |  |
 | The Revolt of the Public and the Crisis of Authority in the New Millennium — Martin Gurri | matched apple (sim 0.997) | 0.997 |  |
 | The Richest Man in Babylon — George S. Clason | apple right book | 0.335 |  |
+| The Rim of Morning: Two Tales of Cosmic Horror — Sloane, William | matched apple (sim 0.908) | 0.908 |  |
 | The Ruins — Scott Smith | apple right book | 0.001 |  |
 | The Sailor Who Fell from Grace with the Se — YUKIO MISHIMA | file cover | -1 |  |
 | The Satanic Verses — Salman Rushdie | apple right book | -1 |  |
@@ -530,6 +535,7 @@ Counts: apple right book: 311, file cover: 132, jacket: 16, lookup failed: 5, ma
 | The Sirens of Titan — Kurt Vonnegut | apple right book | 0.273 |  |
 | The Sound and the Fury — William Faulkner | apple right book | 0.245 |  |
 | The Stand — Stephen King | user-set (kept) | 0.208 |  |
+| The Stars My Destination — Alfred Bester | matched openlibrary-isbn (sim 0.952) | 0.952 |  |
 | The State of Affairs — Esther Perel | apple right book | 0.505 |  |
 | The Status Game: On Social Position and How We Use It — Will Storr | apple right book | 0.045 |  |
 | The Stream of Homer: On Story, Heroism, and the River That Runs Underneath Everything — Anonymous | file cover | -1 |  |
@@ -537,6 +543,7 @@ Counts: apple right book: 311, file cover: 132, jacket: 16, lookup failed: 5, ma
 | The Temple of the Golden Pavilion — Yukio Mishima | file cover | -1 |  |
 | The Ten Loves of Nishino — Hiromi Kawakami | apple right book | 0.471 |  |
 | The Thought War: Japanese Imperial Propaganda — Barak Kushner | no file cover: kept current (unverified) | -1 |  |
+| The Three Stigmata of Palmer Eldritch — Philip K. Dick | apple right book | 0.071 |  |
 | The Tipping Point — Malcolm Gladwell | matched openlibrary-isbn (sim 0.998) | 0.998 |  |
 | The Travelling Cat Chronicles — Hiro Arikawa | matched apple (sim 0.999) | 0.999 |  |
 | The Trees — Percival Everett | apple right book | 0.212 |  |

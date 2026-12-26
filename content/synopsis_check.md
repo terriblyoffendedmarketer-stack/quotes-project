@@ -1,6 +1,6 @@
-# Synopsis check — 2026-12-22
+# Synopsis check — 2026-12-26
 
-759 checked, 133 wrong/unusable. Replaced: 0, blanked: 133.
+766 checked, 134 wrong/unusable. Replaced: 0, blanked: 134.
 
 | Book | Problem | Actually about | New synopsis from |
 |---|---|---|---|
@@ -35,6 +35,7 @@
 | Nisemonogatari (Part 2) (Monogatari, Vol. 5) — NisiOisin | empty |  | — (blank) |
 | Nuts and Bolts: “Thought” Verbs — Chuck Palahniuk | empty |  | — (blank) |
 | Owarimonogatari (Part 3) (Monogatari, Vol. 17) — NisiOisin | empty |  | — (blank) |
+| Sc — Thomas M Disch | empty |  | — (blank) |
 | Second Look: A Magazine of Stories, Essays & Ideas (Issue One) — Various Authors | empty |  | — (blank) |
 | Selected Essays — George Orwell | empty |  | — (blank) |
 | Short Storybaazi — Divya Prakash Dubey | empty |  | — (blank) |

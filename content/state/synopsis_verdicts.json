@@ -3718,5 +3718,41 @@
  "6bd37c00319383b26f9e6334f0d8ccb1fc475b1c": {
   "verdict": "right",
   "actually_about": ""
+ },
+ "f205ae3be0cfcafe020c5e67ad36d91479d16331": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "23455a88f496840388ca1576a34fc22fc62de9b9": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "84e98e1494ca459f87e9164eff9ca8c4148953e9": {
+  "verdict": "not_english",
+  "actually_about": ""
+ },
+ "9d12586125a45fda8765458426dd74e34604a459": {
+  "verdict": "not_english",
+  "actually_about": ""
+ },
+ "95973ce29779e22796437d51dec25318843cbe50": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "0809d4ec40e22154acd9c861e74285dcb62afadb": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "93066ff9a053964fd0bdf7bd00e7a0061d4ff410": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "68e1360cff4e8245de1ed6f19cf1dd4c82119b4c": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "8e74d0b1c8ff01e90cc76c5b1f8bfd1c299ebcff": {
+  "verdict": "right",
+  "actually_about": ""
  }
 }

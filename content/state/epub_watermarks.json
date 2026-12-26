@@ -4538,8 +4538,10 @@
   "path": "Fiction ／ non fiction/Osho - The Magic of Self-Respect – Awakening to Your Own Awareness.epub"
  },
  "1HUHuSef6gr5rTroZWwFUjFgInfuaNb9D": {
-  "hits": -1,
-  "error": "OSError: download failed/short (0 of 1889716 bytes)",
+  "hits": 0,
+  "sample": "",
+  "other_marks": {},
+  "issues": [],
   "modified": "2026-12-21T23:51:23",
   "path": "Fiction ／ non fiction/The Book of Goose - Yiyun Li.epub"
  },
@@ -4564,5 +4566,61 @@
   "issues": [],
   "modified": "2022-07-25T00:18:48",
   "path": "Fiction ／ non fiction/The Truth About Keeping Secrets - Brown, Savannah.epub"
+ },
+ "1utpLOfG0J4fd5QXbKj5g5h_FG0_T-cM4": {
+  "hits": 0,
+  "sample": "",
+  "other_marks": {},
+  "issues": [],
+  "modified": "2026-12-24T17:59:06",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_The_Lathe_of_Heaven_-_Ursula_K_Le_Guin.epub"
+ },
+ "1b_7NRvVVGI8DCD2K4Kg72ovlZ8RxWy_M": {
+  "hits": 2,
+  "sample": "<img src=\"cover.jpg\" alt=\"cover\" style=\"height: 100%\"/>         </div>     <div style=\"float: none; margin: 10px 0px 10px 0px; text-align: center;\"><p><a href=\"https://oceanofpdf.com\"><i>OceanofPDF.com</i></a></p></div></body> </html> ",
+  "other_marks": {},
+  "issues": [],
+  "modified": "2026-12-24T17:59:06",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_The_Stars_My_Destination_-_Alfred_Bester_ePUB.epub"
+ },
+ "1H-Qwuq9nW7U3JDUsFqhmrN4vMgUrk3Qj": {
+  "hits": 0,
+  "sample": "",
+  "other_marks": {},
+  "issues": [],
+  "modified": "2026-12-24T17:59:06",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_Report_on_Probability_A_-_Brian_W_Aldiss.epub"
+ },
+ "1SDx3Cn61RvJpOFXLkg-AZ0yk3lZDKgmD": {
+  "hits": 0,
+  "sample": "",
+  "other_marks": {},
+  "issues": [],
+  "modified": "2026-12-22T17:30:20",
+  "path": "Fiction ／ non fiction/The Rim of Morning_ Two Tales of Cosmic Horror (To Walk the Night_ The Edge of Running Water){Sloane, William}(2015, New York Review Books){5844521} libgen.li.epub"
+ },
+ "1NbrFzgsBqz3YsqKSq7rhXZ_7_lMGgFkY": {
+  "hits": 0,
+  "sample": "",
+  "other_marks": {},
+  "issues": [],
+  "modified": "2026-12-24T15:17:41",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_The_Three_Stigmata_of_Palmer_Eldritch_-_Philip_K_Dick.epub"
+ },
+ "1hXBsUKFvrJWK1UqpbNUjFhMLyMFK10t2": {
+  "hits": 16,
+  "sample": "d\">Dedication</h2>\r \r   <p class=\"dedication\"><i>To Marie Lazzari</i></p>\r <div style=\"float: none; margin: 10px 0px 10px 0px; text-align: center;\"><p><a href=\"https://oceanofpdf.com\"><i>OceanofPDF.com</i></a></p></div></body>\r </html>",
+  "other_marks": {},
+  "issues": [],
+  "modified": "2026-12-24T17:59:06",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_My_Work_is_Not_Yet_Done_-_Thomas_Ligotti.epub"
+ },
+ "1XsEL2Uzg0G8xSZNjjQYBNieqpPhSCzFg": {
+  "hits": 0,
+  "sample": "",
+  "other_marks": {},
+  "issues": [],
+  "modified": "2026-12-24T17:59:06",
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_Thomas_M_Disch_-_sc.epub"
  }
 }
