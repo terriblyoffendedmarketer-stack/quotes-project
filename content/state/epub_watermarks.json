@@ -4554,8 +4554,10 @@
   "path": "Fiction ／ non fiction/The Opposite of Loneliness – Ess - Marina Keegan.epub"
  },
  "11Cu1Bpki8010u8goKypkbsL6_r8LG99e": {
-  "hits": -1,
-  "error": "OSError: download failed/short (0 of 933497 bytes)",
+  "hits": 0,
+  "sample": "",
+  "other_marks": {},
+  "issues": [],
   "modified": "2026-12-21T23:51:30",
   "path": "Fiction ／ non fiction/Things in Nature Merely Grow - Yiyun Li.epub"
  },
@@ -4576,12 +4578,13 @@
   "path": "Fiction ／ non fiction/_OceanofPDF.com_The_Lathe_of_Heaven_-_Ursula_K_Le_Guin.epub"
  },
  "1b_7NRvVVGI8DCD2K4Kg72ovlZ8RxWy_M": {
-  "hits": 2,
+  "hits": 0,
   "sample": "<img src=\"cover.jpg\" alt=\"cover\" style=\"height: 100%\"/>         </div>     <div style=\"float: none; margin: 10px 0px 10px 0px; text-align: center;\"><p><a href=\"https://oceanofpdf.com\"><i>OceanofPDF.com</i></a></p></div></body> </html> ",
   "other_marks": {},
   "issues": [],
   "modified": "2026-12-24T17:59:06",
-  "path": "Fiction ／ non fiction/_OceanofPDF.com_The_Stars_My_Destination_-_Alfred_Bester_ePUB.epub"
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_The_Stars_My_Destination_-_Alfred_Bester_ePUB.epub",
+  "cleaned": true
  },
  "1H-Qwuq9nW7U3JDUsFqhmrN4vMgUrk3Qj": {
   "hits": 0,
@@ -4608,12 +4611,13 @@
   "path": "Fiction ／ non fiction/_OceanofPDF.com_The_Three_Stigmata_of_Palmer_Eldritch_-_Philip_K_Dick.epub"
  },
  "1hXBsUKFvrJWK1UqpbNUjFhMLyMFK10t2": {
-  "hits": 16,
+  "hits": 0,
   "sample": "d\">Dedication</h2>\r \r   <p class=\"dedication\"><i>To Marie Lazzari</i></p>\r <div style=\"float: none; margin: 10px 0px 10px 0px; text-align: center;\"><p><a href=\"https://oceanofpdf.com\"><i>OceanofPDF.com</i></a></p></div></body>\r </html>",
   "other_marks": {},
   "issues": [],
   "modified": "2026-12-24T17:59:06",
-  "path": "Fiction ／ non fiction/_OceanofPDF.com_My_Work_is_Not_Yet_Done_-_Thomas_Ligotti.epub"
+  "path": "Fiction ／ non fiction/_OceanofPDF.com_My_Work_is_Not_Yet_Done_-_Thomas_Ligotti.epub",
+  "cleaned": true
  },
  "1XsEL2Uzg0G8xSZNjjQYBNieqpPhSCzFg": {
   "hits": 0,
