@@ -1,6 +1,6 @@
-# Synopsis check — 2026-12-28
+# Synopsis check — 2026-12-29
 
-766 checked, 134 wrong/unusable. Replaced: 0, blanked: 134.
+768 checked, 136 wrong/unusable. Replaced: 0, blanked: 136.
 
 | Book | Problem | Actually about | New synopsis from |
 |---|---|---|---|
@@ -10,6 +10,7 @@
 | The 9 Shots Guide — Tim Runia | empty |  | — (blank) |
 | The Book of Ramen — Mike Satinover | empty |  | — (blank) |
 | 99 Ways to Tell a Story: Exercises in Style — Matt Madden | empty |  | — (blank) |
+| A Dictionary of Color Combinations Japanese Edition — Sanzo Wada | empty |  | — (blank) |
 | A Handmaids Tale — Margaret Atwood | empty |  | — (blank) |
 | A Man of Means — P. G. Wodehouse | empty |  | — (blank) |
 | A Reader's Companion to Infinite Jest — William Dowling & Robert Bell | empty |  | — (blank) |
@@ -30,6 +31,7 @@
 | Koyomimonogatari (Part 1) (Monogatari, Vol. 14) — NisiOisin | empty |  | — (blank) |
 | Kubitsuri High School (Zaregoto, Vol. 3) — NisiOisin | empty |  | — (blank) |
 | Language and Symbolic Systems — Yuen Ren Chao | empty |  | — (blank) |
+| LOGO Modernism German Edition — Jens Muller | empty |  | — (blank) |
 | Memoirs of Robert-Houdin — Jean-Eugène Robert-Houdin | empty |  | — (blank) |
 | Nisemonogatari (Part 1) (Monogatari, Vol. 4) — NisiOisin | empty |  | — (blank) |
 | Nisemonogatari (Part 2) (Monogatari, Vol. 5) — NisiOisin | empty |  | — (blank) |

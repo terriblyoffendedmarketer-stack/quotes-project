@@ -33381,5 +33381,29 @@
     "sim": -0.085
    }
   ]
+ },
+ "1J730E3ylabOlaEZuRx8j3fNMrI52VmHB": {
+  "id": "a-dictionary-of-color-combinations-japanese-edition-sanzo-wada",
+  "drive_id": "1J730E3ylabOlaEZuRx8j3fNMrI52VmHB",
+  "title": "A Dictionary of Color Combinations Japanese Edition",
+  "author": "Sanzo Wada",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
+ },
+ "1kZdn3ClEbGkzXqivqTy7SYimHV25K6VP": {
+  "id": "logo-modernism-german-edition-jens-muller",
+  "drive_id": "1kZdn3ClEbGkzXqivqTy7SYimHV25K6VP",
+  "title": "LOGO Modernism German Edition",
+  "author": "Jens Muller",
+  "format": "PDF",
+  "has_ref": true,
+  "ref_error": null,
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": []
  }
 }

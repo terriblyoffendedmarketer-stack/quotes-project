@@ -372,6 +372,18 @@
   "best_sim": -1
  },
  {
+  "id": "a-dictionary-of-color-combinations-japanese-edition-sanzo-wada",
+  "title": "A Dictionary of Color Combinations Japanese Edition",
+  "author": "Sanzo Wada",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/1J730E3ylabOlaEZuRx8j3fNMrI52VmHB.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
   "id": "a-field-guide-to-getting-lost-rebecca-solnit",
   "title": "A Field Guide to Getting Lost",
   "author": "Rebecca Solnit",
@@ -2828,6 +2840,18 @@
   "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication124/v4/6f/a6/09/6fa6099a-1d85-53ef-798d-16f0fc2f5f62/1030309403.jpg/1000x1000bb.jpg",
   "changed": false,
   "trusted_desc": "This exceptional graphic novel recounts the spiritual odyssey of philosopher Bertrand Russell. In his agonized search for absolute truth, Russell crosses paths with legendary thinkers like Gottlob Frege, David Hilbert, and Kurt Gödel, and finds a passionate student in the great Ludwig Wittgenstein. But his most ambitious goal-to establish unshakable logical foundations of mathematics-continues to loom before him. Through love and hate, peace and war, Russell persists in the dogged mission that threatens to claim both his career and his personal happiness, finally driving him to the brink of insanity. \n \nThis story is at the same time a historical novel and an accessible explication of some of the biggest ideas of mathematics and modern philosophy. With rich characterizations and expressive, atmospheric artwork, the book spins the pursuit of these ideas into a highly satisfying tale. \n \nProbing and ingeniously layered, the book throws light on Russell&#39;s inner struggles while setting them in the context of the timeless questions he spent his life trying to answer. At its heart, Logicomix is a story about the conflict between an ideal rationality and the unchanging, flawed fabric of reality.",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
+  "id": "logo-modernism-german-edition-jens-muller",
+  "title": "LOGO Modernism German Edition",
+  "author": "Jens Muller",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/1kZdn3ClEbGkzXqivqTy7SYimHV25K6VP.jpg",
+  "changed": true,
+  "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1
  },

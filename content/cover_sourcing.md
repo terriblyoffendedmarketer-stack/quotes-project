@@ -1,6 +1,6 @@
-# Cover sourcing — 2026-12-28
+# Cover sourcing — 2026-12-29
 
-Counts: apple right book: 313, file cover: 133, jacket: 16, lookup failed: 5, matched apple: 179, matched current: 37, matched openlibrary-isbn: 21, no file cover: 14, user-set: 52
+Counts: apple right book: 313, file cover: 135, jacket: 16, lookup failed: 5, matched apple: 179, matched current: 37, matched openlibrary-isbn: 21, no file cover: 14, user-set: 52
 
 | Book | Decision | best sim | changed |
 |---|---|---|---|
@@ -35,6 +35,7 @@ Counts: apple right book: 313, file cover: 133, jacket: 16, lookup failed: 5, ma
 | A Brief History of Seven Killings — Marlon James | apple right book | -0.118 |  |
 | A Canticle For Leibowitz — Walter M. Miller Jr. | apple right book | 0.218 |  |
 | A Cup of Zen — Kai Tsukimi | file cover | -1 |  |
+| A Dictionary of Color Combinations Japanese Edition — Sanzo Wada | file cover | -1 | yes |
 | A Field Guide to Getting Lost — Rebecca Solnit | apple right book | -1 |  |
 | A Handmaids Tale — Margaret Atwood | file cover | -0.228 |  |
 | A Man of Means — P. G. Wodehouse | apple right book | 0.089 |  |
@@ -240,6 +241,7 @@ Counts: apple right book: 313, file cover: 133, jacket: 16, lookup failed: 5, ma
 | Local Woman Missing — Mary Kubica | matched apple (sim 1.0) | 1.0 |  |
 | Logic Beach, Part 1 — Exurb1a | file cover | -1 |  |
 | Logicomix: An Epic Search for Truth — Apostolos Doxiadis & Christos Papadimitriou | apple right book | -1 |  |
+| LOGO Modernism German Edition — Jens Muller | file cover | -1 | yes |
 | Lost and Founder — Rand Fishkin | matched apple (sim 0.975) | 0.975 |  |
 | Love Is a Dog from Hell — Charles Bukowski | apple right book | 0.063 |  |
 | Love Letters: Vita and Virginia — Virginia Woolf & Vita Sackville-West | apple right book | 0.253 |  |
