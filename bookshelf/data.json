@@ -1414,7 +1414,7 @@
   "id": "a-handmaids-tale-margaret-atwood",
   "category": "Fiction & Non-Fiction",
   "cover_url": "covers/1xlaPCXN6CtNkhlMWDMFFe7EcQgcjyWms.jpg",
-  "pitch": "",
+  "pitch": "The Handmaid's Tale is a dystopian novel by Canadian author Margaret Atwood, published in 1985. It is set in a near-future New England, in a strongly patriarchal, totalitarian theonomic state, known as the Republic of Gilead, which has overthrown the United States government. The central character and narrator is a woman named Offred, one of the group known as \"handmaids\", who are forcibly assigned to produce children for the \"commanders\" — the ruling class of men in Gilead. \n\nThe novel explores themes of subjugated women in a patriarchal society, loss of female agency and individuality, and the various means by which they resist and attempt to gain individuality and independence. \n\nThe Handmaid's Tale won the 1985 Governor General's Award and the first Arthur C. Clarke Award in 1987; it was also nominated for the 1986 Nebula Award, the 1986 Booker Prize, and the 1987 Prometheus Award.",
   "why_love": "",
   "quotes": [],
   "has_quote_bank": false,
@@ -1432,7 +1432,7 @@
   ],
   "is_fun_pick": true,
   "enriched": "2026-11-23",
-  "pitch_source": "blanked (no verified synopsis found)",
+  "pitch_source": "verified (Open Library)",
   "cover_source": "verified",
   "no_cover": false
  },
@@ -2405,6 +2405,33 @@
   "no_cover": false
  },
  {
+  "title": "Almost Transparent Blue",
+  "author": "Ryu Murakami",
+  "id": "almost-transparent-blue-ryu-murakami",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "covers/1TkHM3RVVeuLjUc81pb39xyosVYrLfYt2.jpg",
+  "pitch": "Almost Transparent Blue (限りなく透明に近いブルー Kagirinaku Tōmei ni Chikai Burū, \"Almost Infinitely Transparent Blue\") is a 1976 novel, written by Japanese author Ryū Murakami, that features a portrait of narrator Ryū and his friends trapped in a cycle of sex, drugs and rock 'n roll during the 1970s.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1TkHM3RVVeuLjUc81pb39xyosVYrLfYt2",
+  "drive_url": "https://drive.google.com/file/d/1TkHM3RVVeuLjUc81pb39xyosVYrLfYt2/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1TkHM3RVVeuLjUc81pb39xyosVYrLfYt2&export=download",
+  "format": "EPUB",
+  "added": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
   "id": "neil-gaiman-american-gods",
   "title": "American Gods",
   "author": "Neil Gaiman",
@@ -2651,6 +2678,34 @@
   "no_cover": false
  },
  {
+  "title": "Angel Down",
+  "author": "Daniel Kraus",
+  "id": "angel-down-daniel-kraus",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/51/9d/c9/519dc964-0997-80c3-7de4-b07943c11c4d/9781668068526.jpg/1000x1000bb.jpg",
+  "pitch": "PULITZER PRIZE WINNER • NEW YORK TIMES TOP TEN BOOKS OF THE YEAR • USA TODAY BESTSELLER The critically acclaimed author of the “crazily enjoyable” ( The New York Times ) Whalefall returns with an immersive, cinematic novel about five World War I soldiers who stumble upon a fallen angel that could hold the key to ending the war. Private Cyril Bagger has managed to survive the unspeakable horrors of the Great War through his wits and deception. But his survival instincts are put to the ultimate test when he and four other grunts are given a deadly mission: venture into the perilous No Man’s Land to euthanize a wounded comrade. What they find amid the ruined battlefield, however, is not a man in need of mercy but a fallen angel, seemingly struck down by artillery fire. This celestial being may hold the key to ending the brutal conflict, but only if the soldiers can suppress their individual desires and work together. As jealousy, greed, and paranoia take hold, the group is torn apart by their inner demons, threatening to turn their angelic encounter into a descent into hell. Angel Down plunges you into the heart of World War I and weaves a polyphonic tale of survival, supernatural wonder, and moral conflict.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1JMDDM8b9xfaT_BYyy3cV5ljBkckL1r0z",
+  "drive_url": "https://drive.google.com/file/d/1JMDDM8b9xfaT_BYyy3cV5ljBkckL1r0z/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1JMDDM8b9xfaT_BYyy3cV5ljBkckL1r0z&export=download",
+  "format": "EPUB",
+  "added": "2027-01-01",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "pitch_source": "verified (Apple Books)",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
   "id": "animal-farm-by-george-orwell-george-orwell",
   "title": "Animal Farm",
   "author": "George Orwell",
@@ -2702,6 +2757,33 @@
   ],
   "added": "2026-05-18",
   "first_seen": "",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
+  "title": "Annihilation",
+  "author": "Jeff VanderMeer",
+  "id": "annihilation-jeff-vandermeer",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/87/0c/2d/870c2d99-cead-b5fd-5dc9-d11576995db6/9780374710774.jpg/1000x1000bb.jpg",
+  "pitch": "Area X has been cut off from the rest of the continent for decades. Nature has reclaimed the last vestiges of human civilization. The twelfth expedition arrives expecting the unexpected, and Area X delivers. They discover a massive topographic anomaly and life-forms that surpass understanding. But it's the surprises that came across the border with them, and the secrets the expedition members are keeping from one another that change everything.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1IbqXqd3hITJfKc6aYrzi-xR4F6wkCx6U",
+  "drive_url": "https://drive.google.com/file/d/1IbqXqd3hITJfKc6aYrzi-xR4F6wkCx6U/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1IbqXqd3hITJfKc6aYrzi-xR4F6wkCx6U&export=download",
+  "format": "EPUB",
+  "added": "2027-01-01",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
   "cover_source": "verified",
   "no_cover": false
  },
@@ -3796,6 +3878,34 @@
   "no_cover": false
  },
  {
+  "title": "Blindsight Firefall",
+  "author": "Peter Watts",
+  "id": "blindsight-firefall-peter-watts",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/e9/9a/0e/e99a0e53-2777-e3c9-718e-026a0e1e3750/9781429955195.jpg/1000x1000bb.jpg",
+  "pitch": "Hugo and Shirley Jackson award-winning Peter Watts stands on the cutting edge of hard SF with his acclaimed novel, Blindsight Two months since the stars fell... Two months of silence, while a world held its breath. Now some half-derelict space probe, sparking fitfully past Neptune's orbit, hears a whisper from the edge of the solar system: a faint signal sweeping the cosmos like a lighthouse beam. Whatever's out there isn't talking to us. It's talking to some distant star, perhaps. Or perhaps to something closer, something en route . So who do you send to force introductions with unknown and unknowable alien intellect that doesn't wish to be met? You send a linguist with multiple personalities, her brain surgically partitioned into separate, sentient processing cores. You send a biologist so radically interfaced with machinery that he sees x-rays and tastes ultrasound. You send a pacifist warrior in the faint hope she won't be needed. You send a monster to command them all, an extinct hominid predator once called vampire , recalled from the grave with the voodoo of recombinant genetics and the blood of sociopaths. And you send a synthesist —an informational topologist with half his mind gone—as an interface between here and there . Pray they can be trusted with the fate of a world. They may be more alien than the thing they've been sent to find.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1Cu9M1k8WwneNszvU5XiwQ_GHoOiLBOKq",
+  "drive_url": "https://drive.google.com/file/d/1Cu9M1k8WwneNszvU5XiwQ_GHoOiLBOKq/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1Cu9M1k8WwneNszvU5XiwQ_GHoOiLBOKq&export=download",
+  "format": "EPUB",
+  "added": "2026-12-29",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "pitch_source": "verified (Apple Books)",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
   "id": "malcom-gladwell-blink",
   "title": "Blink: The Power of Thinking Without Thinking",
   "author": "Malcolm Gladwell",
@@ -4821,6 +4931,34 @@
   ],
   "added": "2024-12-08",
   "first_seen": "",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
+  "title": "Chronicle of a Death Foretold",
+  "author": "Gabriel Garcia Marquez",
+  "id": "chronicle-of-a-death-foretold-gabriel-garcia-marquez",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/5f/d9/c2/5fd9c266-1f3d-ff06-bc70-dd34d3604d79/9781101911105.jpg/1000x1000bb.jpg",
+  "pitch": "NOBEL PRIZE WINNER • From the author of One Hundred Years of Solitude comes the gripping story of the murder of a young aristocrat that puts an entire society—not just a pair of murderers—on trial.  A man returns to the town where a baffling murder took place 27 years earlier, determined to get to the bottom of the story. Just hours after marrying the beautiful Angela Vicario, everyone agrees, Bayardo San Roman returned his bride in disgrace to her parents. Her distraught family forced her to name her first lover; and her twin brothers announced their intention to murder Santiago Nasar for dishonoring their sister. Yet if everyone knew the murder was going to happen, why did no one intervene to stop it? The more that is learned, the less is understood, as the story races to its inexplicable conclusion.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1WRIZ_qFVm6FlV1rMU6eKp0Yi2D3LeKKH",
+  "drive_url": "https://drive.google.com/file/d/1WRIZ_qFVm6FlV1rMU6eKp0Yi2D3LeKKH/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1WRIZ_qFVm6FlV1rMU6eKp0Yi2D3LeKKH&export=download",
+  "format": "EPUB",
+  "added": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "pitch_source": "verified (Apple Books)",
   "cover_source": "verified",
   "no_cover": false
  },
@@ -7477,6 +7615,34 @@
   "no_cover": false
  },
  {
+  "title": "Fury on Sunday",
+  "author": "Richard Matheson",
+  "id": "fury-on-sunday-richard-matheson",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/03/7d/72/037d72cd-a13b-cd99-414b-85a90a981d30/1058142264.jpg/1000x1000bb.jpg",
+  "pitch": "An early pulse-pounding thriller from the Twilight Zone scribe and multi-award-winning author of I Am Legend . \n\n Vincent was a brilliant pianist, but a disturbed personality. The asylum he was committed to could not hold him. He escaped on an early Sunday morning, bent on revenge against those who betrayed him—his manager and the man who married his lover, Ruth.\n\n With his temper spiraling out of control, Vincent pursued his prey without mercy, brutally slaughtering anyone who got in his way. For four hours he would terrorize a community. His rage would not be sated no matter how much blood he spilled. And he refused to let anyone keep him from Ruth ever again . . .\n\n Richard Matheson, \"one of the great names in American terror fiction,\" unleashes a relentless novel of chilling suspense in Fury on Sunday ( The Philadelphia Inquirer ).\n\n \"The author who influenced me the most as a writer was Richard Matheson.\" —Stephen King\n\n \"Perhaps no other living author is as responsible for chilling a generation with tantalizing nightmare visions.\" — The New York Times \n\n \"Matheson's a writer who just has the special knack, the deft skill to imagine terrifying scenarios on any scale, large and small, and give them chilling possibility.\" — Los Angeles Times",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "18CYzAjptb2363r5hdlBQZLFeEhm-Fjmc",
+  "drive_url": "https://drive.google.com/file/d/18CYzAjptb2363r5hdlBQZLFeEhm-Fjmc/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=18CYzAjptb2363r5hdlBQZLFeEhm-Fjmc&export=download",
+  "format": "EPUB",
+  "added": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "pitch_source": "verified (Apple Books)",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
   "id": "reading-order-unknown",
   "title": "Fyodor Dostoevsky: Reading Order & Chronological Guide",
   "author": "Fyodor Dostoevsky",
@@ -7913,6 +8079,33 @@
   "first_seen": "",
   "cover_source": "verified",
   "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
+ },
+ {
+  "title": "Gunmetal Gods",
+  "author": "Zamil Akhtar",
+  "id": "gunmetal-gods-zamil-akhtar",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "covers/1HhjIgTCX7O0rCLVTA-b2qu9atiLpfLwS.jpg",
+  "pitch": "They took his daughter, so Micah comes to take their kingdom. Fifty thousand gun-toting paladins march behind him, all baptized in angel blood, thirsty to burn unbelievers.\nOnly the janissaries can stand against them. Their living legend, Kevah, once beheaded a magus amid a hail of ice daggers. But ever since his wife disappeared, he spends his days in a haze of hashish and poetry.\nTo save the kingdom, Kevah must conquer his grief and become the legend he once was. But Micah writes his own legend in blood, and his righteous conquest will stop at nothing.\nWhen the gods choose sides, a legend will be etched upon the stars.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1HhjIgTCX7O0rCLVTA-b2qu9atiLpfLwS",
+  "drive_url": "https://drive.google.com/file/d/1HhjIgTCX7O0rCLVTA-b2qu9atiLpfLwS/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1HhjIgTCX7O0rCLVTA-b2qu9atiLpfLwS&export=download",
+  "format": "EPUB",
+  "added": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "cover_source": "verified",
   "no_cover": false
  },
  {
@@ -9525,6 +9718,34 @@
   "no_cover": false
  },
  {
+  "title": "I Am Legend",
+  "author": "Richard Matheson",
+  "id": "i-am-legend-richard-matheson",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/fa/e2/34fae224-5155-109d-faf5-a6e3cbc0990d/1058073071.jpg/1000x1000bb.jpg",
+  "pitch": "Robert Neville may well be the last living man on Earth . . . but he is not alone. \n\nAn incurable plague has mutated every other man, woman, and child into bloodthirsty, nocturnal creatures who are determined to destroy him. \n\nBy day, he is a hunter, stalking the infected monstrosities through the abandoned ruins of civilization. By night, he barricades himself in his home and prays for dawn.... \n\n*From the publisher*",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1pFSIvyv2vra5Vzm3Qt3O6XPqGUazL-bM",
+  "drive_url": "https://drive.google.com/file/d/1pFSIvyv2vra5Vzm3Qt3O6XPqGUazL-bM/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1pFSIvyv2vra5Vzm3Qt3O6XPqGUazL-bM&export=download",
+  "format": "EPUB",
+  "added": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "pitch_source": "verified (Open Library)",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
   "id": "i-am-malala-malala-yousafzai",
   "title": "I Am Malala",
   "author": "Malala Yousafzai",
@@ -9996,6 +10217,34 @@
   ],
   "added": "2025-01-15",
   "first_seen": "",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
+  "title": "Invisible Cities",
+  "author": "Italo Calvino",
+  "id": "invisible-cities-italo-calvino",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/44/b0/f2/44b0f23a-3d37-6e1b-3617-148a6a42b57b/9780544133204.jpg/1000x1000bb.jpg",
+  "pitch": "Italo Calvino's beloved, intricately crafted philosophical novel about an Emperor's travels—a brilliant journey across far-off places and distant memory. “Cities, like dreams, are made of desires and fears, even if the thread of their discourse is secret, their rules are absurd, their perspectives deceitful, and everything conceals something else.” In a garden sit the aged Kublai Khan and the young Marco Polo—Mongol emperor and Venetian traveler. Kublai Khan has sensed the end of his empire coming soon. Marco Polo diverts his host with stories of the cities he has seen in his travels around the empire: cities and memory, cities and desire, cities and designs, cities and the dead, cities and the sky, trading cities, hidden cities. As Marco Polo unspools his tales, the emperor detects these fantastic places are more than they appear.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1eC0HvFRgypqcR1H4Z47yNq_rm5nRUbpz",
+  "drive_url": "https://drive.google.com/file/d/1eC0HvFRgypqcR1H4Z47yNq_rm5nRUbpz/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1eC0HvFRgypqcR1H4Z47yNq_rm5nRUbpz&export=download",
+  "format": "EPUB",
+  "added": "2026-12-29",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "pitch_source": "verified (Apple Books)",
   "cover_source": "verified",
   "no_cover": false
  },
@@ -13124,6 +13373,34 @@
   "no_cover": false
  },
  {
+  "title": "Nerdwriter1 Escape into Meaning",
+  "author": "Evan Puschak",
+  "id": "nerdwriter1-escape-into-meaning-evan-puschak",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "covers/1DMDiwZwa1hBSWd62nNvyO8tAb-4WJJvK.jpg",
+  "pitch": "Producer, editor, and writer behind the highly addictive, informative, and popular YouTube channel The Nerdwriter , Evan Puschak presents an unconventional and whip-smart essay collection about topics as varied as Superman, politics, and public benches. As YouTube's The Nerdwriter , Evan Puschak plays the polymath, posing questions and providing answers across a wide range of fields—from the power of a split diopter shot in Toy Story 4 to the political dangers of schadenfreude. Now, he brings that same insatiable curiosity and striking wit to this engaging and unputdownable essay collection. Perfect for fans of Trick Mirror and the writing of John Hodgman and Chuck Klosterman, Escape into Meaning is a compendium of fascinating insights into obsession. Whether you're interested in the philosophy of Jerry Seinfeld or how Clark Kent is the real hero, there's something for everyone in this effervescent collection.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1DMDiwZwa1hBSWd62nNvyO8tAb-4WJJvK",
+  "drive_url": "https://drive.google.com/file/d/1DMDiwZwa1hBSWd62nNvyO8tAb-4WJJvK/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1DMDiwZwa1hBSWd62nNvyO8tAb-4WJJvK&export=download",
+  "format": "EPUB",
+  "added": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2027-01-01",
+  "cover_source": "verified",
+  "pitch_source": "verified (book file)",
+  "no_cover": false
+ },
+ {
   "id": "chris-voss-never-split-the-difference",
   "title": "Never Split the Difference",
   "author": "Chris Voss",
@@ -13848,6 +14125,33 @@
   ],
   "added": "2025-01-15",
   "first_seen": "",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
+  "title": "Of Monsters and Mainframes",
+  "author": "Barbara Truelove",
+  "id": "of-monsters-and-mainframes-barbara-truelove",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/39/61/23/39612323-4bc1-b26c-b737-b93564f6a3b6/9781964721156.jpg/1000x1000bb.jpg",
+  "pitch": "**Spaceships aren't programmed to seek revenge--but for Dracula, Demeter will make an exception.**\nDemeter just wants to do her job: shuttling humans between Earth and Alpha Centauri. Unfortunately, her passengers keep dying--and not from equipment failures, as her AI medical system, Steward, would have her believe. These are paranormal murders, and they began when one nasty, ancient vampire decided to board Demeter and kill all her humans.\nTo keep from getting decommissioned, Demeter must join forces with her own team of monsters: A werewolf. An engineer built from the dead. A pharaoh with otherworldly powers. A vampire with a grudge. A fleet of cheerful spider drones. Together, this motley crew will face down the ultimate evil--Dracula.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1epnCY1HtW4q25csBhDkl8cPpvwuC-oPk",
+  "drive_url": "https://drive.google.com/file/d/1epnCY1HtW4q25csBhDkl8cPpvwuC-oPk/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1epnCY1HtW4q25csBhDkl8cPpvwuC-oPk&export=download",
+  "format": "EPUB",
+  "added": "2027-01-01",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
   "cover_source": "verified",
   "no_cover": false
  },
@@ -14889,6 +15193,34 @@
   "no_cover": false,
   "cover_source": "verified",
   "pitch_source": "verified (book file)"
+ },
+ {
+  "title": "Patriarchy",
+  "author": "V Geetha",
+  "id": "patriarchy-v-geetha",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "covers/1Fx8bQb5AOx8PuHWZiQKMYOl-LqQrWG2r.jpg",
+  "pitch": "",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1Fx8bQb5AOx8PuHWZiQKMYOl-LqQrWG2r",
+  "drive_url": "https://drive.google.com/file/d/1Fx8bQb5AOx8PuHWZiQKMYOl-LqQrWG2r/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1Fx8bQb5AOx8PuHWZiQKMYOl-LqQrWG2r&export=download",
+  "format": "PDF",
+  "added": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "persuader-a-reacher-novel-lee-child",
@@ -16028,6 +16360,33 @@
   "no_cover": false
  },
  {
+  "title": "Revival",
+  "author": "Stephen King",
+  "id": "revival-stephen-king",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9d/e6/ec/9de6ec34-3f62-90a8-7e00-70469e529b9f/9781476770406.jpg/1000x1000bb.jpg",
+  "pitch": "In a small New England town over half a century ago, a boy is playing with his new toy soldiers in the dirt when he looks up to see a striking man, the new minister, Jamie learns later he is a man who with his beautiful wife will transform the church and the town. The men and boys are a bit in love with Mrs. Jacobs; the women and girls, with the Reverend Jacobs -- including Jamie's sisters and mother. Then tragedy strikes, and this charismatic preacher curses God, and is banished from the shocked town. Jamie has demons of his own. Wed to his guitar from age 13, he plays in bands across the country, running from his own family tragedies, losing one job after another when his addictions get the better of him.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1ieM-XgdawoTxzmH2nKSuKQvr9oomho6I",
+  "drive_url": "https://drive.google.com/file/d/1ieM-XgdawoTxzmH2nKSuKQvr9oomho6I/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1ieM-XgdawoTxzmH2nKSuKQvr9oomho6I&export=download",
+  "format": "EPUB",
+  "added": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
   "id": "michael-crichton-rising-sun",
   "title": "Rising Sun",
   "author": "Michael Crichton",
@@ -16584,6 +16943,34 @@
   "first_seen": "",
   "cover_source": "verified",
   "pitch_source": "blanked (no verified synopsis found)",
+  "no_cover": false
+ },
+ {
+  "title": "Seeing Like a Feminist",
+  "author": "Nivedita Menon",
+  "id": "seeing-like-a-feminist-nivedita-menon",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "covers/189CHsGHw48hBViB0ElARJvXH7ACO3ZBQ.jpg",
+  "pitch": "",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "189CHsGHw48hBViB0ElARJvXH7ACO3ZBQ",
+  "drive_url": "https://drive.google.com/file/d/189CHsGHw48hBViB0ElARJvXH7ACO3ZBQ/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=189CHsGHw48hBViB0ElARJvXH7ACO3ZBQ&export=download",
+  "format": "EPUB",
+  "added": "2027-01-01",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "pitch_source": "blanked (no verified synopsis found)",
+  "cover_source": "verified",
   "no_cover": false
  },
  {
@@ -17180,6 +17567,34 @@
   "no_cover": false
  },
  {
+  "title": "Slewfoot A Tale of Bewitchery",
+  "author": "Brom",
+  "id": "slewfoot-a-tale-of-bewitchery-brom",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/1a/29/e9/1a29e96d-45c0-7e34-55d3-e44741764fff/9781250621986.jpg/1000x1000bb.jpg",
+  "pitch": "A USA TODAY BESTSELLER! Set in Colonial New England, Slewfoot is a tale of magic and mystery, of triumph and terror as only dark fantasist Brom can tell it. Connecticut, 1666: An ancient spirit awakens in a dark wood. The wildfolk call him Father, slayer, protector. The colonists call him Slewfoot, demon, devil. To Abitha, a recently widowed outcast, alone and vulnerable in her pious village, he is the only one she can turn to for help. Together, they ignite a battle between pagan and Puritan – one that threatens to destroy the entire village, leaving nothing but ashes and bloodshed in their wake. This terrifying tale of bewitchery features more than two dozen of Brom’s haunting full-color paintings and brilliant endpapers, fully immersing readers in this wild and unforgiving world. At the Publisher's request, this title is being sold without Digital Rights Management Software (DRM) applied.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "16ruNsvdW7P8cQMYww2OLBGBNglBnZF7F",
+  "drive_url": "https://drive.google.com/file/d/16ruNsvdW7P8cQMYww2OLBGBNglBnZF7F/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=16ruNsvdW7P8cQMYww2OLBGBNglBnZF7F&export=download",
+  "format": "EPUB",
+  "added": "2027-01-01",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "pitch_source": "verified (Apple Books)",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
   "id": "neal-stephenson-snow-crash",
   "title": "Snow Crash",
   "author": "Neal Stephenson",
@@ -17662,6 +18077,34 @@
   "no_cover": false
  },
  {
+  "title": "Stonefish",
+  "author": "Scott R. Jones",
+  "id": "stonefish-scott-r-jones",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/47/da/b0/47dab082-f653-fc4f-8f3c-d295999ea821/Stonefish.jpg/1000x1000bb.jpg",
+  "pitch": "A missing tech mogul... \n...a jaded reporter... \n...a damaged AI returned from a horrifying reality... \n...and something lurking in the woods. \nWhen journalist Den Secord is tasked with locating enigmatic tech guru Gregor Makarios, he soon finds his understanding of reality under threat. At the edge of the world, surrounded by primeval forests, in the paradisaical environs of Gregor’s hi-tech hermitage, Den learns of the true nature of our Universe. \nThis is the way the world ends. \n Heart of Darkness meets The Magus meets bleeding-edge psychedelic gnosticism in Stonefish , the debut novel from Scott R. Jones ( When Stars Are Right , Shout Kill Revel Repeat ).",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1Q6BfhR63pvnPc2azxvaufQLcYE5J5MyM",
+  "drive_url": "https://drive.google.com/file/d/1Q6BfhR63pvnPc2azxvaufQLcYE5J5MyM/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1Q6BfhR63pvnPc2azxvaufQLcYE5J5MyM&export=download",
+  "format": "EPUB",
+  "added": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "pitch_source": "verified (Apple Books)",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
   "id": "stories-of-your-life-and-others-ted-chiang",
   "title": "Stories of Your Life and Others",
   "author": "Ted Chiang",
@@ -17979,6 +18422,34 @@
   "first_seen": "",
   "cover_source": "verified",
   "pitch_source": "verified (Apple Books)",
+  "no_cover": false
+ },
+ {
+  "title": "Sultana's Dream",
+  "author": "Rokeya Sakhawat Hossain",
+  "id": "sultanas-dream-rokeya-sakhawat-hossain",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication/v4/29/74/53/297453dc-b94d-ad7c-b69b-cdd4b115b127/9781558617353-frontcover.jpg/1000x1000bb.jpg",
+  "pitch": "Sultana’s Dream , first published in 1905 in a Madras English newspaper, is a witty feminist utopia—a tale of reverse purdah that posits a world in which men are confined indoors and women have taken over the public sphere, ending a war nonviolently and restoring health and beauty to the world. \"The Secluded Ones\" is a selection of short sketches, first published in Bengali newspapers, illuminating the cruel and comic realities of life in purdah.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1tlYlfBdWc5zgjHlgp6OzUJfv3Uhos_-b",
+  "drive_url": "https://drive.google.com/file/d/1tlYlfBdWc5zgjHlgp6OzUJfv3Uhos_-b/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1tlYlfBdWc5zgjHlgp6OzUJfv3Uhos_-b&export=download",
+  "format": "EPUB",
+  "added": "2026-12-29",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "pitch_source": "verified (Apple Books)",
+  "cover_source": "verified",
   "no_cover": false
  },
  {
@@ -19724,6 +20195,34 @@
   "pitch_source": "verified (Apple Books)"
  },
  {
+  "title": "The Chaos Machine",
+  "author": "Max Fisher",
+  "id": "the-chaos-machine-max-fisher",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/45/79/49/45794918-a4b5-d3a2-132a-5569826467cb/9780316703314.jpg/1000x1000bb.jpg",
+  "pitch": "Finalist for the Helen Bernstein Book Award for Excellence in Journalism From a  New York Times  investigative reporter, this “authoritative and devastating account of the impacts of social media” ( New York Times Book Review )    tracks the high-stakes inside story of how Big Tech’s breakneck race to drive engagement—and profits—at all costs fractured the world. The Chaos Machine  is “an essential book for our times” (Ezra Klein). We all have a vague sense that social media is bad for our minds, for our children, and for our democracies. But the truth is that its reach and impact run far deeper than we have understood. Building on years of international reporting, Max Fisher tells the gripping and galling inside story of how Facebook, Twitter, YouTube, and other social network preyed on psychological frailties to create the algorithms that drive everyday users to extreme opinions and, increasingly, extreme actions. As Fisher demonstrates, the companies’ founding tenets, combined with a blinkered focus on maximizing engagement, have led to a destabilized world for everyone. Traversing the planet, Fisher tracks the ubiquity of hate speech and its spillover into violence, ills that first festered in far-off locales, to their dark culmination in America during the pandemic, the 2020 election, and the Capitol Insurrection.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1CT6lwJ6uIK8aoOQMBB8fZQt-V5in3rLh",
+  "drive_url": "https://drive.google.com/file/d/1CT6lwJ6uIK8aoOQMBB8fZQt-V5in3rLh/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1CT6lwJ6uIK8aoOQMBB8fZQt-V5in3rLh&export=download",
+  "format": "EPUB",
+  "added": "2027-01-01",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "pitch_source": "verified (Apple Books)",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
   "title": "The Chrysalids",
   "author": "John Wyndham",
   "id": "the-chrysalids-john-wyndham",
@@ -19904,7 +20403,7 @@
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1bJxsDKM1ncbJr8DLIlLzAVeXNPwX_oao/view",
   "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication4/v4/08/9a/ab/089aab9f-8b52-8497-cacc-64549ed0ebd0/the_complete_sherlok_holmes_way_to_1000.jpg/1000x1000bb.jpg",
-  "pitch": "",
+  "pitch": "The Adventures of Sherlock Holmes is a collection of twelve short stories by Arthur Conan Doyle, first published on 14 October 1892. It contains the earliest short stories featuring the consulting detective Sherlock Holmes, which had been published in twelve monthly issues of The Strand Magazine from July 1891 to June 1892. The stories are collected in the same sequence, which is not supported by any fictional chronology. The only characters common to all twelve are Holmes and Dr. Watson and all are related in first-person narrative from Watson's point of view.",
   "why_love": "Holds 4 featured entries in the master Quote Bank, noted for unforgettable rhythm and scene clarity.\n\nWidely cited for its singular narrative perspective, exploring the sharp edges of human vulnerability and craft.\n\nIt grips you through sheer precision of voice—unsparing, sharp, and impossible to forget once read.",
   "tags": [
    "anger",
@@ -19946,7 +20445,7 @@
   "added": "2026-07-12",
   "first_seen": "",
   "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)",
+  "pitch_source": "verified (Open Library)",
   "no_cover": false
  },
  {
@@ -21281,6 +21780,33 @@
   "no_cover": false
  },
  {
+  "title": "The Fisherman",
+  "author": "John Langan",
+  "id": "the-fisherman-john-langan",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/db/54/7b/db547b15-3e3d-3b4d-46a4-49209c802a6b/The_Fisherman.jpg/1000x1000bb.jpg",
+  "pitch": "In upstate New York, in the woods around Woodstock, Dutchman's Creek flows out of the Ashokan Reservoir. Steep-banked, fast-moving, it offers the promise of fine fishing, and of something more, a possibility too fantastic to be true. When Abe and Dan, two widowers who have found solace in each other's company and a shared passion for fishing, hear rumors of the Creek, and what might be found there, the remedy to both their losses, they dismiss it as just another fish story.\nSoon, though, the men find themselves drawn into a tale as deep and old as the Reservoir. It's a tale of dark pacts, of long-buried secrets, and of a mysterious figure known as *Der Fisher*: the Fisherman. It will bring Abe and Dan face to face with all that they have lost, and with the price they must pay to regain it.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "10rKUq18CVNWYRv44mG__glGtfNq8oATU",
+  "drive_url": "https://drive.google.com/file/d/10rKUq18CVNWYRv44mG__glGtfNq8oATU/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=10rKUq18CVNWYRv44mG__glGtfNq8oATU&export=download",
+  "format": "EPUB",
+  "added": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "cover_source": "verified",
+  "no_cover": false
+ },
+ {
   "id": "the-flavour-of-spice-marryam-h-reshii",
   "title": "The Flavour of Spice",
   "author": "Marryam H. Reshii",
@@ -21989,6 +22515,32 @@
   "no_cover": false
  },
  {
+  "title": "The History of Doing : An Illustrated Account of Movements for Women's Rights and Feminism in India 1800-1990",
+  "author": "Radha Kumar",
+  "id": "the-history-of-doing-an-illustrated-account-of-movements-for-women-s-rights-and-feminism-in-india-1800-1990-radha-kumar",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://covers.openlibrary.org/b/id/3942958-L.jpg",
+  "pitch": "A thematic history of the women's movement in India both before and after independence, this book covers the period from the nineteenth century to the present day. It looks at how women's issues were raised, initially by men and as part of the movements for social reform, and then with the involvement of women in the nationalist movement, by women themselves. Using photographs, old and new documents, excerpts from letters, books and informal writings, the author documents the growing involvement of women and the formation of the early women's organizations; she examines the foregrounding of the 'women's issue' during the reform and nationalist movements and its subsequent disappearance from the agenda of public debate until the post independence period of the Sixties and Seventies when it surfaces again. Key questions raised are regarding the nature of the contemporary movement, the kinds of issues (such as rape, dowry, environment, work, health) it has taken up, its directions and perspectives, its differences from western movements, the role of autonomous women's organizations and their relationship with political parties, especially those of the left. Visually rich, this book provides a wealth of information in an easily written and accessible style and should appeal to a wide cross-section of readers.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1dO5mNQ0tcB3U8VByKHnSijM_Wy2hTKTS",
+  "drive_url": "https://drive.google.com/file/d/1dO5mNQ0tcB3U8VByKHnSijM_Wy2hTKTS/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1dO5mNQ0tcB3U8VByKHnSijM_Wy2hTKTS&export=download",
+  "format": "EPUB",
+  "added": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "pitch_source": "verified (book file)"
+ },
+ {
   "id": "the-hogwarts-library-collection-j-k-rowling",
   "title": "The Hogwarts Library Collection",
   "author": "J. K. Rowling",
@@ -22682,6 +23234,34 @@
   "cover_source": "verified",
   "enriched": "2026-11-21",
   "pitch_source": "verified (book file)",
+  "no_cover": false
+ },
+ {
+  "title": "The Liberation of Sita",
+  "author": "Volga",
+  "id": "the-liberation-of-sita-volga",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/41/4c/31/414c3132-3852-4157-7afd-7d6b737b4e92/9789351772491.jpg/1000x1000bb.jpg",
+  "pitch": "Valmiki's Ramayana is the story of Rama's exile and return to Ayodhya, a triumphant king who will always do right by his subjects. In Volga's retelling, it is Sita who, after being abandoned by Purushottam Rama, embarks on an arduous journey to self-realization. Along the way, she meets extraordinary women who have broken free from all that held them back: husbands, sons, and their notions of desire, beauty and chastity. The minor women characters of the epic as we know it - Surpanakha, Renuka, Urmila and Ahalya - steer Sita towards an unexpected resolution. Meanwhile, Rama too must reconsider and weigh out his roles as the king of Ayodhya and as a man deeply in love with his wife. A powerful subversion of India's most popular tale of morality, choice and sacrifice, The Liberation of Sita opens up new spaces within the old discourse, enabling women to review their lives and experiences afresh. This is Volga at her feminist best.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1tCulrwJ4JXVDjnZ-SKbrb268NLgD-5T6",
+  "drive_url": "https://drive.google.com/file/d/1tCulrwJ4JXVDjnZ-SKbrb268NLgD-5T6/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1tCulrwJ4JXVDjnZ-SKbrb268NLgD-5T6&export=download",
+  "format": "EPUB",
+  "added": "2026-12-29",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "pitch_source": "verified (Apple Books)",
+  "cover_source": "verified",
   "no_cover": false
  },
  {
@@ -26440,7 +27020,7 @@
   "format": "EPUB",
   "drive_url": "https://drive.google.com/file/d/1qLuDvTVJV6HYJor1rQcvQpuHEU62J7FH/view",
   "cover_url": "https://covers.openlibrary.org/b/id/10105486-L.jpg",
-  "pitch": "",
+  "pitch": "One of the most important works of cultural theory ever written, Walter Benjamin's groundbreaking essay explores how the age of mass media means audiences can listen to or see a work of art repeatedly - and what the troubling social and political implications of this are. Throughout history, some books have changed the world. They have transformed the way we see ourselves - and each other. They have inspired debate, dissent, war and revolution. They have enlightened, outraged, provoked and comforted. They have enriched lives - and destroyed them. Now Penguin brings you the works of the great thinkers, pioneers, radicals and visionaries whose ideas shook civilization and helped make us who we are.",
   "why_love": "Holds 4 featured entries in the master Quote Bank, noted for unforgettable rhythm and scene clarity.\n\nWidely cited for its singular narrative perspective, exploring the sharp edges of human vulnerability and craft.\n\nIt grips you through sheer precision of voice—unsparing, sharp, and impossible to forget once read.",
   "tags": [
    "film-theory",
@@ -26487,7 +27067,7 @@
   ],
   "added": "2026-08-22",
   "first_seen": "",
-  "pitch_source": "blanked (no verified synopsis found)",
+  "pitch_source": "verified (Open Library)",
   "no_cover": false
  },
  {
@@ -28828,6 +29408,34 @@
   "first_seen": "",
   "no_cover": false,
   "cover_source": "user"
+ },
+ {
+  "title": "Who Among Us: Penguin Modern Classics",
+  "author": "Mario Benedetti",
+  "id": "who-among-us-penguin-modern-classics-mario-benedetti",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/43/4a/0f/434a0f96-ea37-13b6-88e0-9e449764b522/9780241351000.jpg/1000x1000bb.jpg",
+  "pitch": "'This novel is a jewel ... one of those books that enters the soul, which it is impossible not to be conquered by. It is a masterpiece like few others' Huffington Post Miguel and Alicia fall quietly in love as teenagers, walking back from school together. When Lucas - enigmatic, charismatic - arrives, everything changes, and Miguel is certain he has lost Alicia. Yet, against the odds, she marries him. Now, eleven years later, their marriage has begun to fray, and Alicia sets out to see Lucas again. As each member of this strange love triangle tells their side of what happened, an unforgettable story of desire, deception and tragic misunderstanding unfolds.",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1CXnkoVYwC42uWrzteJQ5c0nzH3eqCO8G",
+  "drive_url": "https://drive.google.com/file/d/1CXnkoVYwC42uWrzteJQ5c0nzH3eqCO8G/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1CXnkoVYwC42uWrzteJQ5c0nzH3eqCO8G&export=download",
+  "format": "EPUB",
+  "added": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-31",
+  "pitch_source": "verified (Apple Books)",
+  "cover_source": "verified",
+  "no_cover": false
  },
  {
   "id": "sashi-tharoor-why-i-am-a-hindu",

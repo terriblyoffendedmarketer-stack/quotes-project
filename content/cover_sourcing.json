@@ -376,9 +376,9 @@
   "title": "A Dictionary of Color Combinations Japanese Edition",
   "author": "Sanzo Wada",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/1J730E3ylabOlaEZuRx8j3fNMrI52VmHB.jpg",
   "new": "covers/1J730E3ylabOlaEZuRx8j3fNMrI52VmHB.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1
@@ -660,6 +660,18 @@
   "best_sim": 0.894
  },
  {
+  "id": "almost-transparent-blue-ryu-murakami",
+  "title": "Almost Transparent Blue",
+  "author": "Ryu Murakami",
+  "decision": "file cover",
+  "old": "https://covers.openlibrary.org/b/id/4419947-L.jpg",
+  "new": "covers/1TkHM3RVVeuLjUc81pb39xyosVYrLfYt2.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "<span id=\"freeText16051868059740180840\">Almost Transparent Blue\n is a brutal tale of lost youth in a Japanese port town close to an \nAmerican military base. Murakami's image-intensive narrative paints a \nportrait of a group of friends locked in a destructive cycle of sex, \ndrugs and rock'n'roll. The novel is all but plotless, but the raw and \noften violent prose takes us on a rollercoaster ride through reality and\n hallucination, highs and lows, in which the characters and their \nexperiences come vividly to life. Trapped in passivity, they gain \nneither passion nor pleasure from their adventures. Yet out of the \nalienation, boredom and underlying rage and grief emerges a strangely \nquiet and almost equally shocking beauty. Ryu Murakami's first novel, \nAlmost Transparent Blue won the coveted Akutagawa literary prize and \nbecame an instant bestseller. Representing a sharp and conscious turning\n away from the introspective trend of postwar Japanese literature, it \npolarized critics and public alike and soon attracted international \nattention as an alternative view of modern Japan.</span>",
+  "best_sim": -0.084
+ },
+ {
   "id": "neil-gaiman-american-gods",
   "title": "American Gods",
   "author": "Neil Gaiman",
@@ -708,6 +720,18 @@
   "best_sim": 1.0
  },
  {
+  "id": "angel-down-daniel-kraus",
+  "title": "Angel Down",
+  "author": "Daniel Kraus",
+  "decision": "matched apple (sim 0.919)",
+  "old": "https://covers.openlibrary.org/b/id/15110807-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/51/9d/c9/519dc964-0997-80c3-7de4-b07943c11c4d/9781668068526.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "PULITZER PRIZE WINNER   •   NEW YORK TIMES  TOP TEN BOOKS OF THE YEAR      •   USA TODAY  BESTSELLER     The critically acclaimed author of the “crazily enjoyable” ( The New York Times )  Whalefall  returns with an immersive, cinematic novel about five World War I soldiers who stumble upon a fallen angel that could hold the key to ending the war.       Private Cyril Bagger has managed to survive the unspeakable horrors of the Great War through his wits and deception. But his survival instincts are put to the ultimate test when he and four other grunts are given a deadly mission: venture into the perilous No Man’s Land to euthanize a wounded comrade.   What they find amid the ruined battlefield, however, is not a man in need of mercy but a fallen angel, seemingly struck down by artillery fire. This celestial being may hold the key to ending the brutal conflict, but only if the soldiers can suppress their individual desires and work together. As jealousy, greed, and paranoia take hold, the group is torn apart by their inner demons, threatening to turn their angelic encounter into a descent into hell.    Angel Down  plunges you into the heart of World War I and weaves a polyphonic tale of survival, supernatural wonder, and moral conflict.",
+  "epub_desc": "<b>The critically acclaimed author of the \"crazily enjoyable\" (<i>The New York Times</i>) </b><I><b>Whalefall</b></I><b> returns with an immersive, cinematic novel about five World War I soldiers who stumble upon a fallen angel that could hold the key to ending the war.</b><BR>Private Cyril Bagger has managed to survive the unspeakable horrors of the Great War through his wits and deception, swindling fellow soldiers at every opportunity. But his survival instincts are put to the ultimate test when he and four other grunts are given a deadly mission: venture into the perilous No Man's Land to euthanize a wounded comrade.<BR> <BR>What they find amid the ruined battlefield, however, is not a man in need of mercy but a fallen angel, seemingly struck down by artillery fire. This celestial being may hold the key to ending the brutal conflict, but only if the soldiers can suppress their individual desires and work together. As jealousy, greed, and paranoia take hold, the group is torn...",
+  "best_sim": 1.0
+ },
+ {
   "id": "animal-farm-by-george-orwell-george-orwell",
   "title": "Animal Farm",
   "author": "George Orwell",
@@ -718,6 +742,18 @@
   "trusted_desc": "The animals of Manor Farm have revolted and taken over.   Upon the death of Old Major, pigs Snowball and Napoleon lead a revolt against Mr. Jones, driving him from the farm. Flung onto the yard fire, the bits, halters, and whips vanish in smoke as the beasts claim the pasture and the great barn for themselves.  On the tarred wall of the barn, great white letters announce that all animals are equal, though only the pigs have mastered the alphabet. United behind the new order, Boxer pledges his vast strength to the fields, rising before dawn with his steadfast vow to work harder.  Yet even as the harvest begins, the clever boars assume direction of the work without touching a tool, reserving the harness-room for their own study.  The animals embrace the Seven Commandments of Animalism and life carries on, but in this classic dystopian novel, they learn that a farm ruled by animals looks more human than ever.  Political Satire:  Snowball and Napoleon clash over the construction of a limestone windmill, turning democratic barn meetings into a bitter struggle for control of Animal Farm. Totalitarian Allegory:  Nine brass-collared attack dogs, raised in secret seclusion by Napoleon, silence all dissent and replace free elections with unquestioned decrees. Propaganda Critique:  Squealer the porker skips from side to side and whisks his tail, convincing the hungry animals that their memory of past promises is mistaken and that rations are higher than ever. Class Struggle:  Cynical old Benjamin the donkey watches the changing slogans with grim silence, knowing that whoever holds the whip, the common beasts will still carry the burdens. Also by This Author:  1984, Down and Out in Paris and London and Burmese Days.",
   "epub_desc": "",
   "best_sim": 0.167
+ },
+ {
+  "id": "annihilation-jeff-vandermeer",
+  "title": "Annihilation",
+  "author": "Jeff VanderMeer",
+  "decision": "matched apple (sim 0.999)",
+  "old": "https://covers.openlibrary.org/b/id/8408974-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/87/0c/2d/870c2d99-cead-b5fd-5dc9-d11576995db6/9780374710774.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "A NEW YORK TIMES BESTSELLER AND NOW A MAJOR MOTION PICTURE FROM ALEX GARLAND, STARRING NATALIE PORTMAN AND OSCAR ISAAC    The Southern Reach Trilogy begins with  Annihilation , the Nebula Award-winning novel that \"reads as if Verne or Wellsian adventurers exploring a mysterious island had warped through into a Kafkaesque nightmare world\" (Kim Stanley Robinson).     Area X has been cut off from the rest of the continent for decades. Nature has reclaimed the last vestiges of human civilization. The first expedition returned with reports of a pristine, Edenic landscape; the second expedition ended in mass suicide; the third expedition in a hail of gunfire as its members turned on one another. The members of the eleventh expedition returned as shadows of their former selves, and within weeks, all had died of cancer. In  Annihilation , the first volume of Jeff VanderMeer's Southern Reach trilogy, we join the twelfth expedition.  The group is made up of four women: an anthropologist; a surveyor; a psychologist, the de facto leader; and our narrator, a biologist. Their mission is to map the terrain, record all observations of their surroundings and of one another, and, above all, avoid being contaminated by Area X itself.  They arrive expecting the unexpected, and Area X delivers—they discover a massive topographic anomaly and life forms that surpass understanding—but it's the surprises that came across the border with them and the secrets the expedition members are keeping from one another that change everything.",
+  "epub_desc": "",
+  "best_sim": 0.999
  },
  {
   "id": "apropos-of-nothing-woody-allen",
@@ -958,6 +994,18 @@
   "trusted_desc": "",
   "epub_desc": "<p>From the bestselling author of <em>Kafka on the Shore </em>and <em>The Wind-Up Bird Chronicle </em>comes this superb collection of twenty-four stories that generously expresses Murakami’s mastery of the form. From the surreal to the mundane, these stories exhibit his ability to transform the full range of human experience in ways that are instructive, surprising, and relentlessly entertaining.</p><p>Here are animated crows, a criminal monkey, and an iceman, as well as the dreams that shape us and the things we might wish for. Whether during a chance reunion in Italy, a romantic exile in Greece, a holiday in Hawaii, or in the grip of everyday life, Murakami’s characters confront grievous loss, or sexuality, or the glow of a firefly, or the impossible distances between those who ought to be closest of all.</p><p>**</p>",
   "best_sim": 0.927
+ },
+ {
+  "id": "blindsight-firefall-peter-watts",
+  "title": "Blindsight Firefall",
+  "author": "Peter Watts",
+  "decision": "matched apple (sim 0.945)",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/e9/9a/0e/e99a0e53-2777-e3c9-718e-026a0e1e3750/9781429955195.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Hugo and Shirley Jackson award-winning Peter Watts stands on the cutting edge of hard SF with his acclaimed novel,  Blindsight    Two months since the stars fell...  Two months of silence, while a world held its breath.  Now some half-derelict space probe, sparking fitfully past Neptune's orbit, hears a whisper from the edge of the solar system: a faint signal sweeping the cosmos like a lighthouse beam. Whatever's out there isn't talking to us. It's talking to some distant star, perhaps. Or perhaps to something closer, something  en route .  So who do you send to force introductions with unknown and unknowable alien intellect that doesn't wish to be met?  You send a linguist with multiple personalities, her brain surgically partitioned into separate, sentient processing cores. You send a biologist so radically interfaced with machinery that he sees x-rays and tastes ultrasound. You send a pacifist warrior in the faint hope she won't be needed. You send a monster to command them all, an extinct hominid predator once called  vampire , recalled from the grave with the voodoo of recombinant genetics and the blood of sociopaths. And you send a  synthesist —an informational topologist with half his mind gone—as an interface between  here  and  there .  Pray they can be trusted with the fate of a world. They may be more alien than the thing they've been sent to find.  At the Publisher's request, this title is being sold without Digital Rights Management Software (DRM) applied.",
+  "epub_desc": "",
+  "best_sim": 0.945
  },
  {
   "id": "malcom-gladwell-blink",
@@ -1210,6 +1258,18 @@
   "trusted_desc": "Victor Mancini, a medical-school dropout, is an antihero for our deranged times.   Needing to pay elder care for his mother, Victor has devised an ingenious scam: he   pretends to choke on pieces of food while dining in upscale restaurants. He then   allows himself to be “saved” by fellow patrons who, feeling responsible for Victor’s   life, go on to send checks to support him. When he’s not pulling this stunt, Victor   cruises sexual addiction recovery workshops for action, visits his addled mom, and   spends his days working at a colonial theme park. His creator, Chuck Palahniuk, is   the visionary we need and the satirist we deserve.",
   "epub_desc": "",
   "best_sim": 0.121
+ },
+ {
+  "id": "chronicle-of-a-death-foretold-gabriel-garcia-marquez",
+  "title": "Chronicle of a Death Foretold",
+  "author": "Gabriel Garcia Marquez",
+  "decision": "apple right book",
+  "old": "https://covers.openlibrary.org/b/id/12198662-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/5f/d9/c2/5fd9c266-1f3d-ff06-bc70-dd34d3604d79/9781101911105.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "NOBEL PRIZE WINNER •&#xa0;From the author of  One Hundred Years of Solitude  comes the gripping story of the murder of a young aristocrat that puts an entire society—not just a pair of murderers—on trial.&#xa0;   A man returns to the town where a baffling murder took place 27 years earlier, determined   to get to the bottom of the story. Just hours after marrying the beautiful Angela   Vicario, everyone agrees,  Bayardo San Roman returned his bride in disgrace to her   parents.  Her distraught family forced her to name her first lover; and her twin   brothers announced their intention to murder Santiago Nasar for dishonoring their   sister.   Yet if everyone knew the murder was going to happen, why did no one intervene   to stop it?  The more that is learned, the less is understood, as the story races   to its inexplicable conclusion.",
+  "epub_desc": "SUMMARY:\n\"EXQUISITELY HARROWING . . . . Very strange and brilliantly conceived. . . . A sort of metaphysical murder mystery. . . . The murder will stand among the innumerable murders of modern literature as one of the best and most powerfully rendered.\"A mysterious and haunting tale of romance and murder, that begins with the marriage of a man and a woman in love. But when he inexplicably mistreats his beloved on the night of the wedding, he is in turn murdered by her brothers, and we are left with a strange sense of inevitability and passions gone terribly awry.",
+  "best_sim": -1
  },
  {
   "id": "chronicles-of-a-liquid-society-umberto-eco",
@@ -1812,6 +1872,18 @@
   "best_sim": -0.039
  },
  {
+  "id": "fury-on-sunday-richard-matheson",
+  "title": "Fury on Sunday",
+  "author": "Richard Matheson",
+  "decision": "matched apple (sim 0.999)",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/03/7d/72/037d72cd-a13b-cd99-414b-85a90a981d30/1058142264.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "An early pulse-pounding thriller from the  Twilight Zone  scribe and multi-award-winning author of  I Am Legend .  \n   &#xa0;\n   \n   Vincent was a brilliant pianist, but a disturbed personality. The asylum he was committed to could not hold him. He escaped on an early Sunday morning, bent on revenge against those who betrayed him—his manager and the man who married his lover, Ruth.\n   \n   &#xa0;\n   \n   With his temper spiraling out of control, Vincent pursued his prey without mercy, brutally slaughtering anyone who got in his way. For four hours he would terrorize a community. His rage would not be sated no matter how much blood he spilled. And he refused to let anyone keep him from Ruth ever again&#xa0;.&#xa0;.&#xa0;.\n   \n   &#xa0;\n   \n   Richard Matheson, \"one of the great names in American terror fiction,\" unleashes a relentless novel of chilling suspense in  Fury on Sunday  ( The Philadelphia Inquirer ).\n   \n   &#xa0;\n   \n   \"The author who influenced me the most as a writer was Richard Matheson.\" —Stephen King\n   \n   &#xa0;\n   \n   \"Perhaps no other living author is as responsible for chilling a generation with tantalizing nightmare visions.\" — The New York Times  \n   &#xa0;\n   \n   \"Matheson's a writer who just has the special knack, the deft skill to imagine terrifying scenarios on any scale, large and small, and give them chilling possibility.\" — Los Angeles Times",
+  "epub_desc": "<p>In the early hours of a Sunday morning, lunatic pianist Vincent Radin escapes from an insane asylum and sets out on a revenge-fueled rampage. His aim is to find the two people who have hurt him most&#8212;his erstwhile manager and his lover's new husband&#8212;and end their lives.<p>The second of Richard Matheson's published novels, this book demonstrates the skill in pacing, plot, and suspense that characterize his later work. This lurid thriller tells the story of a man who will stop at nothing to enact his revenge&#8212;and the people who get caught in the crossfire&#8212;in spare, relentless prose that's impossible to put down.",
+  "best_sim": 0.999
+ },
+ {
   "id": "reading-order-unknown",
   "title": "Fyodor Dostoevsky: Reading Order & Chronological Guide",
   "author": "Fyodor Dostoevsky",
@@ -1918,6 +1990,18 @@
   "trusted_desc": "",
   "epub_desc": "<p class=\"description\">धर्मवीर भारती के इस उपन्यास का प्रकाशन और इसके प्रति पाठकों का अटूट सम्मोहन हिन्दी साहित्य-जगत् की एक बड़ी उपलब्धि बन गये हैं। दरअसल, यह उपन्यास हमारे समय में भारतीय भाषाओं की सबसे अधिक बिकने वाली लोकप्रिय साहित्यिक पुस्तकों में पहली पंक्ति में है। लाखों-लाख पाठकों के लिए प्रिय इस अनूठे उपन्यास की माँग आज भी वैसी ही बनी हुई है जैसी कि उसके प्रकाशन के प्रारम्भिक वर्षों में थी।–और इस सबका बड़ा कारण शायद एक समर्थ रचनाकार की कोई अव्यक्त पीड़ा और एकान्त आस्था है, जिसने इस उपन्यास को एक अद्वितीय कृति बना दिया है।</p>",
   "best_sim": -0.596
+ },
+ {
+  "id": "gunmetal-gods-zamil-akhtar",
+  "title": "Gunmetal Gods",
+  "author": "Zamil Akhtar",
+  "decision": "file cover",
+  "old": "https://covers.openlibrary.org/b/id/15139899-L.jpg",
+  "new": "covers/1HhjIgTCX7O0rCLVTA-b2qu9atiLpfLwS.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": 0.129
  },
  {
   "id": "jared-diamond-guns-germs-and-steel",
@@ -2340,6 +2424,18 @@
   "best_sim": 0.525
  },
  {
+  "id": "i-am-legend-richard-matheson",
+  "title": "I Am Legend",
+  "author": "Richard Matheson",
+  "decision": "apple right book",
+  "old": "https://covers.openlibrary.org/b/id/911109-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/fa/e2/34fae224-5155-109d-faf5-a6e3cbc0990d/1058073071.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Winner of the Bram Stoker Lifetime Achievement Award for best vampire novel of the century: the genre-defining classic of horror sci-fi that inspired three films.  \n   &#xa0;\n   \n   The population of the entire world has been obliterated by a pandemic of vampire bacteria. Yet somehow, Robert Neville survived. He must now struggle to make sense of what happened and learn to protect himself against the vampires who hunt him nightly.\n   \n   &#xa0;\n   \n   As months of scavenging and hiding turn to years marked by depression and alcoholism, Robert spends his days hunting his tormentors and researching the cause of their affliction. But the more he discovers about the vampires around him, the more he sees the unsettling truth of who is—and who is not—a monster.\n   \n   &#xa0;\n   \n   Richard Matheson's  I Am Legend  has been a major influence on horror literature. In 2012, it was named the best vampire novel of the century by the Horror Writers Association and the Bram Stoker Estate. The novel was adapted to film in 1964 as  The Last Man on Earth , in 1971 as  Omega Man , and in 2007 as  I am Legend , starring Will Smith.",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
   "id": "i-am-malala-malala-yousafzai",
   "title": "I Am Malala",
   "author": "Malala Yousafzai",
@@ -2458,6 +2554,18 @@
   "trusted_desc": "#1  NEW YORK TIMES  BESTSELLER •&#xa0; This ebook edition contains a special preview of Dean Koontz’s&#xa0; The Silent Corner .    Past  midnight, Chyna Shepard, twenty-six, gazes out a moonlit window, unable  to sleep on her first night in the Napa Valley home of her best  friend’s family. Instinct proves reliable. A murderous sociopath, Edgler  Foreman Vess, has entered the house, intent on killing everyone inside.  A self-proclaimed “homicidal adventurer,” Vess lives only to satisfy  all appetites as they arise, to immerse himself in sensation, to live  without fear, remorse, or limits, to live with  intensity . Chyna is trapped in his deadly orbit. &#xa0; Chyna  is a survivor, toughened by a lifelong struggle for safety and  self-respect. Now she will be tested as never before. At first her sole  aim is to get out alive—until, by chance, she learns the identity of  Vess’s next intended victim, a faraway innocent only she can save.  Driven by a newly discovered thirst for meaning beyond mere  self-preservation, Chyna musters every inner resource she has to save an  endangered girl . . . as moment by moment, the terrifying threat of  Edgler Foreman Vess intensifies.",
   "epub_desc": "SUMMARY:\nPast midnight, Chyna Shepherd, twenty- six, gazed out a moonlit window, unable to sleep on her first night in the Napa Valley home of her best friend's family.  Instinct proves reliable.  A murderous sociopath, Edgler Forman Vess, has entered the house, intent on killing everyone inside.  A self-proclaimed \"homicidal adventure,\" Vess lives only to satisfy all appetites as they arise, to immense himself in sensation, to live without fear, remorse or limits, to live with intensity.  Chyna is trapped in his deadly orbit.\n\nChyna is a survivor, toughened by a lifelong struggle for safety and self-respect.  Now she will be tested as never before.  At first her sole aim is to get out alive-until, by chance, she learns the identity of Vess's next intended victim, a faraway innocent only she can save.  Driven by a newly discovered thirst for meaning beyond mere self-preservation, Chyna musters every inner resource she has to save an endangered girl—as moment by moment, the terrifying threat Edgler Foreman Vess intensifies.",
   "best_sim": 0.068
+ },
+ {
+  "id": "invisible-cities-italo-calvino",
+  "title": "Invisible Cities",
+  "author": "Italo Calvino",
+  "decision": "apple right book",
+  "old": "https://covers.openlibrary.org/b/id/15566011-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/44/b0/f2/44b0f23a-3d37-6e1b-3617-148a6a42b57b/9780544133204.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Italo Calvino's beloved, intricately crafted philosophical novel about an Emperor's travels—a brilliant journey across far-off places and distant memory.   “Cities, like dreams, are made of desires and fears, even if the thread of their discourse is secret, their rules are absurd, their perspectives deceitful, and everything conceals something else.” In a garden sit the aged Kublai Khan and the young Marco Polo—Mongol emperor and Venetian traveler. Kublai Khan has sensed the end of his empire coming soon. Marco Polo diverts his host with stories of the cities he has seen in his travels around the empire: cities and memory, cities and desire, cities and designs, cities and the dead, cities and the sky, trading cities, hidden cities. As Marco Polo unspools his tales, the emperor detects these fantastic places are more than they appear.",
+  "epub_desc": "<p>In <I>Invisible Cities</I> Marco Polo conjures up cities of magical times for his host, the Chinese ruler Kublai Khan, but gradually it becomes clear that he is actually describing one city: Venice. As Gore Vidal wrote 'Of all tasks, describing the contents of a book is the most difficult and in the case of a marvelous invention like <I>Invisible Cities</I>, perfectly irrelevant.'",
+  "best_sim": -0.074
  },
  {
   "id": "invisible-monsters-chuck-palahniuk",
@@ -2848,9 +2956,9 @@
   "title": "LOGO Modernism German Edition",
   "author": "Jens Muller",
   "decision": "file cover",
-  "old": "",
+  "old": "covers/1kZdn3ClEbGkzXqivqTy7SYimHV25K6VP.jpg",
   "new": "covers/1kZdn3ClEbGkzXqivqTy7SYimHV25K6VP.jpg",
-  "changed": true,
+  "changed": false,
   "trusted_desc": "",
   "epub_desc": "",
   "best_sim": -1
@@ -3276,6 +3384,18 @@
   "best_sim": 0.999
  },
  {
+  "id": "nerdwriter1-escape-into-meaning-evan-puschak",
+  "title": "Nerdwriter1 Escape into Meaning",
+  "author": "Evan Puschak",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/1DMDiwZwa1hBSWd62nNvyO8tAb-4WJJvK.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "<b>Producer, editor, and writer behind the highly addictive, informative, and popular YouTube channel <i>The Nerdwriter</i>, Evan Puschak presents an unconventional and whip-smart essay collection about topics as varied as Superman, politics, and public benches. </b><BR>As YouTube's <i>The Nerdwriter</i>, Evan Puschak plays the polymath, posing questions and providing answers across a wide range of fields&#8212;from the power of a split diopter shot in <i>Toy Story 4</i> to the political dangers of schadenfreude. Now, he brings that same insatiable curiosity and striking wit to this engaging and unputdownable essay collection.<BR> <BR>Perfect for fans of <i>Trick Mirror</i> and the writing of John Hodgman and Chuck Klosterman, <i>Escape into Meaning</i> is a compendium of fascinating insights into obsession. Whether you're interested in the philosophy of Jerry Seinfeld or how Clark Kent is the real hero, there's something for everyone in this effervescent collection.",
+  "best_sim": 0.283
+ },
+ {
   "id": "chris-voss-never-split-the-difference",
   "title": "Never Split the Difference",
   "author": "Chris Voss",
@@ -3478,6 +3598,18 @@
   "trusted_desc": "Meet Odd Thomas, the unassuming young hero of Dean Koontz’s dazzling  New York Times  bestseller, a gallant sentinel at the crossroads of life and death who offers up his heart in these pages and will forever capture yours.     “The dead don’t talk. I don’t know why.”  But they do try to communicate, with a short-order cook in a small desert town serving as their reluctant confidant. Sometimes the silent souls who seek out Odd want justice. Occasionally their otherworldly tips help him prevent a crime. But this time it’s different.    A stranger comes to Pico Mundo, accompanied by a horde of hyena-like shades who herald an imminent catastrophe. Aided by his soul mate, Stormy Llewellyn, and an unlikely community of allies that includes the King of Rock ’n’ Roll, Odd will race against time to thwart the gathering evil. His account of these shattering hours, in which past and present, fate and destiny, converge, is a testament by which to live—an unforgettable fable for our time destined to rank among Dean Koontz’s most enduring works.",
   "epub_desc": "",
   "best_sim": 0.217
+ },
+ {
+  "id": "of-monsters-and-mainframes-barbara-truelove",
+  "title": "Of Monsters and Mainframes",
+  "author": "Barbara Truelove",
+  "decision": "matched apple (sim 0.991)",
+  "old": "https://covers.openlibrary.org/b/id/15090616-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/39/61/23/39612323-4bc1-b26c-b737-b93564f6a3b6/9781964721156.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Los Angeles Times &#xa0;Bestseller, Libro.fm Bestseller, Indie Top 40 Bestseller,&#xa0;Goodreads Choice Award Finalist, Indie Next Pick    A BEST BOOK OF THE YEAR:&#xa0; Elle &#xa0;Magazine, Book Riot, LA Public Library, Spotify, Waterstone's, Powell's,&#xa0; AudioFile &#xa0;Magazine    \"Fans of&#xa0; Murderbot &#xa0;will love this quirky sci-fi romp.\"&#xa0;— USA Today     Spaceships aren’t programmed to seek revenge—but for Dracula, Demeter will make an exception.   Demeter just wants to do her job: shuttling humans between Earth and Alpha Centauri. Unfortunately, her passengers keep dying—and not from equipment failures, as her AI medical system, Steward, would have her believe. These are paranormal murders, and they began when one nasty, ancient vampire decided to board Demeter and kill all her humans.  To keep from getting decommissioned, Demeter must join forces with her own team of monsters: A werewolf. An engineer built from the dead. A pharaoh with otherworldly powers. A vampire with a grudge. A fleet of cheerful spider drones. Together, this motley crew will face down the ultimate evil—Dracula.   The queer love child of pulp horror and ​classic ​sci-fi, Of Monsters and ​Mainframes ​is a dazzling, heartfelt odyssey that probes what it means to be one of society’s monsters—and explores the many types of friendship that make us human.",
+  "epub_desc": "<p><b>Spaceships aren't programmed to seek revenge&#8212;but for Dracula, Demeter will make an exception.</b></p><p>Demeter just wants to do her job: shuttling humans between Earth and Alpha Centauri. Unfortunately, her passengers keep dying&#8212;and not from equipment failures, as her AI medical system, Steward, would have her believe. These are paranormal murders, and they began when one nasty, ancient vampire decided to board Demeter and kill all her humans.</p><p>To keep from getting decommissioned, Demeter must join forces with her own team of monsters: A werewolf. An engineer built from the dead. A pharaoh with otherworldly powers. A vampire with a grudge. A fleet of cheerful spider drones. Together, this motley crew will face down the ultimate evil&#8212;Dracula. </p><p>The queer love child of pulp horror and &#8203;classic &#8203;sci-fi, Of Monsters and &#8203;Mainframes &#8203;is a dazzling, heartfelt odyssey that probes what it means to be one of society's...",
+  "best_sim": 0.994
  },
  {
   "id": "david-ogilvy-ogilvy-on-advertising",
@@ -3741,6 +3873,18 @@
   "changed": false,
   "trusted_desc": "",
   "epub_desc": "<p>'Balzac could not have done better' &#8212;The Financial Express In this sparkling collection of stories, India's best-known writer addresses some pertinent questions: Why do we believe in miracles? Can a horoscope guarantee the perfect wife? Is the Kamasutra a useful manual for newlyweds? Margaret Bloom arrives in Haridwar from New York to save her soul. But she soon discovers that there are temptations even on the banks of the holy Ganga. Madan Mohan Pandey, amateur astrologer and scholar of ancient Hindu texts, finds to his horror that his doe-like bride is not quite what he had expected. Pious Zora Singh, Pride of the Nation, rumoured to be a chaar sau bees and a womanizer, silences his detractors by earning the Bharat Ratna. Devi Lal makes his peace with a fickle God when his daughter-in-law delivers a son, following secret visits to the Peer Sahib's tomb. And Vijay Lall, emboldened by his miraculous escape from death, decides to act upon his silent obsession with Karuna...",
+  "best_sim": -1
+ },
+ {
+  "id": "patriarchy-v-geetha",
+  "title": "Patriarchy",
+  "author": "V Geetha",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/1Fx8bQb5AOx8PuHWZiQKMYOl-LqQrWG2r.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "",
   "best_sim": -1
  },
  {
@@ -4020,6 +4164,18 @@
   "best_sim": -1
  },
  {
+  "id": "revival-stephen-king",
+  "title": "Revival",
+  "author": "Stephen King",
+  "decision": "apple right book",
+  "old": "https://covers.openlibrary.org/b/id/14652892-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/9d/e6/ec/9de6ec34-3f62-90a8-7e00-70469e529b9f/9781476770406.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Stephen King presents “a fresh adrenaline rush of terror” ( People ) in this electrifying #1  New York Times  bestseller!   The new minister came to Harlow, Maine, when Jamie Morton was a boy doing battle with his toy army men on the front lawn. The young Reverend Charles Jacobs and his beautiful wife brought new life to the local church and captivated their congregation. But with Jamie, he shares a secret obsession—a draw so powerful, it would have profound consequences five decades after the shattering tragedy that turned the preacher against God, and long after his final, scathing sermon. Now Jamie, a nomadic rock guitarist hooked on heroin, meets Charles Jacobs again. And when their bond becomes a pact beyond even the Devil’s devising, Jamie discovers that the word  revival  has many meanings….   A dark and disturbing novel about addiction, fanaticism, and what might exist on the other side of life,    Revival  spans five decades on its way to the most terrifying conclusion Stephen King has ever written.",
+  "epub_desc": "",
+  "best_sim": 0.748
+ },
+ {
   "id": "michael-crichton-rising-sun",
   "title": "Rising Sun",
   "author": "Michael Crichton",
@@ -4164,6 +4320,18 @@
   "best_sim": 0.154
  },
  {
+  "id": "seeing-like-a-feminist-nivedita-menon",
+  "title": "Seeing Like a Feminist",
+  "author": "Nivedita Menon",
+  "decision": "file cover",
+  "old": "",
+  "new": "covers/189CHsGHw48hBViB0ElARJvXH7ACO3ZBQ.jpg",
+  "changed": true,
+  "trusted_desc": "",
+  "epub_desc": "",
+  "best_sim": -1
+ },
+ {
   "id": "selected-essays-george-orwell",
   "title": "Selected Essays",
   "author": "George Orwell",
@@ -4296,6 +4464,18 @@
   "best_sim": 0.269
  },
  {
+  "id": "slewfoot-a-tale-of-bewitchery-brom",
+  "title": "Slewfoot A Tale of Bewitchery",
+  "author": "Brom",
+  "decision": "matched apple (sim 0.999)",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/1a/29/e9/1a29e96d-45c0-7e34-55d3-e44741764fff/9781250621986.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "A  USA TODAY  BESTSELLER!    Set in Colonial New England,  Slewfoot  is a tale of magic and mystery, of triumph and terror as only dark fantasist Brom can tell it.   Connecticut, 1666: An ancient spirit awakens in a dark wood. The wildfolk call him Father, slayer, protector. The colonists call him Slewfoot, demon, devil. To Abitha, a recently widowed outcast, alone and vulnerable in her pious village, he is the only one she can turn to for help.   Together, they ignite a battle between pagan and Puritan – one that threatens to destroy the entire village, leaving nothing but ashes and bloodshed in their wake.  This terrifying tale of bewitchery features more than two dozen of Brom’s haunting full-color paintings and brilliant endpapers, fully immersing readers in this wild and unforgiving world.  At the Publisher's request, this title is being sold without Digital Rights Management Software (DRM) applied.",
+  "epub_desc": "<p><b>Set in Colonial New England, <i>Slewfoot </i>is a tale of magic and mystery, of triumph and terror as only dark fantasist Brom can tell it.</b><br>Connecticut, 1666. <br> An ancient spirit awakens in a dark wood. The wildfolk call him Father, slayer, protector.<br> The colonists call him Slewfoot, demon, devil.<br>To Abitha, a recently widowed outcast, alone and vulnerable in her pious village, he is the only one she can turn to for help. <br> Together, they ignite a battle between pagan and Puritan &#8211; one that threatens to destroy the entire village, leaving nothing but ashes and bloodshed in their wake. <br><b><i>\"If it is a devil you seek, then it is a devil you shall have!\"</i></b><br>This terrifying tale of bewitchery features more than two dozen of Brom's haunting paintings, fully immersing readers in this wild and unforgiving world.<br>At the Publisher's request, this title is being sold without Digital Rights Management Software (DRM) applied.</p>",
+  "best_sim": 1.0
+ },
+ {
   "id": "neal-stephenson-snow-crash",
   "title": "Snow Crash",
   "author": "Neal Stephenson",
@@ -4404,6 +4584,18 @@
   "best_sim": 0.998
  },
  {
+  "id": "stonefish-scott-r-jones",
+  "title": "Stonefish",
+  "author": "Scott R. Jones",
+  "decision": "matched apple (sim 0.829)",
+  "old": "https://covers.openlibrary.org/b/id/13792980-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication113/v4/47/da/b0/47dab082-f653-fc4f-8f3c-d295999ea821/Stonefish.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "A missing tech mogul... \n...a jaded reporter... \n...a damaged AI returned from a horrifying reality... \n...and something lurking in the woods.  \nWhen journalist Den Secord is tasked with locating enigmatic tech guru Gregor Makarios, he soon finds his understanding of reality under threat. At the edge of the world, surrounded by primeval forests, in the paradisaical environs of Gregor’s hi-tech hermitage, Den learns of the true nature of our Universe.  \nThis is the way the world ends.  \n Heart of Darkness  meets  The Magus  meets bleeding-edge psychedelic gnosticism in  Stonefish , the debut novel from Scott R. Jones ( When Stars Are Right ,  Shout Kill Revel Repeat ).",
+  "epub_desc": "<p>A missing tech mogul...<br> ...a jaded reporter...<br> ...a damaged AI returned from a horrifying reality...<br> ...and something lurking in the woods.</p> <p>When journalist Den Secord is tasked with locating enigmatic tech guru Gregor Makarios, he soon finds his understanding of reality under threat. At the edge of the world, surrounded by primeval forests, in the paradisiacal environs of Gregor's hi-tech hermitage, Den learns of the true nature of our Universe.</p> <p>This is the way the world ends.</p> <p>Heart of Darkness meets The Magus meets bleeding-edge psychedelic gnosticism in Stonefish, the debut novel from Scott R. Jones (When Stars Are Right, Shout Kill Revel Repeat).</p>",
+  "best_sim": 0.829
+ },
+ {
   "id": "stories-of-your-life-and-others-ted-chiang",
   "title": "Stories of Your Life and Others",
   "author": "Ted Chiang",
@@ -4474,6 +4666,18 @@
   "trusted_desc": "“A necessary manual for those interested in the perpetuation, and the possibilities, of good English prose.”— Harper’s Magazine   “[Lanham’s] style is notable for its audacity, liveliness, and grace.”— Times Literary Supplement   “The most applicably provocative book on the subject of prose style available. Imperative reading for all teachers and students of writing.”— Choice   This humorous and accessible classic on style calls for the return of wordplay and delight to writing instruction. Richard Lanham argues that many tomes on writing, with their trio of platitudes—clarity, plainness, sincerity—lie “upon the spirit like wet cardboard.”    \"People seldom write to be clear. They have designs on their fellow men. Pure prose is as rare as pure virtue, and for the same reasons…The Books  [Lanham’s term for misguided composition textbooks] , written for a man and world yet unfallen, depict a ludicrous process like this: 'I have an idea. I want to present this gift to my fellow man. I fix this thought clearly in mind. I follow the rules. Out comes a prose that gift-wraps thought in transparent paper.' If this sounds like a travesty, it’s because it is one. Yet it dominates prose instruction in America. \"—from Chapter 1   Richard A. Lanham  is professor emeritus of English at the University of California, Los Angeles, and president of Rhetorica, Inc., a consulting and editorial services company. He is the author of numerous books on writing, including  A Handlist of Rhetorical Terms, Analyzing Prose, The Electronic Word , and most recently,  The Economics of Attention.",
   "epub_desc": "",
   "best_sim": 0.999
+ },
+ {
+  "id": "sultanas-dream-rokeya-sakhawat-hossain",
+  "title": "Sultana's Dream",
+  "author": "Rokeya Sakhawat Hossain",
+  "decision": "matched apple (sim 0.836)",
+  "old": "https://covers.openlibrary.org/b/id/3324028-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication/v4/29/74/53/297453dc-b94d-ad7c-b69b-cdd4b115b127/9781558617353-frontcover.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Sultana’s Dream , first published in 1905 in a Madras English newspaper, is a witty feminist utopia—a tale of reverse purdah that posits a world in which men are confined indoors and women have taken over the public sphere, ending a war nonviolently and restoring health and beauty to the world.  \"The Secluded Ones\" is a selection of short sketches, first published in Bengali newspapers, illuminating the cruel and comic realities of life in purdah.",
+  "epub_desc": "",
+  "best_sim": 0.836
  },
  {
   "id": "sun-and-steel-yukio-mishima",
@@ -4920,6 +5124,18 @@
   "best_sim": 0.135
  },
  {
+  "id": "the-chaos-machine-max-fisher",
+  "title": "The Chaos Machine",
+  "author": "Max Fisher",
+  "decision": "matched apple (sim 0.999)",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/45/79/49/45794918-a4b5-d3a2-132a-5569826467cb/9780316703314.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Finalist for the Helen Bernstein Book Award for Excellence in Journalism    From a&#xa0; New York Times&#xa0; investigative reporter, this “authoritative and devastating account of the impacts of social media” ( New York Times Book Review ) &#xa0;&#xa0; tracks the high-stakes inside story of how Big Tech’s breakneck race to drive engagement—and profits—at all costs fractured the world.  The Chaos Machine&#xa0; is “an essential book for our times” (Ezra Klein).    We all have a vague sense that social media is bad for our minds, for our children, and for our democracies. But the truth is that its reach and impact run far deeper than we have understood. Building on years of international reporting, Max Fisher tells the gripping and galling inside story of how Facebook, Twitter, YouTube, and other social network preyed on psychological frailties to create the algorithms that drive everyday users to extreme opinions and, increasingly, extreme actions. As Fisher demonstrates, the companies’ founding tenets, combined with a blinkered focus on maximizing engagement, have led to a destabilized world for everyone.   Traversing the planet, Fisher tracks the ubiquity of hate speech and its spillover into violence, ills that first festered in far-off locales, to their dark culmination in America during the pandemic, the 2020 election, and the Capitol Insurrection. Through it all, the social-media giants refused to intervene in any meaningful way, claiming to champion free speech when in fact what they most prized were limitless profits. The result, as Fisher shows, is a cultural shift toward a world in which people are polarized not by beliefs based on facts, but by misinformation, outrage, and fear.   His narrative is about more than the villains, however. Fisher also weaves together the stories of the heroic outsiders and Silicon Valley defectors who raised the alarm and revealed what was happening behind the closed doors of Big Tech. Both panoramic and intimate,  The Chaos Machine  is the definitive account of the meteoric rise and troubled legacy of the tech titans, as well as a rousing and hopeful call to arrest the havoc wreaked on our minds and our world before it’s too late.",
+  "epub_desc": "",
+  "best_sim": 0.999
+ },
+ {
   "id": "the-chrysalids-john-wyndham",
   "title": "The Chrysalids",
   "author": "John Wyndham",
@@ -5328,6 +5544,18 @@
   "best_sim": -1
  },
  {
+  "id": "the-fisherman-john-langan",
+  "title": "The Fisherman",
+  "author": "John Langan",
+  "decision": "matched apple (sim 1.0)",
+  "old": "https://covers.openlibrary.org/b/id/7444961-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/db/54/7b/db547b15-3e3d-3b4d-46a4-49209c802a6b/The_Fisherman.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "In upstate New York, in the woods around Woodstock, Dutchman’s Creek flows out of the Ashokan Reservoir. Steep-banked, fast-moving, it offers the promise of fine fishing, and of something more, a possibility too fantastic to be true. When Abe and Dan, two widowers who have found solace in each other’s company and a shared passion for fishing, hear rumors of the Creek, and what might be found there, the remedy to both their losses, they dismiss it as just another fish story. Soon, though, the men find themselves drawn into a tale as deep and old as the Reservoir. It’s a tale of dark pacts, of long-buried secrets, and of a mysterious figure known as Der Fisher: the Fisherman. It will bring Abe and Dan face to face with all that they have lost, and with the price they must pay to regain it.",
+  "epub_desc": "In upstate New York, in the woods around Woodstock, Dutchman’s Creek flows out of the Ashokan Reservoir. Steep-banked, fast-moving, it offers the promise of fine fishing, and of something more, a possibility too fantastic to be true. When Abe and Dan, two widowers who have found solace in each other’s company and a shared passion for fishing, hear rumors of the Creek, and what might be found there, the remedy to both their losses, they dismiss it as just another fish story. Soon, though, the men find themselves drawn into a tale as deep and old as the Reservoir. It’s a tale of dark pacts, of long-buried secrets, and of a mysterious figure known as Der Fisher: the Fisherman. It will bring Abe and Dan face to face with all that they have lost, and with the price they must pay to regain it.",
+  "best_sim": 1.0
+ },
+ {
   "id": "the-flavour-of-spice-marryam-h-reshii",
   "title": "The Flavour of Spice",
   "author": "Marryam H. Reshii",
@@ -5496,6 +5724,18 @@
   "best_sim": -1
  },
  {
+  "id": "the-history-of-doing-an-illustrated-account-of-movements-for-women-s-rights-and-feminism-in-india-1800-1990-radha-kumar",
+  "title": "The History of Doing : An Illustrated Account of Movements for Women's Rights and Feminism in India 1800-1990",
+  "author": "Radha Kumar",
+  "decision": "matched current (sim 0.895)",
+  "old": "https://covers.openlibrary.org/b/id/3942958-L.jpg",
+  "new": "https://covers.openlibrary.org/b/id/3942958-L.jpg",
+  "changed": false,
+  "trusted_desc": "",
+  "epub_desc": "A thematic history of the women's movement in India both before and after independence, this book covers the period from the nineteenth century to the present day. It looks at how women's issues were raised, initially by men and as part of the movements for social reform, and then with the involvement of women in the nationalist movement, by women themselves. Using photographs, old and new documents, excerpts from letters, books and informal writings, the author documents the growing involvement of women and the formation of the early women's organizations; she examines the foregrounding of the 'women's issue' during the reform and nationalist movements and its subsequent disappearance from the agenda of public debate until the post independence period of the Sixties and Seventies when it surfaces again. Key questions raised are regarding the nature of the contemporary movement, the kinds of issues (such as rape, dowry, environment, work, health) it has taken up, its directions and perspectives, its differences from western movements, the role of autonomous women's organizations and their relationship with political parties, especially those of the left. Visually rich, this book provides a wealth of information in an easily written and accessible style and should appeal to a wide cross-section of readers.",
+  "best_sim": 0.895
+ },
+ {
   "id": "the-hogwarts-library-collection-j-k-rowling",
   "title": "The Hogwarts Library Collection",
   "author": "J. K. Rowling",
@@ -5662,6 +5902,18 @@
   "trusted_desc": "",
   "epub_desc": "<p>A restlessness born of guilt and despair leads Ravi to embark on a journey that ends in the remote village of Khasak in the picturesque Palghat countryside in Kerala. A land from the past, potent with dreams and legends, enfolds the traveller in a powerful and unsettling embrace. Ravi is bewitched and entranced as everything around him&#8212;the villagers; their children whom he teaches in a makeshift school; the elders who see him as a threat; the toddy-tappers; the shamans&#8212;takes on the quality of myth. And then reality, painful and threatening, begins to intrude on the sojourner's resting place and Ravi begins to understand that there is no escape from the relentless dictates of karma... Often poetic and dark, always complex and rich, The Legends of Khasak, O.V. Vijayan's much-acclaimed first novel, translated into English by the author, is an extraordinary achievement",
   "best_sim": -1
+ },
+ {
+  "id": "the-liberation-of-sita-volga",
+  "title": "The Liberation of Sita",
+  "author": "Volga",
+  "decision": "matched apple (sim 0.833)",
+  "old": "https://covers.openlibrary.org/b/id/10841058-L.jpg",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication114/v4/41/4c/31/414c3132-3852-4157-7afd-7d6b737b4e92/9789351772491.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "Valmiki's Ramayana is the story of Rama's exile and return to Ayodhya, a triumphant king who will always do right by his subjects. In Volga's retelling, it is Sita who, after being abandoned by Purushottam Rama, embarks on an arduous journey to self-realization. Along the way, she meets extraordinary women who have broken free from all that held them back: husbands, sons, and their notions of desire, beauty and chastity. The minor women characters of the epic as we know it - Surpanakha, Renuka, Urmila and Ahalya - steer Sita towards an unexpected resolution. Meanwhile, Rama too must reconsider and weigh out his roles as the king of Ayodhya and as a man deeply in love with his wife. A powerful subversion of India's most popular tale of morality, choice and sacrifice, The Liberation of Sita opens up new spaces within the old discourse, enabling women to review their lives and experiences afresh. This is Volga at her feminist best.",
+  "epub_desc": "Valmiki's Ramayana is the story of Rama's exile and return to Ayodhya, a triumphant king who will always do right by his subjects. In Volga's retelling, it is Sita who, after being abandoned by Purushottam Rama, embarks on an arduous journey to self-realization. Along the way, she meets extraordinary women who have broken free from all that held them back: husbands, sons, and their notions of desire, beauty and chastity. The minor women characters of the epic as we know it - Surpanakha, Renuka, Urmila and Ahalya - steer Sita towards an unexpected resolution. Meanwhile, Rama too must reconsider and weigh out his roles as the king of Ayodhya and as a man deeply in love with his wife. A powerful subversion of India's most popular tale of morality, choice and sacrifice, The Liberation of Sita opens up new spaces within the old discourse, enabling women to review their lives and experiences afresh. This is Volga at her feminist best.",
+  "best_sim": 0.833
  },
  {
   "id": "susan-orlean-the-library-book",
@@ -7162,6 +7414,18 @@
   "trusted_desc": "",
   "epub_desc": "<p>'My God! A whole minute of bliss! Is that really so little for the whole of a man's life?'</p><p>A poignant tale of love and loneliness from Russia's foremost writer.</p><p>One of 46 new books in the bestselling Little Black Classics series, to celebrate the first ever Penguin Classic in 1946. Each book gives readers a taste of the Classics' huge range and diversity, with works from around the world and across the centuries - including fables, decadence, heartbreak, tall tales, satire, ghosts, battles and elephants.</p>",
   "best_sim": 0.998
+ },
+ {
+  "id": "who-among-us-penguin-modern-classics-mario-benedetti",
+  "title": "Who Among Us: Penguin Modern Classics",
+  "author": "Mario Benedetti",
+  "decision": "matched apple (sim 0.999)",
+  "old": "",
+  "new": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/43/4a/0f/434a0f96-ea37-13b6-88e0-9e449764b522/9780241351000.jpg/1000x1000bb.jpg",
+  "changed": true,
+  "trusted_desc": "'This novel is a jewel ... one of those books that  enters the soul,   which it is impossible not to be conquered by. It is a  masterpiece  like  few others'  Huffington Post   Miguel  and Alicia fall  quietly in love as teenagers, walking back from school  together. When  Lucas - enigmatic, charismatic - arrives, everything  changes, and  Miguel is certain he has lost Alicia. Yet, against the  odds, she  marries him. Now, eleven years later, their marriage has begun  to fray,  and Alicia sets out to see Lucas again.   As each  member of  this strange love triangle tells their side of what happened,  an  unforgettable story of desire, deception and tragic misunderstanding   unfolds.",
+  "epub_desc": "",
+  "best_sim": 0.999
  },
  {
   "id": "sashi-tharoor-why-i-am-a-hindu",

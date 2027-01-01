@@ -3754,5 +3754,137 @@
  "8e74d0b1c8ff01e90cc76c5b1f8bfd1c299ebcff": {
   "verdict": "right",
   "actually_about": ""
+ },
+ "72057317d6abdc916f2914b7839782485e37e5c9": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "dc526887e8162647e98f0165f9c07808fd91566a": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "79ffa3316d28a84094a6ce902d9fb9ca72c77d74": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "3ba83d52c6a05ff5366cad04b0c6c6db06596917": {
+  "verdict": "not_a_synopsis",
+  "actually_about": ""
+ },
+ "0f02297c8567a8c69436b0a9cf441d1d1c96e469": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "ba987e35007db07f248cc2376f5ab29287667a63": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "ab6f6eda1c9490bcda0e10f33b19cfd35cf30807": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "aaee42c91911f6e746bce8b07f02424db631b9e2": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "de9f281de0d100c047c94c70fba9a620beaabb9f": {
+  "verdict": "not_a_synopsis",
+  "actually_about": ""
+ },
+ "4561018f74b6b611a4d3cefc3d507e56a9a18e0c": {
+  "verdict": "wrong_book",
+  "actually_about": "Crime and Punishment by Dostoevsky"
+ },
+ "c00c40e002dd628d3d6ab34989b523f25527bc8f": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "0ed7abb0a1698e672672529d472adaf67ea2d5d5": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "6bf1475f49d3d1e0d28cddcbf314ef45977b835c": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "ddae1a2ec1acaf0a3a20a47f29ec296d7d6c1d48": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "2027a8c1743e7d2f8af0705182094317d4712112": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "df5f7890f4b966ca77779c42f886d8e7de80a427": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "fc637e52a78c8f0f502cc8394a6131a7acae218d": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "29bc0edfba26cc2a6c2f6068e7b5318ffc1a118e": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "69b6e29d2e240c23d59a54bde31f88e1631d14b6": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "f590859f041d96dcff6e72494b31712fd6225be5": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "bf50f8c322f830b8846060366bda6a582c6bfe98": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "b0626a5fe943df5df3415b969acba1832edc698a": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "b683ca7d758096ad9a202b11e605d24f78650d79": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "c0c405ac836a73604372e0b82dd3bc1f6ad85596": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "d78175a4b0bfc0da1c00ef12e0afae3cea16ad8f": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "ea01cc3df6bb805f9d40995c426c283a23402703": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "a9f3bbee1e3e461fb69a4df044fbd8788dd501bc": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "1330d71819d2792cf2113ce02fb8d818f29f2db2": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "e39e41fe84335c96c0dad36ab98a118af93e5a34": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "67a46fa4eb77cdb8807dbd3286737cf2bfddba5a": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "bff83876c2b445d737817528bdf1bb4ea1995c11": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "dba71a24813447ddd7b9212bfc591d3c4bae83de": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "6b366cdac5882e1b3415fc1b78845a5370dd1498": {
+  "verdict": "wrong_book",
+  "actually_about": "Pride and Prejudice by Jane Austen"
  }
 }
