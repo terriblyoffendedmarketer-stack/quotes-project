@@ -3886,5 +3886,25 @@
  "6b366cdac5882e1b3415fc1b78845a5370dd1498": {
   "verdict": "wrong_book",
   "actually_about": "Pride and Prejudice by Jane Austen"
+ },
+ "e4762b53eeb5704755b242ca8d103ceba3e0d1e4": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "6a3b97b2da6a4a00900ce605e9bd52ec7a00267f": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "6714b23ffcdcb51ca1e6d37373b03decbe557941": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "78ab678ece5dddc61649da5c12633cd675e7e0cd": {
+  "verdict": "right",
+  "actually_about": ""
+ },
+ "726a47a1bf58c68128c08b06e80b90000fdfc3e1": {
+  "verdict": "right",
+  "actually_about": ""
  }
 }

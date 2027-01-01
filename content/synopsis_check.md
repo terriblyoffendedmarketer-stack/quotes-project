@@ -1,6 +1,6 @@
 # Synopsis check — 2027-01-01
 
-790 checked, 150 wrong/unusable. Replaced: 15, blanked: 135.
+790 checked, 135 wrong/unusable. Replaced: 0, blanked: 135.
 
 | Book | Problem | Actually about | New synopsis from |
 |---|---|---|---|
@@ -14,57 +14,44 @@
 | A Man of Means — P. G. Wodehouse | empty |  | — (blank) |
 | A Reader's Companion to Infinite Jest — William Dowling & Robert Bell | empty |  | — (blank) |
 | All Tomorrows: A Billion Year Chronicle of the Myriad Species and Mixed Fortunes of Man — C.M. Kösemen | empty |  | — (blank) |
-| Angel Down — Daniel Kraus | empty |  | Apple Books |
 | Bahut Door Kitni Door Hota Hai — Manav Kaul | empty |  | — (blank) |
-| Blindsight Firefall — Peter Watts | empty |  | Apple Books |
 | Boogiepop at Dawn (Boogiepop, Vol. 6) — Kouhei Kadono | empty |  | — (blank) |
 | Breakthrough Advertising — Eugene M. Schwartz | empty |  | — (blank) |
+| Camp Concentration — Thomas M. Disch | empty |  | — (blank) |
 | Chess for Zebras: Thinking Differently About Black and White — Jonathan Rowson | empty |  | — (blank) |
-| Chronicle of a Death Foretold — Gabriel Garcia Marquez | empty |  | Apple Books |
 | Confessions of a Conjuror — Derren Brown | empty |  | — (blank) |
 | Dostoevsky: Language, Faith and Fiction — Rowan Williams | empty |  | — (blank) |
 | Frogs into Princes — Richard Bandler & John Grinder | empty |  | — (blank) |
-| Fury on Sunday — Richard Matheson | empty |  | Apple Books |
 | Fyodor Dostoevsky: Reading Order & Chronological Guide — Fyodor Dostoevsky | empty |  | — (blank) |
 | Good Stories (Future Science Fiction Digest) — Ken Liu | empty |  | — (blank) |
 | Gunahon Ka Devta — Dharmaveer Bharti | empty |  | — (blank) |
 | Hitler's Table Talk, 1941–1944 — Adolf Hitler (trans. Norman Cameron & R. H. Stevens) | empty |  | — (blank) |
 | Indica: A Deep Natural History of the Indian Subcontinent — Pranay Lal | empty |  | — (blank) |
-| Invisible Cities — Italo Calvino | empty |  | Apple Books |
 | Japan's Historical Arc: From Feudalism to War to Rebirth — Anonymous | empty |  | — (blank) |
 | Koyomimonogatari (Part 1) (Monogatari, Vol. 14) — NisiOisin | empty |  | — (blank) |
 | Kubitsuri High School (Zaregoto, Vol. 3) — NisiOisin | empty |  | — (blank) |
 | Language and Symbolic Systems — Yuen Ren Chao | empty |  | — (blank) |
 | LOGO Modernism German Edition — Jens Muller | empty |  | — (blank) |
 | Memoirs of Robert-Houdin — Jean-Eugène Robert-Houdin | empty |  | — (blank) |
-| Nerdwriter1 Escape into Meaning — Evan Puschak | empty |  | book file |
 | Nisemonogatari (Part 1) (Monogatari, Vol. 4) — NisiOisin | empty |  | — (blank) |
 | Nisemonogatari (Part 2) (Monogatari, Vol. 5) — NisiOisin | empty |  | — (blank) |
 | Nuts and Bolts: “Thought” Verbs — Chuck Palahniuk | empty |  | — (blank) |
 | Owarimonogatari (Part 3) (Monogatari, Vol. 17) — NisiOisin | empty |  | — (blank) |
-| Patriarchy — V Geetha | empty |  | — (blank) |
-| Sc — Thomas M Disch | empty |  | — (blank) |
+| Patriarchy — V. Geetha | empty |  | — (blank) |
 | Second Look: A Magazine of Stories, Essays & Ideas (Issue One) — Various Authors | empty |  | — (blank) |
 | Seeing Like a Feminist — Nivedita Menon | empty |  | — (blank) |
 | Selected Essays — George Orwell | empty |  | — (blank) |
 | Short Storybaazi — Divya Prakash Dubey | empty |  | — (blank) |
-| Slewfoot A Tale of Bewitchery — Brom | empty |  | Apple Books |
-| Stonefish — Scott R. Jones | empty |  | Apple Books |
-| Sultana's Dream — Rokeya Sakhawat Hossain | empty |  | Apple Books |
 | Super Power Memory — Harry Lorayne | empty |  | — (blank) |
 | Systemantics: How Systems Work and Especially How They Fail — John Gall | empty |  | — (blank) |
 | The Annotated Critical Laozi (Tao Te Ching) — Laozi | empty |  | — (blank) |
-| The Chaos Machine — Max Fisher | empty |  | Apple Books |
 | The Complete Adventures of Feluda — Satyajit Ray | empty |  | — (blank) |
-| The Complete Sherlock Holmes — Arthur Conan Doyle | empty |  | Open Library |
 | The Development of Personality — Carl Jung | empty |  | — (blank) |
 | The Disappears — Marlon James | empty |  | — (blank) |
 | The End of Everything — M John Harrison | empty |  | — (blank) |
 | The Great Business Reformation: How AI Agents Are Rewriting the Rules of Enterprise — Anonymous | empty |  | — (blank) |
 | The Great Indian Novel — Shashi Tharoor | empty |  | — (blank) |
-| The History of Doing : An Illustrated Account of Movements for Women's Rights and Feminism in India 1800-1990 — Radha Kumar | empty |  | book file |
 | The Kubikiri Cycle (Zaregoto, Vol. 1) — NisiOisin | empty |  | — (blank) |
-| The Liberation of Sita — Volga | empty |  | Apple Books |
 | The Mother — Natalia Ginzburg | empty |  | — (blank) |
 | The Network State — Balaji Srinivasan | empty |  | — (blank) |
 | The New Control Society — Jon Askonas | empty |  | — (blank) |
@@ -74,9 +61,7 @@
 | The Real Osamu Dazai: A Life in Twenty Stories — Osamu Dazai | empty |  | — (blank) |
 | The Sailor Who Fell from Grace with the Se — YUKIO MISHIMA | empty |  | — (blank) |
 | The Stream of Homer: On Story, Heroism, and the River That Runs Underneath Everything — Anonymous | empty |  | — (blank) |
-| The Work of Art in the Age of Mechanical Reproduction — Walter Benjamin | empty |  | Open Library |
 | What Is Dialectical Materialism? A Study Guide — Rob Sewell | empty |  | — (blank) |
-| Who Among Us: Penguin Modern Classics — Mario Benedetti | empty |  | Apple Books |
 | Writers and Writings — essays on the craft from master storytellers | empty |  | — (blank) |
 | Writing Craft Essays — Chuck Palahniuk | empty |  | — (blank) |
 | unMind — Siddharth Tripathi | empty |  | — (blank) |

@@ -33632,37 +33632,6 @@
    }
   ]
  },
- "1pFSIvyv2vra5Vzm3Qt3O6XPqGUazL-bM": {
-  "id": "i-am-legend-richard-matheson",
-  "drive_id": "1pFSIvyv2vra5Vzm3Qt3O6XPqGUazL-bM",
-  "title": "I Am Legend",
-  "author": "Richard Matheson",
-  "format": "EPUB",
-  "has_ref": false,
-  "ref_error": "BadZipFile: File is not a zip file",
-  "isbn": null,
-  "epub_desc": "",
-  "candidates": [
-   {
-    "src": "apple",
-    "title": "I Am Legend",
-    "author": "Richard Matheson",
-    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/fa/e2/34fae224-5155-109d-faf5-a6e3cbc0990d/1058073071.jpg/600x600bb.jpg",
-    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/fa/e2/34fae224-5155-109d-faf5-a6e3cbc0990d/1058073071.jpg/1000x1000bb.jpg",
-    "desc": "Winner of the Bram Stoker Lifetime Achievement Award for best vampire novel of the century: the genre-defining classic of horror sci-fi that inspired three films.  \n   &#xa0;\n   \n   The population of the entire world has been obliterated by a pandemic of vampire bacteria. Yet somehow, Robert Neville survived. He must now struggle to make sense of what happened and learn to protect himself against the vampires who hunt him nightly.\n   \n   &#xa0;\n   \n   As months of scavenging and hiding turn to years marked by depression and alcoholism, Robert spends his days hunting his tormentors and researching the cause of their affliction. But the more he discovers about the vampires around him, the more he sees the unsettling truth of who is—and who is not—a monster.\n   \n   &#xa0;\n   \n   Richard Matheson's  I Am Legend  has been a major influence on horror literature. In 2012, it was named the best vampire novel of the century by the Horror Writers Association and the Bram Stoker Estate. The novel was adapted to film in 1964 as  The Last Man on Earth , in 1971 as  Omega Man , and in 2007 as  I am Legend , starring Will Smith.",
-    "w": 450,
-    "h": 600
-   },
-   {
-    "src": "current",
-    "cmp": "https://covers.openlibrary.org/b/id/911109-L.jpg",
-    "url": "https://covers.openlibrary.org/b/id/911109-L.jpg",
-    "desc": "",
-    "w": 309,
-    "h": 475
-   }
-  ]
- },
  "1eC0HvFRgypqcR1H4Z47yNq_rm5nRUbpz": {
   "id": "invisible-cities-italo-calvino",
   "drive_id": "1eC0HvFRgypqcR1H4Z47yNq_rm5nRUbpz",
@@ -34238,6 +34207,37 @@
     "w": 325,
     "h": 500,
     "sim": 0.726
+   }
+  ]
+ },
+ "1pFSIvyv2vra5Vzm3Qt3O6XPqGUazL-bM": {
+  "id": "i-am-legend-richard-matheson",
+  "drive_id": "1pFSIvyv2vra5Vzm3Qt3O6XPqGUazL-bM",
+  "title": "I Am Legend",
+  "author": "Richard Matheson",
+  "format": "EPUB",
+  "has_ref": false,
+  "ref_error": "BadZipFile: File is not a zip file",
+  "isbn": null,
+  "epub_desc": "",
+  "candidates": [
+   {
+    "src": "apple",
+    "title": "I Am Legend",
+    "author": "Richard Matheson",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/fa/e2/34fae224-5155-109d-faf5-a6e3cbc0990d/1058073071.jpg/600x600bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/fa/e2/34fae224-5155-109d-faf5-a6e3cbc0990d/1058073071.jpg/1000x1000bb.jpg",
+    "desc": "Winner of the Bram Stoker Lifetime Achievement Award for best vampire novel of the century: the genre-defining classic of horror sci-fi that inspired three films.  \n   &#xa0;\n   \n   The population of the entire world has been obliterated by a pandemic of vampire bacteria. Yet somehow, Robert Neville survived. He must now struggle to make sense of what happened and learn to protect himself against the vampires who hunt him nightly.\n   \n   &#xa0;\n   \n   As months of scavenging and hiding turn to years marked by depression and alcoholism, Robert spends his days hunting his tormentors and researching the cause of their affliction. But the more he discovers about the vampires around him, the more he sees the unsettling truth of who is—and who is not—a monster.\n   \n   &#xa0;\n   \n   Richard Matheson's  I Am Legend  has been a major influence on horror literature. In 2012, it was named the best vampire novel of the century by the Horror Writers Association and the Bram Stoker Estate. The novel was adapted to film in 1964 as  The Last Man on Earth , in 1971 as  Omega Man , and in 2007 as  I am Legend , starring Will Smith.",
+    "w": 450,
+    "h": 600
+   },
+   {
+    "src": "current",
+    "cmp": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/fa/e2/34fae224-5155-109d-faf5-a6e3cbc0990d/1058073071.jpg/1000x1000bb.jpg",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/34/fa/e2/34fae224-5155-109d-faf5-a6e3cbc0990d/1058073071.jpg/1000x1000bb.jpg",
+    "desc": "",
+    "w": 750,
+    "h": 1000
    }
   ]
  }

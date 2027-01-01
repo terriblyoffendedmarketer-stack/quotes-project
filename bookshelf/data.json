@@ -3878,7 +3878,7 @@
   "no_cover": false
  },
  {
-  "title": "Blindsight Firefall",
+  "title": "Blindsight",
   "author": "Peter Watts",
   "id": "blindsight-firefall-peter-watts",
   "category": "Fiction & Non-Fiction",
@@ -4563,6 +4563,34 @@
   "added": "2026-09-28",
   "first_seen": "",
   "cover_source": "verified",
+  "no_cover": false
+ },
+ {
+  "title": "Camp Concentration",
+  "author": "Thomas M. Disch",
+  "id": "sc-thomas-m-disch",
+  "category": "Fiction & Non-Fiction",
+  "cover_url": "covers/1XsEL2Uzg0G8xSZNjjQYBNieqpPhSCzFg.jpg",
+  "pitch": "",
+  "why_love": "",
+  "quotes": [],
+  "has_quote_bank": false,
+  "tags": [
+   "fiction-non-fiction"
+  ],
+  "drive_id": "1XsEL2Uzg0G8xSZNjjQYBNieqpPhSCzFg",
+  "drive_url": "https://drive.google.com/file/d/1XsEL2Uzg0G8xSZNjjQYBNieqpPhSCzFg/view",
+  "direct_download_url": "https://drive.usercontent.google.com/download?id=1XsEL2Uzg0G8xSZNjjQYBNieqpPhSCzFg&export=download",
+  "format": "EPUB",
+  "added": "2026-12-24",
+  "first_seen": "2026-12-25",
+  "categories": [
+   "Fiction & Non-Fiction"
+  ],
+  "is_fun_pick": true,
+  "enriched": "2026-12-25",
+  "cover_source": "verified",
+  "pitch_source": "blanked (no verified synopsis found)",
   "no_cover": false
  },
  {
@@ -15196,7 +15224,7 @@
  },
  {
   "title": "Patriarchy",
-  "author": "V Geetha",
+  "author": "V. Geetha",
   "id": "patriarchy-v-geetha",
   "category": "Fiction & Non-Fiction",
   "cover_url": "covers/1Fx8bQb5AOx8PuHWZiQKMYOl-LqQrWG2r.jpg",
@@ -16760,34 +16788,6 @@
   "no_cover": false
  },
  {
-  "title": "Sc",
-  "author": "Thomas M Disch",
-  "id": "sc-thomas-m-disch",
-  "category": "Fiction & Non-Fiction",
-  "cover_url": "covers/1XsEL2Uzg0G8xSZNjjQYBNieqpPhSCzFg.jpg",
-  "pitch": "",
-  "why_love": "",
-  "quotes": [],
-  "has_quote_bank": false,
-  "tags": [
-   "fiction-non-fiction"
-  ],
-  "drive_id": "1XsEL2Uzg0G8xSZNjjQYBNieqpPhSCzFg",
-  "drive_url": "https://drive.google.com/file/d/1XsEL2Uzg0G8xSZNjjQYBNieqpPhSCzFg/view",
-  "direct_download_url": "https://drive.usercontent.google.com/download?id=1XsEL2Uzg0G8xSZNjjQYBNieqpPhSCzFg&export=download",
-  "format": "EPUB",
-  "added": "2026-12-24",
-  "first_seen": "2026-12-25",
-  "categories": [
-   "Fiction & Non-Fiction"
-  ],
-  "is_fun_pick": true,
-  "enriched": "2026-12-25",
-  "cover_source": "verified",
-  "pitch_source": "blanked (no verified synopsis found)",
-  "no_cover": false
- },
- {
   "id": "scene-75-rahi-masoom-raza",
   "title": "Scene 75",
   "author": "Rahi Masoom Raza",
@@ -17567,7 +17567,7 @@
   "no_cover": false
  },
  {
-  "title": "Slewfoot A Tale of Bewitchery",
+  "title": "Slewfoot: A Tale of Bewitchery",
   "author": "Brom",
   "id": "slewfoot-a-tale-of-bewitchery-brom",
   "category": "Fiction & Non-Fiction",
@@ -22515,7 +22515,7 @@
   "no_cover": false
  },
  {
-  "title": "The History of Doing : An Illustrated Account of Movements for Women's Rights and Feminism in India 1800-1990",
+  "title": "The History of Doing: An Illustrated Account of Movements for Women's Rights and Feminism in India, 1800-1990",
   "author": "Radha Kumar",
   "id": "the-history-of-doing-an-illustrated-account-of-movements-for-women-s-rights-and-feminism-in-india-1800-1990-radha-kumar",
   "category": "Fiction & Non-Fiction",
@@ -25512,7 +25512,7 @@
  },
  {
   "title": "The Rim of Morning: Two Tales of Cosmic Horror",
-  "author": "Sloane, William",
+  "author": "William Sloane",
   "id": "the-rim-of-morning-two-tales-of-cosmic-horror-sloane-william",
   "category": "Fiction & Non-Fiction",
   "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/22/59/d0/2259d082-895b-23b5-cb0d-908d363c15e2/9781590179079.jpg/1000x1000bb.jpg",
@@ -29410,7 +29410,7 @@
   "cover_source": "user"
  },
  {
-  "title": "Who Among Us: Penguin Modern Classics",
+  "title": "Who Among Us?",
   "author": "Mario Benedetti",
   "id": "who-among-us-penguin-modern-classics-mario-benedetti",
   "category": "Fiction & Non-Fiction",

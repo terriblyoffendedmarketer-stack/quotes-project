@@ -59,14 +59,14 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | All Marketers Are Liars — Seth Godin | file cover | 0.147 |  |
 | All Tomorrows: A Billion Year Chronicle of the Myriad Species and Mixed Fortunes of Man — C.M. Kösemen | file cover | 0.447 |  |
 | Almond — Won-pyung Sohn | matched apple (sim 0.894) | 0.894 |  |
-| Almost Transparent Blue — Ryu Murakami | file cover | -0.084 | yes |
+| Almost Transparent Blue — Ryu Murakami | file cover | -0.084 |  |
 | American Gods — Neil Gaiman | apple right book | 0.607 |  |
 | Amusing Ourselves to Death — Neil Postman | apple right book | -0.028 |  |
 | An Outline of Philosophy — Ted Tripp | file cover | -0.076 |  |
 | Anathem — Neal Stephenson | matched openlibrary-isbn (sim 1.0) | 1.0 |  |
-| Angel Down — Daniel Kraus | matched apple (sim 0.919) | 1.0 | yes |
+| Angel Down — Daniel Kraus | matched apple (sim 0.919) | 1.0 |  |
 | Animal Farm — George Orwell | apple right book | 0.167 |  |
-| Annihilation — Jeff VanderMeer | matched apple (sim 0.999) | 0.999 | yes |
+| Annihilation — Jeff VanderMeer | matched apple (sim 0.999) | 0.999 |  |
 | Apropos of Nothing — Woody Allen | matched apple (sim 0.995) | 0.995 |  |
 | Art as Therapy — Alain de Botton | file cover | -0.015 |  |
 | Asimov's Mysteries — Isaac Asimov | no file cover: kept current (unverified) | -1 |  |
@@ -87,7 +87,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | Billy Summers — Stephen King | matched apple (sim 0.868) | 0.977 |  |
 | Bird by Bird: Some Instructions on Writing and Life — Anne Lamott | matched current (sim 0.953) | 0.953 |  |
 | Blind Willow Sleeping Woman — Haruki Murakami | matched openlibrary-isbn (sim 0.927) | 0.927 |  |
-| Blindsight Firefall — Peter Watts | matched apple (sim 0.945) | 0.945 | yes |
+| Blindsight — Peter Watts | matched apple (sim 0.945) | 0.945 |  |
 | Blink: The Power of Thinking Without Thinking — Malcolm Gladwell | apple right book | 0.303 |  |
 | Bloodlands: Europe Between Hitler and Stalin — Timothy Snyder | matched apple (sim 0.841) | 0.908 |  |
 | Boogiepop and Others (Boogiepop, Vol. 1) — Kouhei Kadono | matched apple (sim 0.999) | 0.999 |  |
@@ -101,6 +101,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | Building a Second Brain — Tiago Forte | matched current (sim 0.97) | 0.97 |  |
 | Bunny — Mona Awad | matched current (sim 0.998) | 0.998 |  |
 | Burn It Down! Feminist Manifestos for the Revolution — Breanne Fahs | matched apple (sim 0.998) | 0.998 |  |
+| Camp Concentration — Thomas M. Disch | file cover | -1 |  |
 | Can't Hurt Me — David Goggins | matched apple (sim 0.849) | 1.0 |  |
 | Cat's Cradle — Kurt Vonnegut | matched apple (sim 0.988) | 0.99 |  |
 | Chaos: Making a New Science — James Gleick | apple right book | -0.116 |  |
@@ -109,7 +110,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | Chip War: The Fight for the World's Most Critical Technology — Chris Miller | matched openlibrary-isbn (sim 0.997) | 0.998 |  |
 | Chocky — John Wyndham | apple right book | 0.126 |  |
 | Choke — Chuck Palahniuk | apple right book | 0.121 |  |
-| Chronicle of a Death Foretold — Gabriel Garcia Marquez | apple right book | -1 | yes |
+| Chronicle of a Death Foretold — Gabriel Garcia Marquez | apple right book | -1 |  |
 | Chronicles of a Liquid Society — Umberto Eco | apple right book | 0.294 |  |
 | Cloud Atlas — David Mitchell | apple right book | 0.063 |  |
 | Coin Locker Babies — Ryu Murakami | apple right book | -1 |  |
@@ -160,7 +161,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | Frankenstein — Mary Shelley | apple right book | 0.42 |  |
 | Freakonomics — Steven D. Levitt & Stephen J. Dubner | apple right book | -0.045 |  |
 | Frogs into Princes — Richard Bandler & John Grinder | file cover | -0.039 |  |
-| Fury on Sunday — Richard Matheson | matched apple (sim 0.999) | 0.999 | yes |
+| Fury on Sunday — Richard Matheson | matched apple (sim 0.999) | 0.999 |  |
 | Fyodor Dostoevsky: Reading Order & Chronological Guide — Fyodor Dostoevsky | apple right book | -1 |  |
 | Geometry for Ocelots — Exurb1a | user-set (kept) | 0.986 |  |
 | Giovanni's Room — James Baldwin | matched apple (sim 1.0) | 1.0 |  |
@@ -170,7 +171,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | Good Stories (Future Science Fiction Digest) — Ken Liu | file cover | -1 |  |
 | Greenlights — Matthew McConaughey | matched apple (sim 0.856) | 0.856 |  |
 | Gunahon Ka Devta — Dharmaveer Bharti | file cover | -0.596 |  |
-| Gunmetal Gods — Zamil Akhtar | file cover | 0.129 | yes |
+| Gunmetal Gods — Zamil Akhtar | file cover | 0.129 |  |
 | Guns, Germs, and Steel — Jared Diamond | apple right book | 0.648 |  |
 | Hamlet — William Shakespeare (ed. Ann Thompson & Neil Taylor) | matched apple (sim 1.0) | 1.0 |  |
 | Hanamonogatari (Monogatari, Vol. 9) — NisiOisin | matched apple (sim 1.0) | 1.0 |  |
@@ -206,7 +207,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | How to Win at Chess: The Ultimate Guide for Beginners and Beyond — Levy Rozman (GothamChess) | matched apple (sim 1.0) | 1.0 |  |
 | How To Win Friends and Influence People — Dale Carnegie | apple right book | 0.455 |  |
 | Hunger — Choi Jin-young | apple right book | 0.525 |  |
-| I Am Legend — Richard Matheson | apple right book | -1 | yes |
+| I Am Legend — Richard Matheson | apple right book | -1 |  |
 | I Am Malala — Malala Yousafzai | matched apple (sim 0.947) | 0.947 |  |
 | I Who Have Never Known Men — Jacqueline Harpman | file cover | -1 |  |
 | I Will Never Leave You — Kara Kennedy | matched apple (sim 1.0) | 1.0 |  |
@@ -217,7 +218,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | Influence: The Psychology of Persuasion — Robert B. Cialdini | apple right book | 0.092 |  |
 | Inspired — Marty Cagan | matched current (sim 0.958) | 0.958 |  |
 | Intensity — Dean Koontz | apple right book | 0.068 |  |
-| Invisible Cities — Italo Calvino | apple right book | -0.074 | yes |
+| Invisible Cities — Italo Calvino | apple right book | -0.074 |  |
 | Invisible Monsters — Chuck Palahniuk | matched apple (sim 0.981) | 1.0 |  |
 | IT — Stephen King | apple right book | 0.034 |  |
 | It Was the Best of Sentences, It Was the Worst of Sentences — June Casagrande | apple right book | 0.507 |  |
@@ -286,7 +287,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | Nehru: An Invention of India — Shashi Tharoor | matched apple (sim 0.968) | 0.968 |  |
 | Nekomonogatari (Kuro) (Monogatari, Vol. 6) — NisiOisin | matched apple (sim 0.996) | 0.996 |  |
 | Nekomonogatari (Shiro) (Monogatari, Vol. 7) — NisiOisin | matched apple (sim 0.999) | 0.999 |  |
-| Nerdwriter1 Escape into Meaning — Evan Puschak | file cover | 0.283 | yes |
+| Nerdwriter1 Escape into Meaning — Evan Puschak | file cover | 0.283 |  |
 | Never Split the Difference — Chris Voss | matched apple (sim 0.996) | 0.996 |  |
 | Nicomachean Ethics — Aristotle | apple right book | -1 |  |
 | Nisemonogatari (Part 1) (Monogatari, Vol. 4) — NisiOisin | jacket | -1 |  |
@@ -304,7 +305,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | Nuts and Bolts: “Thought” Verbs — Chuck Palahniuk | jacket | -1 |  |
 | Obviously Awesome — April Dunford | matched apple (sim 0.991) | 0.991 |  |
 | Odd Thomas — Dean Koontz | apple right book | 0.217 |  |
-| Of Monsters and Mainframes — Barbara Truelove | matched apple (sim 0.991) | 0.994 | yes |
+| Of Monsters and Mainframes — Barbara Truelove | matched apple (sim 0.991) | 0.994 |  |
 | Ogilvy on Advertising — David Ogilvy | matched apple (sim 0.999) | 0.999 |  |
 | On Animals — Susan Orlean | apple right book | 0.321 |  |
 | On Cats — Charles Bukowski | apple right book | 0.478 |  |
@@ -327,7 +328,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | Owning Your Own Shadow — Robert A. Johnson | apple right book | 0.179 |  |
 | Parable of the Sower — Octavia E. Butler | matched apple (sim 0.999) | 0.999 |  |
 | Paradise and Other Stories — Khushwant Singh | file cover | -1 |  |
-| Patriarchy — V Geetha | file cover | -1 | yes |
+| Patriarchy — V. Geetha | file cover | -1 |  |
 | Persuader (Jack Reacher #7) — Lee Child | apple right book | -0.049 |  |
 | Pet Sematary — Stephen King | apple right book | 0.37 |  |
 | Piranesi — Susanna Clarke | matched apple (sim 0.816) | 0.846 |  |
@@ -351,7 +352,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | Report on Probability A — Brian W. Aldiss | matched apple (sim 0.919) | 0.921 |  |
 | Rest: Why You Get More Done When You Work Less — Alex Soojung-Kim Pang | apple right book | 0.224 |  |
 | Review of Mein Kampf — George Orwell | apple right book | -1 |  |
-| Revival — Stephen King | apple right book | 0.748 | yes |
+| Revival — Stephen King | apple right book | 0.748 |  |
 | Rising Sun — Michael Crichton | matched openlibrary-isbn (sim 0.902) | 0.902 |  |
 | Risk Savvy: How to Make Good Decisions — Gerd Gigerenzer | matched current (sim 0.989) | 0.989 |  |
 | Rivers of London — Ben Aaronovitch | matched apple (sim 0.931) | 0.931 |  |
@@ -360,11 +361,10 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | Russian Short Stories from Pushkin to Buida — Robert Chandler (ed.) | apple right book | -1 |  |
 | Salt, Fat, Acid, Heat — Samin Nosrat | apple right book | 0.519 |  |
 | Say Nothing — Patrick Radden Keefe | apple right book | 0.124 |  |
-| Sc — Thomas M Disch | file cover | -1 |  |
 | Scene 75 — Rahi Masoom Raza | matched apple (sim 0.989) | 0.989 |  |
 | SCUM Manifesto — Valerie Solanas | matched apple (sim 0.985) | 0.985 |  |
 | Second Look: A Magazine of Stories, Essays & Ideas (Issue One) — Various Authors | file cover | 0.154 |  |
-| Seeing Like a Feminist — Nivedita Menon | file cover | -1 | yes |
+| Seeing Like a Feminist — Nivedita Menon | file cover | -1 |  |
 | Selected Essays — George Orwell | file cover | -0.1 |  |
 | Seveneves — Neal Stephenson | matched apple (sim 0.999) | 0.999 |  |
 | Shadows of Self (Mistborn #5) — Brandon Sanderson | apple right book | 0.379 |  |
@@ -376,7 +376,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | Six Walks in the Fictional Woods — Umberto Eco | apple right book | 0.018 |  |
 | Skeleton Creek — Patrick Carman | file cover | 0.087 |  |
 | Slaughterhouse-Five — Kurt Vonnegut | apple right book | 0.269 |  |
-| Slewfoot A Tale of Bewitchery — Brom | matched apple (sim 0.999) | 1.0 | yes |
+| Slewfoot: A Tale of Bewitchery — Brom | matched apple (sim 0.999) | 1.0 |  |
 | Snow Crash — Neal Stephenson | apple right book | 0.133 |  |
 | Snow Falling on Cedars — David Guterson | apple right book | -0.299 |  |
 | Socialism: Utopian and Scientific — Friedrich Engels | apple right book | 0.238 |  |
@@ -386,14 +386,14 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | Sphere — Michael Crichton | apple right book | 0.447 |  |
 | Steal Like An Artist — Austin Kleon | apple right book | -1 |  |
 | Steering the Craft — Ursula K. Le Guin | matched apple (sim 0.998) | 0.998 |  |
-| Stonefish — Scott R. Jones | matched apple (sim 0.829) | 0.829 | yes |
+| Stonefish — Scott R. Jones | matched apple (sim 0.829) | 0.829 |  |
 | Stories of Your Life and Others — Ted Chiang | matched apple (sim 1.0) | 1.0 |  |
 | Storyworthy — Matthew Dicks | matched apple (sim 0.999) | 0.999 |  |
 | Strange Houses — Uketsu | matched apple (sim 0.979) | 0.979 |  |
 | Strange Pictures — Uketsu | matched apple (sim 0.945) | 0.945 |  |
 | Stranger than Fiction — Chuck Palahniuk | apple right book | 0.744 |  |
 | Style: An Anti-Textbook — Richard A. Lanham | matched apple (sim 0.999) | 0.999 |  |
-| Sultana's Dream — Rokeya Sakhawat Hossain | matched apple (sim 0.836) | 0.836 | yes |
+| Sultana's Dream — Rokeya Sakhawat Hossain | matched apple (sim 0.836) | 0.836 |  |
 | Sun and Steel — Yukio Mishima | apple right book | 0.355 |  |
 | Super Power Memory — Harry Lorayne | file cover | -0.231 |  |
 | Survivor — Chuck Palahniuk | apple right book | 0.082 |  |
@@ -431,7 +431,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | The Bus Driver Who Wanted to Be God — Etgar Keret | matched apple (sim 0.981) | 0.981 |  |
 | The Call of Cthulhu and Other Weird Stories — H. P. Lovecraft | apple right book | 0.628 |  |
 | The Case of Literature — Arne Höcker | apple right book | 0.135 |  |
-| The Chaos Machine — Max Fisher | matched apple (sim 0.999) | 0.999 | yes |
+| The Chaos Machine — Max Fisher | matched apple (sim 0.999) | 0.999 |  |
 | The Chrysalids — John Wyndham | apple right book | 0.298 |  |
 | The Cold Start Problem — Andrew Chen | apple right book | 0.738 |  |
 | The Coming Wave — Mustafa Suleyman | matched apple (sim 0.808) | 0.991 |  |
@@ -466,7 +466,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | The Final Empire (Mistborn #1) — Brandon Sanderson | no file cover: kept current (unverified) | -1 |  |
 | The Fire Next Time — James Baldwin | apple right book | -1 |  |
 | The First 20 Hours — Josh Kaufman | apple right book | -1 |  |
-| The Fisherman — John Langan | matched apple (sim 1.0) | 1.0 | yes |
+| The Fisherman — John Langan | matched apple (sim 1.0) | 1.0 |  |
 | The Flavour of Spice — Marryam H. Reshii | apple right book | -1 |  |
 | The Food Lab: Better Home Cooking Through Science — J. Kenji López-Alt | apple right book | 0.584 |  |
 | The Forty Rules of Love — Elif Shafak | apple right book | -1 |  |
@@ -481,7 +481,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | The Hard Thing About Hard Things — Ben Horowitz | matched apple (sim 0.995) | 0.995 |  |
 | The Hero of Ages (Mistborn #3) — Brandon Sanderson | apple right book | 0.176 |  |
 | The Hero with a Thousand Faces — Joseph Campbell | apple right book | -1 |  |
-| The History of Doing : An Illustrated Account of Movements for Women's Rights and Feminism in India 1800-1990 — Radha Kumar | matched current (sim 0.895) | 0.895 |  |
+| The History of Doing: An Illustrated Account of Movements for Women's Rights and Feminism in India, 1800-1990 — Radha Kumar | matched current (sim 0.895) | 0.895 |  |
 | The Hogwarts Library Collection — J. K. Rowling | matched apple (sim 1.0) | 1.0 |  |
 | The Idiot — Fyodor Dostoevsky | apple right book | -1 |  |
 | The Immortal Life of Henrietta Lacks — Rebecca Skloot | apple right book | -0.014 |  |
@@ -496,7 +496,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | The Lathe of Heaven — Ursula K. Le Guin | apple right book | 0.157 |  |
 | The Left Hand of Darkness — Ursula K. Le Guin | apple right book | 0.064 |  |
 | The Legends of Khasak — O. V. Vijayan | file cover | -1 |  |
-| The Liberation of Sita — Volga | matched apple (sim 0.833) | 0.833 | yes |
+| The Liberation of Sita — Volga | matched apple (sim 0.833) | 0.833 |  |
 | The Library Book — Susan Orlean | matched current (sim 0.998) | 0.998 |  |
 | The Life and Games of Mikhail Tal — Mikhail Tal | matched apple (sim 0.847) | 0.847 |  |
 | The Life of Chuck — Stephen King | matched apple (sim 1.0) | 1.0 |  |
@@ -542,7 +542,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | The Real Osamu Dazai: A Life in Twenty Stories — Osamu Dazai | jacket | -1 |  |
 | The Revolt of the Public and the Crisis of Authority in the New Millennium — Martin Gurri | matched apple (sim 0.997) | 0.997 |  |
 | The Richest Man in Babylon — George S. Clason | apple right book | 0.335 |  |
-| The Rim of Morning: Two Tales of Cosmic Horror — Sloane, William | matched apple (sim 0.908) | 0.908 |  |
+| The Rim of Morning: Two Tales of Cosmic Horror — William Sloane | matched apple (sim 0.908) | 0.908 |  |
 | The Ruins — Scott Smith | apple right book | 0.001 |  |
 | The Sailor Who Fell from Grace with the Se — YUKIO MISHIMA | file cover | -1 |  |
 | The Satanic Verses — Salman Rushdie | apple right book | -1 |  |
@@ -622,7 +622,7 @@ Counts: apple right book: 317, file cover: 140, jacket: 16, lookup failed: 5, ma
 | When Languages Die — K. David Harrison | apple right book | 0.784 |  |
 | Where Are You Going, Where Have You Been? — Joyce Carol Oates | file cover | -0.246 |  |
 | White Nights — Fyodor Dostoevsky | user-set (kept) | 0.998 |  |
-| Who Among Us: Penguin Modern Classics — Mario Benedetti | matched apple (sim 0.999) | 0.999 | yes |
+| Who Among Us? — Mario Benedetti | matched apple (sim 0.999) | 0.999 |  |
 | Why I Am a Hindu — Shashi Tharoor | apple right book | 0.757 |  |
 | Why I Am an Atheist — Bhagat Singh | matched apple (sim 0.887) | 0.887 |  |
 | Why Nations Fail — Daron Acemoglu & James A. Robinson | apple right book | 0.748 |  |
