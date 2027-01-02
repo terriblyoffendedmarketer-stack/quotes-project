@@ -1,4 +1,4 @@
-# Synopsis check — 2027-01-01
+# Synopsis check — 2027-01-02
 
 790 checked, 135 wrong/unusable. Replaced: 0, blanked: 135.
 
